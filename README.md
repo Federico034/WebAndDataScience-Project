@@ -14,6 +14,7 @@ An end-to-end data engineering and evaluation pipeline built on Lichess rated ga
 
 ```text
 ├── README.md                            # Project overview, setup, and reproduction guide
+├── requirements.txt                     # Python dependencies
 ├── notebooks/
 │   ├── 1_EDA_and_Benchmark_Creation.ipynb  # Streaming PGN filtering, Parquet ETL, EDA, and benchmark sampling
 │   └── 2_LLM_Evaluation_and_Results.ipynb  # Cloud & local LLM inference, Stockfish scoring, and visualization
