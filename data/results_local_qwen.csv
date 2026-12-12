@@ -1,0 +1,501 @@
+benchmark_idx,game_id,elo_bracket,phase,position_type,player_color,human_move_san,human_cpl,model_name,llm_move_san,is_legal_move,stockfish_best_move,sf_eval_before_cp,sf_eval_after_cp,llm_cpl,llm_blundered
+0,KovvD5EG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Bf6,1303,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxe5,-544,,,True
+1,R7UOIVv4,Beginner (<1200),Endgame,Trap (Human Blunder),Black,Kc8,530,Qwen/Qwen2.5-7B-Instruct,e5,False,Kc6,0,,,True
+2,wSAVZSiq,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Nxf4,611,Qwen/Qwen2.5-7B-Instruct,e4,False,Qb3+,157,,,True
+3,BRFgbw8B,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qg5,863,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qd7,-376,,,True
+4,2LxBeOSG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,c3,347,Qwen/Qwen2.5-7B-Instruct,e5,True,Rfe8,13,361.0,348.0,True
+5,mSPe9BFU,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nc4,1051,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nd3+,-861,,,True
+6,YnPMirZ7,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qd4+,1584,Qwen/Qwen2.5-7B-Instruct,h8q,False,Rd7+,9998,,,True
+7,7DSMx6Qm,Beginner (<1200),Opening,Trap (Human Blunder),Black,d6,510,Qwen/Qwen2.5-7B-Instruct,e5,False,Qxd4+,-8,,,True
+8,DI8dlX4n,Beginner (<1200),Opening,Trap (Human Blunder),White,d6,588,Qwen/Qwen2.5-7B-Instruct,e4,False,dxe6,59,,,True
+9,gJ6mFhqa,Beginner (<1200),Opening,Trap (Human Blunder),White,Nc3,538,Qwen/Qwen2.5-7B-Instruct,e4,False,Nd2,-29,,,True
+10,1JzzAwPp,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Qxb5,962,Qwen/Qwen2.5-7B-Instruct,e5,False,Nc6,-185,,,True
+11,Uk3H0Ads,Beginner (<1200),Endgame,Trap (Human Blunder),White,Ke5,371,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Ke3,0,,,True
+12,6FASTQQU,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qc4,547,Qwen/Qwen2.5-7B-Instruct,e4,False,Qb3,161,,,True
+13,yv5rIjZz,Beginner (<1200),Middlegame,Trap (Human Blunder),White,f4,1100,Qwen/Qwen2.5-7B-Instruct,e4,False,Nh3,369,,,True
+14,OAVGLTMr,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rd7+,1152,Qwen/Qwen2.5-7B-Instruct,Rd8,True,Rf1,484,-275.0,759.0,True
+15,nfDq2GUn,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,f3,2000,Qwen/Qwen2.5-7B-Instruct,h6,False,Qd2+,-429,,,True
+16,XovbLByi,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,f3,2000,Qwen/Qwen2.5-7B-Instruct,h5,True,Rh6+,-996,9999.0,1996.0,True
+17,bMAEnzTG,Beginner (<1200),Opening,Trap (Human Blunder),Black,d6,321,Qwen/Qwen2.5-7B-Instruct,e7e5,False,d5,-21,,,True
+18,eWaSocSH,Beginner (<1200),Endgame,Trap (Human Blunder),White,Qxd1+,852,Qwen/Qwen2.5-7B-Instruct,e4,False,Qa4+,0,,,True
+19,506P4SFz,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bd7,476,Qwen/Qwen2.5-7B-Instruct,e5,False,c6,-36,,,True
+20,O8tgDqy5,Beginner (<1200),Opening,Trap (Human Blunder),White,Qf6,531,Qwen/Qwen2.5-7B-Instruct,e4,False,Be3,69,,,True
+21,sWRLpErN,Beginner (<1200),Opening,Trap (Human Blunder),Black,g6,1209,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qxg2,-311,,,True
+22,OwugFlWS,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rde1,1153,Qwen/Qwen2.5-7B-Instruct,Rd1,False,c3,281,,,True
+23,oGAg9VEA,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qc6,452,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qe3,59,,,True
+24,YYZW6Twd,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nxd4,665,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kd7,-47,,,True
+25,Pq8kWvlr,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qb2,626,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Bxg7,172,,,True
+26,uLTq4sQy,Beginner (<1200),Middlegame,Trap (Human Blunder),White,O-O,268,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Bh5,-3,,,True
+27,ZRgNtjGK,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Bxf7+,1555,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qxf4,455,,,True
+28,ZHV5hzPZ,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Bxg4,337,Qwen/Qwen2.5-7B-Instruct,Qd8,False,f3,63,,,True
+29,aRob4EzG,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bg4,393,Qwen/Qwen2.5-7B-Instruct,e5,False,Na5,-117,,,True
+30,a7e2kCqR,Beginner (<1200),Opening,Trap (Human Blunder),White,b4,665,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Qh5+,177,,,True
+31,hrnUersG,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qe6,1281,Qwen/Qwen2.5-7B-Instruct,e5,False,Nxf3+,-277,,,True
+32,Md9ojJXB,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bxc3,306,Qwen/Qwen2.5-7B-Instruct,e5,False,Qh4+,-51,,,True
+33,6T2KxmxY,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Rf7,914,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxc3,-237,,,True
+34,fVt2p96N,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ne4,528,Qwen/Qwen2.5-7B-Instruct,e5,False,e4,-121,,,True
+35,AQvjoakB,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ne4,300,Qwen/Qwen2.5-7B-Instruct,e7e5,False,bxc5,-56,,,True
+36,RJ7LhlsG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nc4,880,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ng6,-226,,,True
+37,ubzg8gTi,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qf4+,1222,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Rxf7,589,,,True
+38,QoAU2zIY,Beginner (<1200),Opening,Trap (Human Blunder),White,Nf3,488,Qwen/Qwen2.5-7B-Instruct,e4,True,dxe5,222,-42.0,264.0,True
+39,kqXdObIN,Beginner (<1200),Opening,Trap (Human Blunder),White,Bh4,445,Qwen/Qwen2.5-7B-Instruct,e4,False,b4,-10,,,True
+40,SDXZGfUJ,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Kf7,756,Qwen/Qwen2.5-7B-Instruct,h5,True,Qe1+,0,861.0,861.0,True
+41,kWPgzKM4,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qg6,467,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qg7,-136,,,True
+42,iQmzLmj8,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qf6,1167,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qxh4,532,,,True
+43,WzgD0dNK,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qxa7,1904,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rb2,604,,,True
+44,Wil20LEE,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,cxd6,1144,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qd1+,-474,,,True
+45,IbhY97TH,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Nxc5,1161,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Ne5,377,,,True
+46,0IlapNC0,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qxg6,1291,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,h4,377,,,True
+47,Q0LzaqLa,Beginner (<1200),Opening,Trap (Human Blunder),Black,g6,232,Qwen/Qwen2.5-7B-Instruct,e7e5,False,e6,78,,,True
+48,HWbmZiRf,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ng8,677,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rg8,-87,,,True
+49,ySLypR8h,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rh1,1341,Qwen/Qwen2.5-7B-Instruct,e4,False,axb5,346,,,True
+50,da2f8AjF,Beginner (<1200),Middlegame,Standard (Human Good),White,Qxh6,0,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Qxh6,-502,,,True
+51,CQJknkTA,Beginner (<1200),Middlegame,Standard (Human Good),White,Ke1,0,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Ke1,-9999,,,True
+52,AIv3a60j,Beginner (<1200),Opening,Standard (Human Good),White,c3,3,Qwen/Qwen2.5-7B-Instruct,e4,False,c3,186,,,True
+53,AUH3ZJuV,Beginner (<1200),Endgame,Standard (Human Good),Black,hxg5,0,Qwen/Qwen2.5-7B-Instruct,h5,True,hxg5,275,570.0,295.0,True
+54,XqdSszl7,Beginner (<1200),Middlegame,Standard (Human Good),White,Re1,0,Qwen/Qwen2.5-7B-Instruct,Rxd1,True,h3,-1945,-9994.0,0.0,False
+55,iQ2DtSjQ,Beginner (<1200),Middlegame,Standard (Human Good),Black,Rh3+,19,Qwen/Qwen2.5-7B-Instruct,h5,False,Rh3+,-657,,,True
+56,qs7pbQPp,Beginner (<1200),Middlegame,Standard (Human Good),White,f3,8,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Ke2,448,,,True
+57,uIrcHBJ1,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bxc6,0,Qwen/Qwen2.5-7B-Instruct,h6,False,Bxc6,1349,,,True
+58,9BaLx94X,Beginner (<1200),Middlegame,Standard (Human Good),White,Rfd1,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Nxf7,-1269,,,True
+59,HRvUNrrZ,Beginner (<1200),Middlegame,Standard (Human Good),Black,Nxe3,1,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxe3,-332,,,True
+60,IE91baDo,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bc8,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Bd5,800,,,True
+61,AcVyQ7yj,Beginner (<1200),Endgame,Standard (Human Good),Black,Kf4,14,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ke3,634,,,True
+62,euK8ZdDd,Beginner (<1200),Endgame,Standard (Human Good),White,Kg1,0,Qwen/Qwen2.5-7B-Instruct,e1g1,False,Kg1,-9996,,,True
+63,bFHGrkAf,Beginner (<1200),Middlegame,Standard (Human Good),White,Nxg5,0,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Nxg5,341,,,True
+64,iQ2DtSjQ,Beginner (<1200),Middlegame,Standard (Human Good),Black,axb6,14,Qwen/Qwen2.5-7B-Instruct,h5,True,axb6,-585,-425.0,160.0,False
+65,w4ftOzhm,Beginner (<1200),Endgame,Standard (Human Good),Black,Rb1+,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Rb1+,-9996,,,True
+66,2KYhyVU2,Beginner (<1200),Opening,Standard (Human Good),Black,Qc8,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qb8,-353,,,True
+67,UqOUY0Lk,Beginner (<1200),Middlegame,Standard (Human Good),Black,Be7,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kd8,-1019,,,True
+68,pSTcQylK,Beginner (<1200),Opening,Standard (Human Good),White,Nxc7,16,Qwen/Qwen2.5-7B-Instruct,e4,False,Nxc7,347,,,True
+69,CVr86rcF,Beginner (<1200),Opening,Standard (Human Good),Black,exf5,4,Qwen/Qwen2.5-7B-Instruct,e7e5,False,exf5,-424,,,True
+70,cVwfpRxv,Beginner (<1200),Endgame,Standard (Human Good),Black,f6,1,Qwen/Qwen2.5-7B-Instruct,e7-e5,False,f6,-517,,,True
+71,lwB2Zz8G,Beginner (<1200),Endgame,Standard (Human Good),White,Qg4+,0,Qwen/Qwen2.5-7B-Instruct,h7,False,b7,9994,,,True
+72,sPUQFnD6,Beginner (<1200),Opening,Standard (Human Good),White,hxg5,0,Qwen/Qwen2.5-7B-Instruct,e4,False,hxg5,121,,,True
+73,FwmaIssf,Beginner (<1200),Middlegame,Standard (Human Good),White,Qxf7,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qxf7,993,,,True
+74,HRvUNrrZ,Beginner (<1200),Endgame,Standard (Human Good),White,Ke2,0,Qwen/Qwen2.5-7B-Instruct,e7e8q,False,Kf2,-9995,,,True
+75,jSPhQxfR,Beginner (<1200),Opening,Standard (Human Good),White,Qe4,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Qe4,33,,,True
+76,I1vHY2bP,Beginner (<1200),Middlegame,Standard (Human Good),White,Bxb7,0,Qwen/Qwen2.5-7B-Instruct,e4,True,Bxb7,463,-75.0,538.0,True
+77,kfK4Xw6e,Beginner (<1200),Middlegame,Standard (Human Good),Black,Kg6,9,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kg6,-467,,,True
+78,fxauukE2,Beginner (<1200),Middlegame,Standard (Human Good),White,Ne4,0,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Ne4,76,,,True
+79,cPcpcP5N,Beginner (<1200),Middlegame,Standard (Human Good),White,Nxe4,12,Qwen/Qwen2.5-7B-Instruct,Ng1,True,Nxe4,716,272.0,444.0,True
+80,e4pkGk3l,Beginner (<1200),Endgame,Standard (Human Good),Black,e4,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qd4+,-3622,,,True
+81,YtJWcBQ8,Beginner (<1200),Middlegame,Standard (Human Good),White,Bxh6,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxg6+,929,,,True
+82,jrYMr8I8,Beginner (<1200),Endgame,Standard (Human Good),Black,Ke8,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Ke8,732,,,True
+83,cspX6RLI,Beginner (<1200),Endgame,Standard (Human Good),White,Rg2,2,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rd7,0,,,True
+84,f15dRrVn,Beginner (<1200),Opening,Standard (Human Good),White,O-O,2,Qwen/Qwen2.5-7B-Instruct,e4,False,Be2,-75,,,True
+85,g7WltQTN,Beginner (<1200),Middlegame,Standard (Human Good),White,Ba6,0,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Qxe7,9998,,,True
+86,7VreR1CC,Beginner (<1200),Middlegame,Standard (Human Good),Black,Qxb2+,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qxb2+,-9992,,,True
+87,JNChGd63,Beginner (<1200),Middlegame,Standard (Human Good),Black,Rxf1,0,Qwen/Qwen2.5-7B-Instruct,e6,False,Rxf1,-852,,,True
+88,8IrCyvz8,Beginner (<1200),Middlegame,Standard (Human Good),White,b4,0,Qwen/Qwen2.5-7B-Instruct,h4,True,Ra1,-560,-606.0,46.0,False
+89,pgLIJR8z,Beginner (<1200),Opening,Standard (Human Good),Black,Kxg7,7,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kxg7,153,,,True
+90,vdAYeErP,Beginner (<1200),Endgame,Standard (Human Good),Black,Kf3,0,Qwen/Qwen2.5-7B-Instruct,e7-e5,False,f1=Q,-9997,,,True
+91,eoley1PP,Beginner (<1200),Middlegame,Standard (Human Good),Black,Nc3,0,Qwen/Qwen2.5-7B-Instruct,h5,True,R2d7,-548,-496.0,52.0,False
+92,3cUjlsBI,Beginner (<1200),Endgame,Standard (Human Good),White,Rg3,11,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rg3,608,,,True
+93,TijAG3fr,Beginner (<1200),Middlegame,Standard (Human Good),White,Nf3,0,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Nf3,79,,,True
+94,p9TqQ1XH,Beginner (<1200),Middlegame,Standard (Human Good),White,Be3,1,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Be3,-56,,,True
+95,7m4QGbNW,Beginner (<1200),Opening,Standard (Human Good),Black,c6,8,Qwen/Qwen2.5-7B-Instruct,e7e5,False,c6,-352,,,True
+96,4z5a3Gjk,Beginner (<1200),Middlegame,Standard (Human Good),Black,Be6,1,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ne7,522,,,True
+97,QrQuErAu,Beginner (<1200),Middlegame,Standard (Human Good),White,Nd8,20,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Bc1,630,,,True
+98,FXpijm6j,Beginner (<1200),Opening,Standard (Human Good),White,Ba2,14,Qwen/Qwen2.5-7B-Instruct,e4,False,Ba2,393,,,True
+99,7gA1hfjS,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bc5,12,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rd7,-738,,,True
+100,EpRDwkh0,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Nf3,555,Qwen/Qwen2.5-7B-Instruct,e7e5,False,f6,36,,,True
+101,8Xo5COHb,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Bxh3,600,Qwen/Qwen2.5-7B-Instruct,h5,True,Rxf3,-54,73.0,127.0,False
+102,dFs8NOxn,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,a1=Q,2000,Qwen/Qwen2.5-7B-Instruct,h6,False,Nxg6,-701,,,True
+103,YPeoxqvc,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Re7,700,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kf6,-154,,,True
+104,c32SgKAp,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Ng6,703,Qwen/Qwen2.5-7B-Instruct,e5,False,Qxd4,-26,,,True
+105,HwdJ2WIA,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,a6,300,Qwen/Qwen2.5-7B-Instruct,e5,False,d5,58,,,True
+106,6ykI4laa,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,f6,429,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bg7,-113,,,True
+107,hXNK2Ljo,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Kc5,525,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Ra6+,-43,,,True
+108,IrU9DOxE,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Kh3,1000,Qwen/Qwen2.5-7B-Instruct,h4,False,Kxh2,-30,,,True
+109,YgNuIPca,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kc7,869,Qwen/Qwen2.5-7B-Instruct,e7e8R,False,Be6,-335,,,True
+110,2e3teCNC,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rb1,414,Qwen/Qwen2.5-7B-Instruct,h6,False,Rh2+,26,,,True
+111,1EDoOfsl,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Bxa4,1008,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rg4,-2,,,True
+112,o0Wt9fv0,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kg8,499,Qwen/Qwen2.5-7B-Instruct,h5,False,Ng7,-135,,,True
+113,ZKndtGE6,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Nxc6,562,Qwen/Qwen2.5-7B-Instruct,e4,False,Qd3,1,,,True
+114,JPyMZPSM,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Kf5,1221,Qwen/Qwen2.5-7B-Instruct,h5,True,Kd6,-446,426.0,872.0,True
+115,MYRSMkOt,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Ne6,602,Qwen/Qwen2.5-7B-Instruct,h6,False,Rc3,15,,,True
+116,LdBZuNXT,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nf3,565,Qwen/Qwen2.5-7B-Instruct,e4,True,dxe5,-68,-195.0,127.0,False
+117,dPzdqoKo,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qxc7,598,Qwen/Qwen2.5-7B-Instruct,e4,False,Qxg7,77,,,True
+118,HfIXXMrW,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kh7,1000,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kxf8,0,,,True
+119,rM25uFV9,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Nb6,260,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b6,55,,,True
+120,by0P5n0p,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Qxe6+,252,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Nf3,13,,,True
+121,uLpoyUF3,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qe3,515,Qwen/Qwen2.5-7B-Instruct,e4,False,d5,148,,,True
+122,agxFxSO9,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,exf6,807,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Rxf6,265,,,True
+123,GfWI7J19,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,cxd5,712,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qxc3+,-243,,,True
+124,Cr3zx5jk,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nd5,213,Qwen/Qwen2.5-7B-Instruct,e4,False,Na4,-40,,,True
+125,0v6V9KOv,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Kxg4,704,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxf2,0,,,True
+126,GdXawNer,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Rfe1,791,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Nd5,37,,,True
+127,1p0isFTX,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nxh8+,987,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Qh4,138,,,True
+128,doPXwgdz,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rb2,517,Qwen/Qwen2.5-7B-Instruct,h5,True,Kg8,1,182.0,181.0,False
+129,tV7EU1ke,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qb3,274,Qwen/Qwen2.5-7B-Instruct,e4,False,b4,28,,,True
+130,fy4JgHq1,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,g5,495,Qwen/Qwen2.5-7B-Instruct,e7e5,False,c6,-18,,,True
+131,1U9IbRNm,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kd6,970,Qwen/Qwen2.5-7B-Instruct,e7e5,False,f5,67,,,True
+132,L3tZsdmL,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,Bd6,676,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxe2,32,,,True
+133,jViWrBjS,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Qg2,1887,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rg8+,9998,,,True
+134,rH9iv128,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Nxb2,1895,Qwen/Qwen2.5-7B-Instruct,e7xe6,False,Re1#,-9999,,,True
+135,7TQiYqiT,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rg5,499,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Rh6,-104,,,True
+136,3HYHJc0U,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kh5,1066,Qwen/Qwen2.5-7B-Instruct,h5,False,Qf6+,-510,,,True
+137,51ZrQSZv,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Bxg5,507,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Bg3,94,,,True
+138,S5mlTYqC,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,dxc4,385,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qe7,-35,,,True
+139,550Gyt5p,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Nbd2,385,Qwen/Qwen2.5-7B-Instruct,e4,False,Bb3,0,,,True
+140,Zws5atcY,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rh6,627,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Be5,-71,,,True
+141,Iz6ENmEE,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Be4,715,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Nd4,-78,,,True
+142,7rwIT2z2,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Bxc6,1000,Qwen/Qwen2.5-7B-Instruct,h4,False,g4,-3,,,True
+143,paJIBDBi,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,Ng4,699,Qwen/Qwen2.5-7B-Instruct,e5,False,Nd5,19,,,True
+144,EfIVAFO3,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,a5,1692,Qwen/Qwen2.5-7B-Instruct,h6,False,Kd6,-324,,,True
+145,6jpTyzaH,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,e3,1048,Qwen/Qwen2.5-7B-Instruct,h5,False,Qh4+,-57,,,True
+146,fxoVPTGL,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Qc8,1331,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Kd7,-297,,,True
+147,J7Rj8Gzk,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rxb4,1078,Qwen/Qwen2.5-7B-Instruct,h5,False,Kd6,-220,,,True
+148,gcSxaw1Q,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rb8,811,Qwen/Qwen2.5-7B-Instruct,h5,True,a5,-28,374.0,402.0,True
+149,omU2ffAi,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Be5,291,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxe3,26,,,True
+150,zOR6L7ga,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Kd5,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Ke5,-9996,,,True
+151,TOwrsEgN,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nxc6,18,Qwen/Qwen2.5-7B-Instruct,Nf3,True,Nxc6,-386,-692.0,306.0,True
+152,tJCefZZ4,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Rxd6,0,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Rxd6,11,,,True
+153,3umt8B5e,Intermediate (1200-1599),Opening,Standard (Human Good),Black,c6,8,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b5,-1,,,True
+154,Ra6DjmvU,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Kf2,14,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Kf1,-575,,,True
+155,SZYIevuM,Intermediate (1200-1599),Opening,Standard (Human Good),Black,a6,0,Qwen/Qwen2.5-7B-Instruct,e5,True,a6,7,184.0,177.0,False
+156,lwx1S0SZ,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nb5,10,Qwen/Qwen2.5-7B-Instruct,e4,True,g4,107,42.0,65.0,False
+157,ehIqoNwM,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rxf8,7,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxf8,542,,,True
+158,hc8ih0ct,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qxd6,13,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Qxd6,-400,,,True
+159,EJKry5mn,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Re1+,0,Qwen/Qwen2.5-7B-Instruct,Rd1,True,Re1+,521,477.0,44.0,False
+160,JcrtLDDy,Intermediate (1200-1599),Opening,Standard (Human Good),White,Ng5,4,Qwen/Qwen2.5-7B-Instruct,e4,False,Nh4,102,,,True
+161,8bWTLXSE,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxf1,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxf1,-608,,,True
+162,PDPxO5Aj,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qc5+,11,Qwen/Qwen2.5-7B-Instruct,Qxd8+,True,Rxb7,294,-429.0,723.0,True
+163,CYaWsDoT,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Kh6,0,Qwen/Qwen2.5-7B-Instruct,e7e8R,False,Kh6,920,,,True
+164,2BaasYGv,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rxd1+,5,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxd1+,-322,,,True
+165,fSAHo7fE,Intermediate (1200-1599),Endgame,Standard (Human Good),Black,Kb2,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Kb1,4039,,,True
+166,opCOwKyR,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxd2,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxd2,-308,,,True
+167,l2hu1l7M,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Kf8,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kf8,539,,,True
+168,8tDVDhqd,Intermediate (1200-1599),Opening,Standard (Human Good),White,O-O,10,Qwen/Qwen2.5-7B-Instruct,e4,False,O-O,178,,,True
+169,nohnkDke,Intermediate (1200-1599),Endgame,Standard (Human Good),Black,Kh6,9,Qwen/Qwen2.5-7B-Instruct,h5,False,Bc3,34,,,True
+170,o3y6FBND,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,fxg3,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,fxg3,-438,,,True
+171,qfrxB9h0,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Kb3,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Kc4,465,,,True
+172,0XcNNhFJ,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rg1,0,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Rxd8+,-793,,,True
+173,2e8sbWAf,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rc5,14,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rc5,216,,,True
+174,zD7TS4pZ,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,bxc6,9,Qwen/Qwen2.5-7B-Instruct,e5,False,bxc6,191,,,True
+175,y7DdkW1A,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxe5,10,Qwen/Qwen2.5-7B-Instruct,e2e4,False,dxe5,470,,,True
+176,CwF3gkGc,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Bxd5,13,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Bxd5,-222,,,True
+177,g0kxRNSs,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nc2,0,Qwen/Qwen2.5-7B-Instruct,e4,False,h3,-4,,,True
+178,bZuLCun9,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Nc6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qh4,939,,,True
+179,O1FUjyda,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,f6,3,Qwen/Qwen2.5-7B-Instruct,Rd1,False,c3,-255,,,True
+180,FY4NFG1l,Intermediate (1200-1599),Opening,Standard (Human Good),Black,Bc5,0,Qwen/Qwen2.5-7B-Instruct,e5,False,Bc5,-93,,,True
+181,fkSAvngj,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxd5,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rxd5,-474,,,True
+182,odZCMDQp,Intermediate (1200-1599),Endgame,Standard (Human Good),White,d6,0,Qwen/Qwen2.5-7B-Instruct,h7,False,d6,3605,,,True
+183,OCBwZFo5,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,c3,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,c3,-830,,,True
+184,SPxzhiqc,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Ng2,0,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Ng2,-700,,,True
+185,D4t8iHT3,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rf5,3,Qwen/Qwen2.5-7B-Instruct,h6,False,Re2,81,,,True
+186,921Du950,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qxc8,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Qxc8,-568,640.0,1208.0,True
+187,AzqYzJBq,Intermediate (1200-1599),Opening,Standard (Human Good),White,Be3,5,Qwen/Qwen2.5-7B-Instruct,e4,False,Be3,139,,,True
+188,yTgUtWlX,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Nf3,1,Qwen/Qwen2.5-7B-Instruct,Qd8,False,Nf3,419,,,True
+189,ew9Skx7H,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Rc8,0,Qwen/Qwen2.5-7B-Instruct,Rd1+,True,Qf4,9998,9996.0,0.0,False
+190,D61MLHzq,Intermediate (1200-1599),Opening,Standard (Human Good),White,cxd5,17,Qwen/Qwen2.5-7B-Instruct,e4,True,Nc3,32,-220.0,252.0,True
+191,9PaT8tIG,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qe5,5,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Qe5,129,,,True
+192,sU5Kcgzi,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Bxe6+,2,Qwen/Qwen2.5-7B-Instruct,e4,False,exf5,574,,,True
+193,4Btn2ITG,Intermediate (1200-1599),Opening,Standard (Human Good),Black,Bg4,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bg4,145,,,True
+194,1L6ivkeG,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qc6+,17,Qwen/Qwen2.5-7B-Instruct,h5,True,h5,0,0.0,0.0,False
+195,J0x2qPxy,Intermediate (1200-1599),Opening,Standard (Human Good),White,Bh4,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Bh4,228,,,True
+196,mqc2UmWG,Intermediate (1200-1599),Opening,Standard (Human Good),White,O-O,0,Qwen/Qwen2.5-7B-Instruct,e4,False,O-O,71,,,True
+197,VPx5nqOi,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qf3,14,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Qf3,-150,,,True
+198,4D5hJJG1,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,fxe3,9,Qwen/Qwen2.5-7B-Instruct,e2e4,False,fxe3,-63,,,True
+199,nAJIAaad,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rdc8,16,Qwen/Qwen2.5-7B-Instruct,e5,True,Rac8,-126,22.0,148.0,False
+200,rY7BzPb7,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Kb6,401,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kd7,20,,,True
+201,6DDmj0gN,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Ra8,503,Qwen/Qwen2.5-7B-Instruct,e4,False,g5+,-4,,,True
+202,ad0i1S5W,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Ke3,521,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Kf3,0,,,True
+203,GhuBMae6,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qh6,1483,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qh7,-738,,,True
+204,rfzkRYz1,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qb6,516,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Qb7,6,,,True
+205,hHa91urb,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Raf1,362,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rd3,-13,,,True
+206,EexqkfV5,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rxe3,1018,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nf4,-175,,,True
+207,t0mWAGTF,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rb8,503,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Rg8+,-119,,,True
+208,CVLXv3BO,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Re8,381,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxc3,6,,,True
+209,XUt8msfY,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Kg6,626,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Be3,5,,,True
+210,PMXEjRuA,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qc7,547,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Bc7,7,,,True
+211,BN76kjBl,Advanced (1600-1999),Opening,Trap (Human Blunder),White,Nxd5,371,Qwen/Qwen2.5-7B-Instruct,e4,True,e3,49,-95.0,144.0,False
+212,IYxw3v8i,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Rc5,296,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxc6,-23,,,True
+213,M0Ogf33T,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rd8,221,Qwen/Qwen2.5-7B-Instruct,e7e5,False,h5,64,,,True
+214,KZME2KRM,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Kg8,1068,Qwen/Qwen2.5-7B-Instruct,h5,False,e2,-77,,,True
+215,wyuLZQk3,Advanced (1600-1999),Opening,Trap (Human Blunder),White,Nd2,518,Qwen/Qwen2.5-7B-Instruct,e4,False,Nf3,34,,,True
+216,QLKsNXau,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,b4,544,Qwen/Qwen2.5-7B-Instruct,Rd1,True,g4,40,-66.0,106.0,False
+217,vYSplnqV,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Nxe6,614,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Qe2,54,,,True
+218,w5rmoaHR,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Bxb4+,408,Qwen/Qwen2.5-7B-Instruct,e7e5,False,fxg5,-63,,,True
+219,Sn4EMMM4,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,f4,223,Qwen/Qwen2.5-7B-Instruct,e7e5,False,fxe4,82,,,True
+220,RJunUOUg,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bg5,631,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Bg4,334,,,True
+221,BesyvHOo,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ne7,682,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qh6,0,,,True
+222,EGBbEenx,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ne5,529,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b5,-11,,,True
+223,fNrLRkCE,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bxg5,832,Qwen/Qwen2.5-7B-Instruct,e4,False,Rh1,321,,,True
+224,FLBjcZFY,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,b5,535,Qwen/Qwen2.5-7B-Instruct,e4,True,Nf3,180,93.0,87.0,False
+225,9GC6XYUD,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rf6,555,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxf2,0,,,True
+226,v1KCrA2L,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,N2c3,257,Qwen/Qwen2.5-7B-Instruct,e4,False,c5,2,,,True
+227,ou4GruMG,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Ka6,384,Qwen/Qwen2.5-7B-Instruct,Q7d6,False,Kb8,0,,,True
+228,ebSMyuMu,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qxf4,909,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Kb1,127,,,True
+229,sc8vztxr,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Kg3,750,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Nxd6,60,,,True
+230,0uLwqw6M,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ra6,608,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ne7,-38,,,True
+231,TPw0H2fE,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qc5,612,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qa4,-6,,,True
+232,p6i3Mz4P,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,exd4,582,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Ne4,44,,,True
+233,01eP39B6,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,h6,852,Qwen/Qwen2.5-7B-Instruct,h5,True,Qxg3,-1,3683.0,1001.0,True
+234,wdBxaiPz,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Nc7,637,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b4,48,,,True
+235,rpxVZLI1,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Ka3,248,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Rf6+,-15,,,True
+236,JaP0Xi3f,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Bc5,537,Qwen/Qwen2.5-7B-Instruct,e5,False,Rh4,9,,,True
+237,QRULJd8j,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qb2,360,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Qc2,58,,,True
+238,hFhwODvV,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Re3,992,Qwen/Qwen2.5-7B-Instruct,h6,False,Rg2,3,,,True
+239,rwZjYPud,Advanced (1600-1999),Opening,Trap (Human Blunder),Black,d5,656,Qwen/Qwen2.5-7B-Instruct,e5,False,hxg4,-90,,,True
+240,ebI2G5WA,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qxf5,1071,Qwen/Qwen2.5-7B-Instruct,e7e8q,False,Qg2,-535,,,True
+241,VT6za9zo,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Nb4,475,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Kg2,-23,,,True
+242,o1mfpRuB,Advanced (1600-1999),Opening,Trap (Human Blunder),Black,h6,649,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxc4,-168,,,True
+243,I5A1zs7T,Advanced (1600-1999),Opening,Trap (Human Blunder),White,h3,288,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Qh4,-14,,,True
+244,9xox2mSO,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qxe2,583,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Nxe2,32,,,True
+245,PGDJ8tcq,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bd6,439,Qwen/Qwen2.5-7B-Instruct,e4,False,Ra1,-67,,,True
+246,1eJ986nY,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bxh6,1075,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Qe3,148,,,True
+247,0AOYqaQC,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rg5,515,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qe6,-69,,,True
+248,E2fsIGSH,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Ne6,617,Qwen/Qwen2.5-7B-Instruct,h5,True,Ne4+,5,494.0,489.0,True
+249,6acb8tDL,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qh4,542,Qwen/Qwen2.5-7B-Instruct,e4,False,Nxe6,2,,,True
+250,goSeKy0h,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Rfe8,0,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Nc6,506,,,True
+251,MOHBxAGe,Advanced (1600-1999),Middlegame,Standard (Human Good),White,f4,6,Qwen/Qwen2.5-7B-Instruct,e4,False,f4,104,,,True
+252,4vnD14Mi,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,f4,19,Qwen/Qwen2.5-7B-Instruct,e7e5,False,f4,-405,,,True
+253,qkfGD5at,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Ne5,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Ne5,-40,,,True
+254,L2q4s6d6,Advanced (1600-1999),Opening,Standard (Human Good),White,Be3,10,Qwen/Qwen2.5-7B-Instruct,e4,False,Be3,125,,,True
+255,mY81aUha,Advanced (1600-1999),Middlegame,Standard (Human Good),White,h3,12,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Ne5,10,,,True
+256,y6RihKEw,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Nf3,7,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Nf3,27,,,True
+257,3rTNPhKx,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qh5+,1,Qwen/Qwen2.5-7B-Instruct,e4,False,Qh5+,443,,,True
+258,CyUulkMe,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qxd6,5,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Qxd6,400,,,True
+259,Pu41tfRd,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kg8,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Kg8,-3814,,,True
+260,pVklBAeY,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Nf1,2,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Nf3,-3,,,True
+261,RTEj952E,Advanced (1600-1999),Opening,Standard (Human Good),Black,Bxd2+,1,Qwen/Qwen2.5-7B-Instruct,e5,True,Be7,60,481.0,421.0,True
+262,ZLGDfAsW,Advanced (1600-1999),Endgame,Standard (Human Good),Black,b2,12,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b2,-590,,,True
+263,a7l7S4UU,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kb1,0,Qwen/Qwen2.5-7B-Instruct,h4,False,Ka1,-9998,,,True
+264,xR0LISs5,Advanced (1600-1999),Endgame,Standard (Human Good),Black,Ke7,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ke7,3,,,True
+265,NXo495sU,Advanced (1600-1999),Endgame,Standard (Human Good),Black,Re3+,0,Qwen/Qwen2.5-7B-Instruct,Re5,True,Rd4+,-1135,-1110.0,0.0,False
+266,nYaol98b,Advanced (1600-1999),Opening,Standard (Human Good),White,c3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,c3,58,,,True
+267,hyGnKLif,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Kh8,0,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Kf8,-14,,,True
+268,BgN5cwi6,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qd6,2,Qwen/Qwen2.5-7B-Instruct,e5,True,e5,-53,-46.0,7.0,False
+269,zUFt2sCU,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxh2+,8,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Bxh2+,23,,,True
+270,3HtgIFBD,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qf5,7,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qf5,-625,,,True
+271,nD72yEOj,Advanced (1600-1999),Endgame,Standard (Human Good),Black,g5,16,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kc5,-273,,,True
+272,1L86yiI2,Advanced (1600-1999),Opening,Standard (Human Good),White,Qc2,2,Qwen/Qwen2.5-7B-Instruct,e4,True,h3,76,-265.0,341.0,True
+273,VcyYSoBz,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Nb6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nb6,482,,,True
+274,80CoR97S,Advanced (1600-1999),Endgame,Standard (Human Good),Black,axb4,1,Qwen/Qwen2.5-7B-Instruct,h5,True,axb4,87,115.0,28.0,False
+275,3qneLqIg,Advanced (1600-1999),Opening,Standard (Human Good),White,Ba2,5,Qwen/Qwen2.5-7B-Instruct,e4,False,Ba2,-31,,,True
+276,ktIO18LT,Advanced (1600-1999),Opening,Standard (Human Good),Black,Be7,2,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Be7,8,,,True
+277,8nh3QDye,Advanced (1600-1999),Opening,Standard (Human Good),White,Rxb1,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxb1,0,,,True
+278,DXkoH7mQ,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qh4+,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Qh6+,448,,,True
+279,0AOYqaQC,Advanced (1600-1999),Opening,Standard (Human Good),Black,Bxf5,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,O-O,-23,,,True
+280,XMEhZIse,Advanced (1600-1999),Middlegame,Standard (Human Good),White,hxg6+,0,Qwen/Qwen2.5-7B-Instruct,R7,False,Be3,696,,,True
+281,BTcM0Bof,Advanced (1600-1999),Opening,Standard (Human Good),Black,Be6,6,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bb7,382,,,True
+282,GUp9aaNv,Advanced (1600-1999),Opening,Standard (Human Good),White,Nxd6+,0,Qwen/Qwen2.5-7B-Instruct,Qf7+,False,Nxd6+,-151,,,True
+283,ieEJCOrz,Advanced (1600-1999),Opening,Standard (Human Good),Black,bxc6,0,Qwen/Qwen2.5-7B-Instruct,e5,False,bxc6,-46,,,True
+284,IZ9FBJyL,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qb7,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qb7,280,,,True
+285,HCVbG7LO,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc3+,6,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxb8,-209,,,True
+286,aCc6oN95,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kh2,0,Qwen/Qwen2.5-7B-Instruct,h7,False,Kf3,-631,,,True
+287,jBkdNHEN,Advanced (1600-1999),Opening,Standard (Human Good),White,d5,11,Qwen/Qwen2.5-7B-Instruct,e4,False,d5,-33,,,True
+288,ZJHMvHw9,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc2,11,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Bxc2,-666,,,True
+289,TIno6B0P,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc3,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxc3,-56,,,True
+290,VgoYOeSc,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qe7,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Ra7,723,,,True
+291,VwXnuvVu,Advanced (1600-1999),Opening,Standard (Human Good),Black,gxh6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,gxh6,97,,,True
+292,7xx7xCg2,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Rh8,10,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rh8,-451,,,True
+293,x4qgtpc7,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Nc8,18,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nc8,-33,,,True
+294,7lAxJKfY,Advanced (1600-1999),Endgame,Standard (Human Good),White,Ke4,1,Qwen/Qwen2.5-7B-Instruct,e4,False,gxf6+,-34,,,True
+295,YzW9QvgC,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,e6,0,Qwen/Qwen2.5-7B-Instruct,e5,True,e6,357,523.0,166.0,False
+296,Sn4EMMM4,Advanced (1600-1999),Opening,Standard (Human Good),White,e3,8,Qwen/Qwen2.5-7B-Instruct,e4,True,e3,91,0.0,91.0,False
+297,hoRYLk5S,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Be3,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Be3,-184,,,True
+298,BOMVJz34,Advanced (1600-1999),Opening,Standard (Human Good),Black,Nxe5,11,Qwen/Qwen2.5-7B-Instruct,e5,False,Nxe5,27,,,True
+299,JHAqM1GN,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qxe3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Qxe3,-42,,,True
+300,jhAwbdiN,Expert (2000+),Middlegame,Trap (Human Blunder),Black,a5,263,Qwen/Qwen2.5-7B-Instruct,c6,True,Rd8,-22,123.0,145.0,False
+301,ER8YaaGl,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rf8,1000,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rb7,4,,,True
+302,oaXtkpYK,Expert (2000+),Middlegame,Trap (Human Blunder),White,e3,465,Qwen/Qwen2.5-7B-Instruct,Qd8,False,Rac1,-44,,,True
+303,zFNLnpXY,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Rd5,348,Qwen/Qwen2.5-7B-Instruct,h5,True,Bxg2,4,335.0,331.0,True
+304,cwkpdXuN,Expert (2000+),Middlegame,Trap (Human Blunder),White,Qe3,489,Qwen/Qwen2.5-7B-Instruct,Ng1xf7+,False,Qxc2,0,,,True
+305,8eakr1Pm,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Nxf5,704,Qwen/Qwen2.5-7B-Instruct,e7e5,False,exf5,-102,,,True
+306,ReILeKSu,Expert (2000+),Middlegame,Trap (Human Blunder),White,Nd2,258,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qe1,-46,,,True
+307,EgzoDz6J,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rf8,366,Qwen/Qwen2.5-7B-Instruct,h5,False,b4,26,,,True
+308,A7T7Yu2q,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bc1,220,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Re5,-39,,,True
+309,kgvQEDR4,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qd8,985,Qwen/Qwen2.5-7B-Instruct,e7e5,False,c4,-204,,,True
+310,I6IYywUQ,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Rfc8,246,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rc7,51,,,True
+311,oSyiyFKk,Expert (2000+),Endgame,Trap (Human Blunder),White,h4,349,Qwen/Qwen2.5-7B-Instruct,h4,True,Bf5,0,-129.0,129.0,False
+312,Jn5MMjIz,Expert (2000+),Opening,Trap (Human Blunder),Black,c5,692,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxe2,-46,,,True
+313,mBTIzdbw,Expert (2000+),Middlegame,Trap (Human Blunder),White,Ng5,888,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Rb1,-226,,,True
+314,sG6czlUr,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rxc4,496,Qwen/Qwen2.5-7B-Instruct,h5,False,Rc1+,0,,,True
+315,temF2teJ,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bxh6,343,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Bxf6,-39,,,True
+316,YTJcf8sg,Expert (2000+),Middlegame,Trap (Human Blunder),White,gxf4,900,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Ne6,323,,,True
+317,NcFa7DxZ,Expert (2000+),Middlegame,Trap (Human Blunder),Black,hxg6,981,Qwen/Qwen2.5-7B-Instruct,e7e5,False,fxg6,26,,,True
+318,euSROANl,Expert (2000+),Middlegame,Trap (Human Blunder),Black,d3,557,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kg8,47,,,True
+319,SKCjKKfb,Expert (2000+),Opening,Trap (Human Blunder),White,Bd3,288,Qwen/Qwen2.5-7B-Instruct,e4,False,e5,27,,,True
+320,rHaXd8jr,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Nxe4,409,Qwen/Qwen2.5-7B-Instruct,e7e5,False,a5,12,,,True
+321,amUz8W3y,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qxh4,511,Qwen/Qwen2.5-7B-Instruct,e5,False,e4,-46,,,True
+322,1MhsanRw,Expert (2000+),Middlegame,Trap (Human Blunder),White,Be5,630,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Rd2,-17,,,True
+323,TcEpwY1S,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rd1,904,Qwen/Qwen2.5-7B-Instruct,Rd1,True,f4,-17,-635.0,618.0,True
+324,AXrGikZq,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rd4,551,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,e7,108,,,True
+325,bNayvKsg,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bc5,548,Qwen/Qwen2.5-7B-Instruct,Rd1,True,Bf2,87,-644.0,731.0,True
+326,7njvY4oq,Expert (2000+),Endgame,Trap (Human Blunder),Black,Ke8,1000,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kf8,3,,,True
+327,hfoazig0,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bg5,446,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Qg2,17,,,True
+328,gNzBMKH5,Expert (2000+),Endgame,Trap (Human Blunder),White,Nc4,473,Qwen/Qwen2.5-7B-Instruct,Ng5,False,Ne4,-107,,,True
+329,YbhboQmN,Expert (2000+),Middlegame,Trap (Human Blunder),White,Nxe4,458,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Qxf4,-36,,,True
+330,CC67yUqi,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Bh4+,630,Qwen/Qwen2.5-7B-Instruct,e7e5,False,f5,29,,,True
+331,T4FUKrBq,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bh4,1486,Qwen/Qwen2.5-7B-Instruct,e4,False,Bc1,510,,,True
+332,LkxSatFr,Expert (2000+),Middlegame,Trap (Human Blunder),White,g5,513,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Qxe7,-75,,,True
+333,KhLD9krX,Expert (2000+),Middlegame,Trap (Human Blunder),White,Qc2,724,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Nxe4,52,,,True
+334,209AN84D,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Ne4,510,Qwen/Qwen2.5-7B-Instruct,e7e5,False,g5,-78,,,True
+335,VmeDPEYP,Expert (2000+),Opening,Trap (Human Blunder),Black,Nxd4,439,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ng3,-135,,,True
+336,xt9ddME4,Expert (2000+),Middlegame,Trap (Human Blunder),Black,a6,285,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rg4,17,,,True
+337,SNcFRlEn,Expert (2000+),Middlegame,Trap (Human Blunder),Black,g6,271,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxh5,-31,,,True
+338,7Y6T2WXf,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rh8+,678,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qe2,142,,,True
+339,oaDE4msF,Expert (2000+),Opening,Trap (Human Blunder),White,f3,923,Qwen/Qwen2.5-7B-Instruct,e4,False,Qf3,23,,,True
+340,3XpU1Gpo,Expert (2000+),Opening,Trap (Human Blunder),White,Nbd2,222,Qwen/Qwen2.5-7B-Instruct,e4,False,Nh4,-46,,,True
+341,hIXyrymy,Expert (2000+),Middlegame,Trap (Human Blunder),White,Ra4,367,Qwen/Qwen2.5-7B-Instruct,Rd8,False,e6,0,,,True
+342,J6t9vvLj,Expert (2000+),Opening,Trap (Human Blunder),Black,Rc8,676,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxc3,34,,,True
+343,iDJ8DV4r,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Kf8,762,Qwen/Qwen2.5-7B-Instruct,e7e8Q,False,Kh8,-213,,,True
+344,PM3v9Jd5,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qe6,293,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bh5,62,,,True
+345,nwXXb2fN,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Bc5,500,Qwen/Qwen2.5-7B-Instruct,h6,True,a5,41,108.0,67.0,False
+346,0XT0nGpt,Expert (2000+),Endgame,Trap (Human Blunder),White,h6,990,Qwen/Qwen2.5-7B-Instruct,h7,False,Kf4,450,,,True
+347,2egKQin3,Expert (2000+),Endgame,Trap (Human Blunder),White,Rg2,1000,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Kf2,0,,,True
+348,IwXP1odw,Expert (2000+),Endgame,Trap (Human Blunder),White,Kc3,524,Qwen/Qwen2.5-7B-Instruct,h1h8,False,Rh1+,0,,,True
+349,5YYGjUUT,Expert (2000+),Endgame,Trap (Human Blunder),White,Nc3,371,Qwen/Qwen2.5-7B-Instruct,e4,False,Ne3,-42,,,True
+350,AOCuebGA,Expert (2000+),Middlegame,Standard (Human Good),White,Bxf6,15,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Bxf6,163,,,True
+351,SsBk8Bei,Expert (2000+),Middlegame,Standard (Human Good),Black,Kxf8,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Kxf8,4427,,,True
+352,K8ZUgBQs,Expert (2000+),Endgame,Standard (Human Good),Black,Kf4,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rc7+,0,,,True
+353,lBahSzKW,Expert (2000+),Opening,Standard (Human Good),White,Bxc4,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Bxc4,36,,,True
+354,JGlUR2OC,Expert (2000+),Endgame,Standard (Human Good),White,Rd8,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Rd8,575,,,True
+355,GQxl9Ctm,Expert (2000+),Opening,Standard (Human Good),White,O-O,0,Qwen/Qwen2.5-7B-Instruct,e4,False,c3,154,,,True
+356,VslwYCbt,Expert (2000+),Middlegame,Standard (Human Good),White,Rxd6,0,Qwen/Qwen2.5-7B-Instruct,Rd8,True,Rd1,633,13.0,620.0,True
+357,rvwOo19d,Expert (2000+),Middlegame,Standard (Human Good),White,b3,8,Qwen/Qwen2.5-7B-Instruct,e7e8Q,False,b3,-14,,,True
+358,HXNkCeZ0,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxb5,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Rxb5,114,371.0,257.0,True
+359,7TDNJaqY,Expert (2000+),Opening,Standard (Human Good),White,Bg3,2,Qwen/Qwen2.5-7B-Instruct,e4,False,Bg3,-7,,,True
+360,XMNW76qL,Expert (2000+),Middlegame,Standard (Human Good),White,Nd3,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Bxd4,15,,,True
+361,OLBGnsuo,Expert (2000+),Middlegame,Standard (Human Good),Black,e6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rfd8,342,,,True
+362,1cfroFfR,Expert (2000+),Endgame,Standard (Human Good),White,Bg5,10,Qwen/Qwen2.5-7B-Instruct,h7+,True,Bg5,0,-491.0,491.0,True
+363,oIlG3k51,Expert (2000+),Middlegame,Standard (Human Good),Black,Raf6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Raf6,-22,,,True
+364,XQsh1ksn,Expert (2000+),Middlegame,Standard (Human Good),White,Re8+,0,Qwen/Qwen2.5-7B-Instruct,Rd1,True,Re8+,907,153.0,754.0,True
+365,IwXP1odw,Expert (2000+),Middlegame,Standard (Human Good),White,Rxe3,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rxe3,-13,,,True
+366,hHu1fBHY,Expert (2000+),Opening,Standard (Human Good),Black,a6,3,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qd8,121,,,True
+367,ORU2dXjo,Expert (2000+),Middlegame,Standard (Human Good),White,Qe2,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Rxg6,558,,,True
+368,ID3ioz6Y,Expert (2000+),Middlegame,Standard (Human Good),White,Rfc1,9,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rxf7+,533,,,True
+369,OJZpSuk8,Expert (2000+),Opening,Standard (Human Good),Black,Qc7,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qc7,60,,,True
+370,hC5sqmKs,Expert (2000+),Middlegame,Standard (Human Good),Black,Qxe8,5,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qxe8,-335,,,True
+371,FQDNI3m6,Expert (2000+),Middlegame,Standard (Human Good),White,c4,3,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rad1,0,,,True
+372,pCIyTXuZ,Expert (2000+),Endgame,Standard (Human Good),White,a5,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Ra6,0,,,True
+373,E8bA0FQJ,Expert (2000+),Endgame,Standard (Human Good),Black,Qh5+,0,Qwen/Qwen2.5-7B-Instruct,g7g8,False,Kf1,-3548,,,True
+374,duQVfCju,Expert (2000+),Middlegame,Standard (Human Good),White,Qg5+,0,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qg5+,778,,,True
+375,LcBlOie9,Expert (2000+),Endgame,Standard (Human Good),Black,Rd2,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Rd2,-490,-494.0,0.0,False
+376,gAibPf00,Expert (2000+),Middlegame,Standard (Human Good),Black,Qxc3+,6,Qwen/Qwen2.5-7B-Instruct,e5,True,Qxc3+,-97,110.0,207.0,True
+377,g07qVSAb,Expert (2000+),Middlegame,Standard (Human Good),White,Qh4,10,Qwen/Qwen2.5-7B-Instruct,e4,False,Qh4,288,,,True
+378,WOdVLtgW,Expert (2000+),Opening,Standard (Human Good),Black,Nc6,0,Qwen/Qwen2.5-7B-Instruct,e6,True,Nc6,60,85.0,25.0,False
+379,3tmGB4wE,Expert (2000+),Middlegame,Standard (Human Good),White,Nf7,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Nf7,267,,,True
+380,eVS49pgz,Expert (2000+),Middlegame,Standard (Human Good),White,Rh3+,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Qf1+,568,,,True
+381,HKnbdVu7,Expert (2000+),Endgame,Standard (Human Good),Black,Ra3,11,Qwen/Qwen2.5-7B-Instruct,e5,True,g5,498,675.0,177.0,False
+382,5pbvwAUo,Expert (2000+),Middlegame,Standard (Human Good),White,Bxf3,9,Qwen/Qwen2.5-7B-Instruct,e4,False,Bxf3,135,,,True
+383,N6er7pgs,Expert (2000+),Middlegame,Standard (Human Good),Black,Bc4,7,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ne5,-77,,,True
+384,RCQ1gE8K,Expert (2000+),Middlegame,Standard (Human Good),Black,fxe6,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,fxe6,625,,,True
+385,qI3cuMdA,Expert (2000+),Middlegame,Standard (Human Good),White,Bxc7,3,Qwen/Qwen2.5-7B-Instruct,e4,False,Bxc7,105,,,True
+386,FI4p4xlx,Expert (2000+),Middlegame,Standard (Human Good),Black,O-O,7,Qwen/Qwen2.5-7B-Instruct,e7e5,False,O-O,13,,,True
+387,Qn8H3GzW,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxa1+,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Rxa1+,10,1349.0,990.0,True
+388,8CQYiA9H,Expert (2000+),Opening,Standard (Human Good),White,b4,12,Qwen/Qwen2.5-7B-Instruct,e4,False,b4,34,,,True
+389,InszbBtJ,Expert (2000+),Opening,Standard (Human Good),White,O-O,10,Qwen/Qwen2.5-7B-Instruct,e4,True,O-O,15,-137.0,152.0,False
+390,Hcv6sQvJ,Expert (2000+),Opening,Standard (Human Good),White,Be2,5,Qwen/Qwen2.5-7B-Instruct,e4,False,Qb3,28,,,True
+391,g8UHghgl,Expert (2000+),Endgame,Standard (Human Good),White,Ne3,2,Qwen/Qwen2.5-7B-Instruct,e4,False,Ne3,-28,,,True
+392,Iqb7IEBm,Expert (2000+),Opening,Standard (Human Good),Black,Qxb3,8,Qwen/Qwen2.5-7B-Instruct,e5,True,Qxb3,32,567.0,535.0,True
+393,nhYtJk51,Expert (2000+),Endgame,Standard (Human Good),Black,Qf1+,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Qf1+,492,,,True
+394,hH8jxXx7,Expert (2000+),Middlegame,Standard (Human Good),White,bxc3,6,Qwen/Qwen2.5-7B-Instruct,e4,True,bxc3,20,-526.0,546.0,True
+395,SOZXHMeH,Expert (2000+),Middlegame,Standard (Human Good),White,Bg5,0,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,Bg5,-53,,,True
+396,1iN6H0dH,Expert (2000+),Middlegame,Standard (Human Good),Black,Nxe5,10,Qwen/Qwen2.5-7B-Instruct,e7e5,False,e6,39,,,True
+397,3SkT3MWE,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxc5,19,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxc5,362,,,True
+398,i5xvrrXB,Expert (2000+),Middlegame,Standard (Human Good),White,cxd5,6,Qwen/Qwen2.5-7B-Instruct,e2e4,False,cxd5,145,,,True
+399,argmDoug,Expert (2000+),Endgame,Standard (Human Good),Black,b4,12,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Kf5,0,,,True
+400,TlGhoRTz,Master,Middlegame,Trap (Human Blunder),White,Bxf6,333,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Nf3,85,,,True
+401,pCn0PhKo,Master,Middlegame,Trap (Human Blunder),White,Qf1,573,Qwen/Qwen2.5-7B-Instruct,Rd1,True,b3,-18,-229.0,211.0,True
+402,gC2h9emI,Master,Middlegame,Trap (Human Blunder),Black,Nd4,360,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b5,-107,,,True
+403,LdWiG5v0,Master,Middlegame,Trap (Human Blunder),Black,Nc4,483,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b4,50,,,True
+404,1eJWeYme,Master,Middlegame,Trap (Human Blunder),Black,Kc6,1000,Qwen/Qwen2.5-7B-Instruct,h5,False,Ke6,0,,,True
+405,VZY2iMBx,Master,Endgame,Trap (Human Blunder),White,Re1,733,Qwen/Qwen2.5-7B-Instruct,e4,False,g4,382,,,True
+406,eHQSOmkt,Master,Middlegame,Trap (Human Blunder),White,a5,822,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rc2,512,,,True
+407,zTjPsxaz,Master,Middlegame,Trap (Human Blunder),Black,f4,233,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Qd8,6,,,True
+408,lm4P5Az3,Master,Endgame,Trap (Human Blunder),Black,Nxf5,478,Qwen/Qwen2.5-7B-Instruct,e7-e5,False,Kxh5,17,,,True
+409,KyaaTD1d,Master,Middlegame,Trap (Human Blunder),White,Rd2,671,Qwen/Qwen2.5-7B-Instruct,e4,False,Be5,153,,,True
+410,BAzJYKjZ,Master,Endgame,Trap (Human Blunder),White,f7,998,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Re4,0,,,True
+411,Q2kNYrRS,Master,Middlegame,Trap (Human Blunder),White,Bxc6+,254,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Bd3,-29,,,True
+412,R3LYTbiX,Master,Middlegame,Trap (Human Blunder),Black,N7g6,274,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b6,-98,,,True
+413,OElev3Sw,Master,Middlegame,Trap (Human Blunder),Black,O-O,216,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxc4,57,,,True
+414,p7hJrfrn,Master,Middlegame,Trap (Human Blunder),Black,Bf4,293,Qwen/Qwen2.5-7B-Instruct,e7e5,False,f5,4,,,True
+415,aN4Q7OWe,Master,Middlegame,Trap (Human Blunder),White,Rd3,714,Qwen/Qwen2.5-7B-Instruct,Rd1,False,Qe4,250,,,True
+416,PRN10jZH,Master,Middlegame,Trap (Human Blunder),Black,Bxf1,994,Qwen/Qwen2.5-7B-Instruct,h5,False,Qxg3+,5,,,True
+417,8T3s3JLR,Master,Middlegame,Trap (Human Blunder),Black,Rb8,269,Qwen/Qwen2.5-7B-Instruct,e7e8R,False,Be4,48,,,True
+418,8T3s3JLR,Master,Middlegame,Trap (Human Blunder),Black,f6,537,Qwen/Qwen2.5-7B-Instruct,e5,False,Rb6,56,,,True
+419,j4pgp7ti,Master,Middlegame,Trap (Human Blunder),White,f5,248,Qwen/Qwen2.5-7B-Instruct,e4,True,Nf5,-30,-135.0,105.0,False
+420,iuMa6x9a,Master,Middlegame,Trap (Human Blunder),White,axb4+,1000,Qwen/Qwen2.5-7B-Instruct,Q7d6,False,Qb8,0,,,True
+421,1eJWeYme,Master,Middlegame,Trap (Human Blunder),Black,Ne5,596,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ne7,-120,,,True
+422,2egKQin3,Master,Endgame,Trap (Human Blunder),Black,Ne3,467,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nf4,7,,,True
+423,jYcrRDph,Master,Middlegame,Trap (Human Blunder),Black,Bf8,251,Qwen/Qwen2.5-7B-Instruct,e5,False,Be5,22,,,True
+424,zka4GpcU,Master,Middlegame,Trap (Human Blunder),Black,Ra5,481,Qwen/Qwen2.5-7B-Instruct,h5,True,f6,0,402.0,402.0,True
+425,8yevxV3g,Master,Middlegame,Trap (Human Blunder),White,Rd4,570,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,f7,31,,,True
+426,LdWiG5v0,Master,Middlegame,Trap (Human Blunder),Black,f6,494,Qwen/Qwen2.5-7B-Instruct,e7e5,False,b4,132,,,True
+427,iTc78dBO,Master,Middlegame,Trap (Human Blunder),Black,Qxe4,371,Qwen/Qwen2.5-7B-Instruct,e5,False,Bh5,-132,,,True
+428,jYcrRDph,Master,Middlegame,Trap (Human Blunder),Black,Ne2+,640,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rd1+,78,,,True
+429,POWzuiby,Master,Opening,Trap (Human Blunder),White,b4,400,Qwen/Qwen2.5-7B-Instruct,e4,False,c4,-13,,,True
+430,ZF1cGy6M,Master,Endgame,Trap (Human Blunder),Black,Ke3,401,Qwen/Qwen2.5-7B-Instruct,h7,False,Ke5,-1,,,True
+431,KbNM4NqY,Master,Middlegame,Trap (Human Blunder),Black,Nd4,470,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Ne7,-55,,,True
+432,VINix0sY,Master,Middlegame,Trap (Human Blunder),Black,Nxe4,541,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nc5,20,,,True
+433,8yevxV3g,Master,Middlegame,Trap (Human Blunder),White,Ng5,870,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,f7+,0,,,True
+434,VokuhANy,Master,Endgame,Trap (Human Blunder),White,Kg4,518,Qwen/Qwen2.5-7B-Instruct,h1h8,False,Kh2,0,,,True
+435,p7hJrfrn,Master,Middlegame,Trap (Human Blunder),Black,Kf8,273,Qwen/Qwen2.5-7B-Instruct,e5,False,Bb6,-9,,,True
+436,6uJfxxMz,Master,Middlegame,Trap (Human Blunder),White,Qb3+,381,Qwen/Qwen2.5-7B-Instruct,Ng1,False,Nxe4,-57,,,True
+437,sUSOdYNL,Master,Opening,Trap (Human Blunder),Black,c5,522,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nc6,-137,,,True
+438,2egKQin3,Master,Middlegame,Trap (Human Blunder),Black,Nd7,584,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Rb4,-107,,,True
+439,PRN10jZH,Master,Middlegame,Trap (Human Blunder),Black,h5,446,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Re1,-12,,,True
+440,ZEl1H0t2,Master,Middlegame,Trap (Human Blunder),Black,Bxf2,962,Qwen/Qwen2.5-7B-Instruct,h5,False,h4,-362,,,True
+441,2egKQin3,Master,Middlegame,Trap (Human Blunder),Black,h6,476,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qb8,47,,,True
+442,4CN7WyVY,Master,Middlegame,Trap (Human Blunder),White,f4,996,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Ra5,-13,,,True
+443,VZY2iMBx,Master,Endgame,Trap (Human Blunder),White,Ra2,788,Qwen/Qwen2.5-7B-Instruct,e4,False,Rd2,58,,,True
+444,VokuhANy,Master,Middlegame,Trap (Human Blunder),White,Qh4,628,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Qf3,-79,,,True
+445,aN4Q7OWe,Master,Middlegame,Trap (Human Blunder),White,Re2,792,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Bd2,96,,,True
+446,MwJmYfMD,Master,Middlegame,Trap (Human Blunder),Black,Nf4,501,Qwen/Qwen2.5-7B-Instruct,h5,False,Re2,-63,,,True
+447,z30p2rr9,Master,Middlegame,Trap (Human Blunder),White,gxf6,525,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Bc4+,125,,,True
+448,KkCHxQcX,Master,Endgame,Trap (Human Blunder),White,Bg3,501,Qwen/Qwen2.5-7B-Instruct,e4,False,Bf2,-50,,,True
+449,pCn0PhKo,Master,Middlegame,Trap (Human Blunder),White,Qxd5,249,Qwen/Qwen2.5-7B-Instruct,Rd8,False,c3,-13,,,True
+450,iuMa6x9a,Master,Opening,Standard (Human Good),White,Nf3,0,Qwen/Qwen2.5-7B-Instruct,Nf3,True,Nf3,94,74.0,20.0,False
+451,W5EU7lWE,Master,Endgame,Standard (Human Good),White,Kxe6,16,Qwen/Qwen2.5-7B-Instruct,h4,False,Kxe6,487,,,True
+452,o5owWY28,Master,Middlegame,Standard (Human Good),White,Kh1,14,Qwen/Qwen2.5-7B-Instruct,e4,False,Be3,53,,,True
+453,7O2d7zQV,Master,Middlegame,Standard (Human Good),White,Rb8+,0,Qwen/Qwen2.5-7B-Instruct,Rd1,True,Rh1,233,138.0,95.0,False
+454,RwnA4sW6,Master,Middlegame,Standard (Human Good),White,Rbc1,2,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rbc1,-61,,,True
+455,tqgYHvbQ,Master,Middlegame,Standard (Human Good),White,Qa6+,7,Qwen/Qwen2.5-7B-Instruct,e4,False,Qa6+,-392,,,True
+456,hDu5gwJ4,Master,Middlegame,Standard (Human Good),Black,Qc6,8,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bxa2,-25,,,True
+457,bBj2cdg8,Master,Middlegame,Standard (Human Good),White,Ng4,12,Qwen/Qwen2.5-7B-Instruct,e4,False,Ng6,687,,,True
+458,jm8F7BnW,Master,Opening,Standard (Human Good),White,c3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,c3,110,,,True
+459,yeeXr1Y3,Master,Endgame,Standard (Human Good),White,Be6+,0,Qwen/Qwen2.5-7B-Instruct,h8b1,False,Ke2,391,,,True
+460,lm4P5Az3,Master,Middlegame,Standard (Human Good),Black,Ne7,9,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxg3,-45,,,True
+461,7O2d7zQV,Master,Middlegame,Standard (Human Good),White,Ne2,11,Qwen/Qwen2.5-7B-Instruct,e4,False,Ne2,72,,,True
+462,pCn0PhKo,Master,Middlegame,Standard (Human Good),White,Qxe4,0,Qwen/Qwen2.5-7B-Instruct,R7,False,Qxe4,7,,,True
+463,4ozTGtvS,Master,Middlegame,Standard (Human Good),White,bxc3,0,Qwen/Qwen2.5-7B-Instruct,e4,True,bxc3,-3,-390.0,387.0,True
+464,hdaXsMJ0,Master,Middlegame,Standard (Human Good),White,gxf6,15,Qwen/Qwen2.5-7B-Instruct,Ng1xf7,False,gxf6,423,,,True
+465,5U1VRw7x,Master,Middlegame,Standard (Human Good),White,Bxd7+,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Bxd7+,9998,,,True
+466,Taw2edDG,Master,Middlegame,Standard (Human Good),Black,Rg8,14,Qwen/Qwen2.5-7B-Instruct,h5,False,Red8,0,,,True
+467,Q2kNYrRS,Master,Opening,Standard (Human Good),White,Bxd2,3,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Bxd2,44,,,True
+468,9ptWPkNs,Master,Endgame,Standard (Human Good),Black,Kd5,0,Qwen/Qwen2.5-7B-Instruct,e7e8R,False,Kd5,-130,,,True
+469,vWO5IlHb,Master,Opening,Standard (Human Good),White,h5,0,Qwen/Qwen2.5-7B-Instruct,e4,False,dxe6,44,,,True
+470,7YfnWslL,Master,Middlegame,Standard (Human Good),White,Ke2,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Ke2,-701,,,True
+471,9ptWPkNs,Master,Endgame,Standard (Human Good),Black,Bb1+,0,Qwen/Qwen2.5-7B-Instruct,h5,False,Be4+,-9988,,,True
+472,uliGGtbS,Master,Endgame,Standard (Human Good),Black,Ra5,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Ra2,499,496.0,0.0,False
+473,Va5dl4zH,Master,Middlegame,Standard (Human Good),Black,Rhc8,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Ne8,-6,,,True
+474,4UY6jcdm,Master,Opening,Standard (Human Good),White,Nf3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,f5,160,,,True
+475,4WOQW2Ts,Master,Endgame,Standard (Human Good),White,Nc3,0,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Ng3,3377,,,True
+476,sOHRNlLW,Master,Middlegame,Standard (Human Good),Black,Qc2,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Rxf1+,-649,,,True
+477,RwnA4sW6,Master,Middlegame,Standard (Human Good),White,N1c3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,N1c3,59,,,True
+478,4GMAfDEQ,Master,Middlegame,Standard (Human Good),Black,bxc3,5,Qwen/Qwen2.5-7B-Instruct,e7e5,False,bxc3,-300,,,True
+479,Yv99fwPV,Master,Endgame,Standard (Human Good),Black,Kxd8,1,Qwen/Qwen2.5-7B-Instruct,h5,False,Kxd8,-578,,,True
+480,pCn0PhKo,Master,Middlegame,Standard (Human Good),White,hxg6+,8,Qwen/Qwen2.5-7B-Instruct,Rd8,False,Be3,-71,,,True
+481,CESXHPa0,Master,Middlegame,Standard (Human Good),Black,Rhg8,0,Qwen/Qwen2.5-7B-Instruct,Nb6,False,Ne4,253,,,True
+482,QlA2hjvJ,Master,Middlegame,Standard (Human Good),White,Ne5,4,Qwen/Qwen2.5-7B-Instruct,e4,False,Ne5,119,,,True
+483,zTjPsxaz,Master,Middlegame,Standard (Human Good),Black,Qd5,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Qd5,38,,,True
+484,upJNeRPT,Master,Endgame,Standard (Human Good),Black,Re2,0,Qwen/Qwen2.5-7B-Instruct,Re5,True,Re2,-132,574.0,706.0,True
+485,lm4P5Az3,Master,Middlegame,Standard (Human Good),Black,g6,0,Qwen/Qwen2.5-7B-Instruct,h6,False,b6,0,,,True
+486,Pi6GtYPi,Master,Opening,Standard (Human Good),Black,g5,4,Qwen/Qwen2.5-7B-Instruct,e7e5,False,g5,-146,,,True
+487,jz1O86zn,Master,Opening,Standard (Human Good),White,Bg2,0,Qwen/Qwen2.5-7B-Instruct,Ng1,True,e4,16,-393.0,409.0,True
+488,VZY2iMBx,Master,Endgame,Standard (Human Good),White,Rb7,8,Qwen/Qwen2.5-7B-Instruct,Ng1xf3,False,Rc8,304,,,True
+489,kXpJ83ew,Master,Middlegame,Standard (Human Good),Black,Kxh5,0,Qwen/Qwen2.5-7B-Instruct,e7e6,False,Kxh5,-404,,,True
+490,o5owWY28,Master,Opening,Standard (Human Good),White,c3,0,Qwen/Qwen2.5-7B-Instruct,e4,False,Nf3,4,,,True
+491,eHQSOmkt,Master,Middlegame,Standard (Human Good),White,Rc2,14,Qwen/Qwen2.5-7B-Instruct,e2e4,False,Rc2,503,,,True
+492,HABzoqUC,Master,Middlegame,Standard (Human Good),Black,Bb4,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Bb4,-91,,,True
+493,j4pgp7ti,Master,Middlegame,Standard (Human Good),White,Bc1,19,Qwen/Qwen2.5-7B-Instruct,e4,False,g5,100,,,True
+494,ZEl1H0t2,Master,Middlegame,Standard (Human Good),Black,Qd7,0,Qwen/Qwen2.5-7B-Instruct,h5,True,Bd4,-287,-165.0,122.0,False
+495,bZKi2gYi,Master,Opening,Standard (Human Good),White,axb5,4,Qwen/Qwen2.5-7B-Instruct,e4,False,O-O,29,,,True
+496,D0PlQsVK,Master,Middlegame,Standard (Human Good),White,Be3,12,Qwen/Qwen2.5-7B-Instruct,e4,False,Nc3,50,,,True
+497,Yv99fwPV,Master,Opening,Standard (Human Good),Black,Nxe5,0,Qwen/Qwen2.5-7B-Instruct,e7e5,False,Nxe5,111,,,True
+498,1h5wmLz3,Master,Endgame,Standard (Human Good),Black,h1=Q,0,Qwen/Qwen2.5-7B-Instruct,e7xe5,False,h1=Q,-9995,,,True
+499,kOcw7jOw,Master,Middlegame,Standard (Human Good),White,Rxb7,4,Qwen/Qwen2.5-7B-Instruct,e4,False,Rxb7,12,,,True

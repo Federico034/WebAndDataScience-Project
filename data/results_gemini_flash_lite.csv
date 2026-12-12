@@ -1,0 +1,501 @@
+benchmark_idx,game_id,elo_bracket,phase,position_type,player_color,human_move_san,human_cpl,model_name,llm_move_san,is_legal_move,stockfish_best_move,sf_eval_before_cp,sf_eval_after_cp,llm_cpl,llm_blundered
+0,KovvD5EG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Bf6,1303,gemini-3.5-flash-lite,Nxe5,True,Nxe5,-544,-518.0,26.0,False
+1,R7UOIVv4,Beginner (<1200),Endgame,Trap (Human Blunder),Black,Kc8,530,gemini-3.5-flash-lite,Nb5,True,Kc6,0,543.0,543.0,True
+2,wSAVZSiq,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Nxf4,611,gemini-3.5-flash-lite,Bxf4,True,Bd3,162,-303.0,465.0,True
+3,BRFgbw8B,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qg5,863,gemini-3.5-flash-lite,Qd7,True,Qf7,-334,-325.0,9.0,False
+4,2LxBeOSG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,c3,347,gemini-3.5-flash-lite,Re8,False,Rfe8,12,,,True
+5,mSPe9BFU,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nc4,1051,gemini-3.5-flash-lite,Qb2,True,Nd3+,-857,-625.0,232.0,True
+6,YnPMirZ7,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qd4+,1584,gemini-3.5-flash-lite,Qd4+,True,Rd7+,9998,-438.0,1438.0,True
+7,7DSMx6Qm,Beginner (<1200),Opening,Trap (Human Blunder),Black,d6,510,gemini-3.5-flash-lite,Qxd4+,True,Qxd4+,-23,-14.0,9.0,False
+8,DI8dlX4n,Beginner (<1200),Opening,Trap (Human Blunder),White,d6,588,gemini-3.5-flash-lite,Nd6+,True,dxe6,74,-521.0,595.0,True
+9,gJ6mFhqa,Beginner (<1200),Opening,Trap (Human Blunder),White,Nc3,538,gemini-3.5-flash-lite,Qd2,True,Nd2,-16,-592.0,576.0,True
+10,1JzzAwPp,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Qxb5,962,gemini-3.5-flash-lite,Qxb5,True,Nc6,-170,541.0,711.0,True
+11,Uk3H0Ads,Beginner (<1200),Endgame,Trap (Human Blunder),White,Ke5,371,gemini-3.5-flash-lite,Nd6+,True,Ke3,0,-435.0,435.0,True
+12,6FASTQQU,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qc4,547,gemini-3.5-flash-lite,Qxd6,True,Qd1,134,-542.0,676.0,True
+13,yv5rIjZz,Beginner (<1200),Middlegame,Trap (Human Blunder),White,f4,1100,gemini-3.5-flash-lite,Bf2,True,Nh3,402,-229.0,631.0,True
+14,OAVGLTMr,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rd7+,1152,gemini-3.5-flash-lite,Bf6+,True,Rf1,448,426.0,22.0,False
+15,nfDq2GUn,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,f3,2000,gemini-3.5-flash-lite,Qg1+,True,Qd2+,-287,9997.0,1287.0,True
+16,XovbLByi,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,f3,2000,gemini-3.5-flash-lite,Rd7,False,Rh6+,-983,,,True
+17,bMAEnzTG,Beginner (<1200),Opening,Trap (Human Blunder),Black,d6,321,gemini-3.5-flash-lite,d5,True,d5,-43,-37.0,6.0,False
+18,eWaSocSH,Beginner (<1200),Endgame,Trap (Human Blunder),White,Qxd1+,852,gemini-3.5-flash-lite,Qa2+,True,Qa4+,0,0.0,0.0,False
+19,506P4SFz,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bd7,476,gemini-3.5-flash-lite,c6,True,c6,-55,-42.0,13.0,False
+20,O8tgDqy5,Beginner (<1200),Opening,Trap (Human Blunder),White,Qf6,531,gemini-3.5-flash-lite,Qxf7+,True,Be3,31,-698.0,729.0,True
+21,sWRLpErN,Beginner (<1200),Opening,Trap (Human Blunder),Black,g6,1209,gemini-3.5-flash-lite,Q,False,Qxg2,-278,,,True
+22,OwugFlWS,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rde1,1153,gemini-3.5-flash-lite,Rxd6,False,c3,258,,,True
+23,oGAg9VEA,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qc6,452,gemini-3.5-flash-lite,Qxf7+,True,Qe3,38,-607.0,645.0,True
+24,YYZW6Twd,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nxd4,665,gemini-3.5-flash-lite,Qxc5,True,Kd7,-66,-21.0,45.0,False
+25,Pq8kWvlr,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qb2,626,gemini-3.5-flash-lite,Bxg7,True,Bxg7,193,214.0,0.0,False
+26,uLTq4sQy,Beginner (<1200),Middlegame,Trap (Human Blunder),White,O-O,268,gemini-3.5-flash-lite,Nf3,True,Bh5,-7,-85.0,78.0,False
+27,ZRgNtjGK,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Bxf7+,1555,gemini-3.5-flash-lite,Qf8+,True,Qxf4,429,-9994.0,1429.0,True
+28,ZHV5hzPZ,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Bxg4,337,gemini-3.5-flash-lite,Bxg4,True,f3,78,-264.0,342.0,True
+29,aRob4EzG,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bg4,393,gemini-3.5-flash-lite,Nxd5,True,Na5,-126,-50.0,76.0,False
+30,a7e2kCqR,Beginner (<1200),Opening,Trap (Human Blunder),White,b4,665,gemini-3.5-flash-lite,Nc3,True,Qh5+,186,-22.0,208.0,True
+31,hrnUersG,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qe6,1281,gemini-3.5-flash-lite,Nxf3+,True,Nxf3+,-253,-235.0,18.0,False
+32,Md9ojJXB,Beginner (<1200),Opening,Trap (Human Blunder),Black,Bxc3,306,gemini-3.5-flash-lite,Qh4+,True,Qh4+,-72,-67.0,5.0,False
+33,6T2KxmxY,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Rf7,914,gemini-3.5-flash-lite,N7f6,True,Nxc3,-201,284.0,485.0,True
+34,fVt2p96N,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ne4,528,gemini-3.5-flash-lite,Nxd4,True,e4,-105,-92.0,13.0,False
+35,AQvjoakB,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ne4,300,gemini-3.5-flash-lite,bxc5,True,bxc5,-36,-55.0,0.0,False
+36,RJ7LhlsG,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Nc4,880,gemini-3.5-flash-lite,Ng6,True,Ng6,-234,-221.0,13.0,False
+37,ubzg8gTi,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qf4+,1222,gemini-3.5-flash-lite,Qg5xf7+,False,Rxf7,557,,,True
+38,QoAU2zIY,Beginner (<1200),Opening,Trap (Human Blunder),White,Nf3,488,gemini-3.5-flash-lite,dxe5,True,dxe5,200,202.0,0.0,False
+39,kqXdObIN,Beginner (<1200),Opening,Trap (Human Blunder),White,Bh4,445,gemini-3.5-flash-lite,exd5,True,b4,-17,-23.0,6.0,False
+40,SDXZGfUJ,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,Kf7,756,gemini-3.5-flash-lite,Qe1+,True,Qe1+,0,0.0,0.0,False
+41,kWPgzKM4,Beginner (<1200),Opening,Trap (Human Blunder),Black,Qg6,467,gemini-3.5-flash-lite,Qb6,True,Qg7,-158,226.0,384.0,True
+42,iQmzLmj8,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qf6,1167,gemini-3.5-flash-lite,Qe8+,True,Qxh4,512,-616.0,1128.0,True
+43,WzgD0dNK,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qxa7,1904,gemini-3.5-flash-lite,Rd5+,True,Rb2,537,517.0,20.0,False
+44,Wil20LEE,Beginner (<1200),Middlegame,Trap (Human Blunder),Black,cxd6,1144,gemini-3.5-flash-lite,Qd1+,True,Qd1+,-460,-492.0,0.0,False
+45,IbhY97TH,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Nxc5,1161,gemini-3.5-flash-lite,Rb8,True,g3,389,368.0,21.0,False
+46,0IlapNC0,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Qxg6,1291,gemini-3.5-flash-lite,Ng5,True,h4,407,-217.0,624.0,True
+47,Q0LzaqLa,Beginner (<1200),Opening,Trap (Human Blunder),Black,g6,232,gemini-3.5-flash-lite,e6,True,e6,76,73.0,0.0,False
+48,HWbmZiRf,Beginner (<1200),Opening,Trap (Human Blunder),Black,Ng8,677,gemini-3.5-flash-lite,g8g7,False,Rg8,-84,,,True
+49,ySLypR8h,Beginner (<1200),Middlegame,Trap (Human Blunder),White,Rh1,1341,gemini-3.5-flash-lite,exf6,True,axb5,330,-809.0,1139.0,True
+50,da2f8AjF,Beginner (<1200),Middlegame,Standard (Human Good),White,Qxh6,0,gemini-3.5-flash-lite,Rxd2,False,Qxh6,-497,,,True
+51,CQJknkTA,Beginner (<1200),Middlegame,Standard (Human Good),White,Ke1,0,gemini-3.5-flash-lite,Ke1,True,Ke1,-9999,-9999.0,0.0,False
+52,AIv3a60j,Beginner (<1200),Opening,Standard (Human Good),White,c3,3,gemini-3.5-flash-lite,c3,True,c3,180,186.0,0.0,False
+53,AUH3ZJuV,Beginner (<1200),Endgame,Standard (Human Good),Black,hxg5,0,gemini-3.5-flash-lite,hxg5,True,hxg5,254,295.0,41.0,False
+54,XqdSszl7,Beginner (<1200),Middlegame,Standard (Human Good),White,Re1,0,gemini-3.5-flash-lite,Rxd1,True,h3,-1919,-9995.0,0.0,False
+55,iQ2DtSjQ,Beginner (<1200),Middlegame,Standard (Human Good),Black,Rh3+,19,gemini-3.5-flash-lite,Rh3+,True,Rh3+,-662,-653.0,9.0,False
+56,qs7pbQPp,Beginner (<1200),Middlegame,Standard (Human Good),White,f3,8,gemini-3.5-flash-lite,Ke2,True,Ke2,456,409.0,47.0,False
+57,uIrcHBJ1,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bxc6,0,gemini-3.5-flash-lite,Bxf7,True,Bxc6,1224,9998.0,0.0,False
+58,9BaLx94X,Beginner (<1200),Middlegame,Standard (Human Good),White,Rfd1,0,gemini-3.5-flash-lite,Nxf7,True,Nxf7,-1245,-1266.0,0.0,False
+59,HRvUNrrZ,Beginner (<1200),Middlegame,Standard (Human Good),Black,Nxe3,1,gemini-3.5-flash-lite,Rxe3,True,Nxe3,-324,-6.0,318.0,True
+60,IE91baDo,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bc8,0,gemini-3.5-flash-lite,Bd5,True,Bd5,769,1066.0,231.0,True
+61,AcVyQ7yj,Beginner (<1200),Endgame,Standard (Human Good),Black,Kf4,14,gemini-3.5-flash-lite,Rh6+,True,Ke2,633,667.0,34.0,False
+62,euK8ZdDd,Beginner (<1200),Endgame,Standard (Human Good),White,Kg1,0,gemini-3.5-flash-lite,Kg1,True,Kg1,-9996,-9996.0,0.0,False
+63,bFHGrkAf,Beginner (<1200),Middlegame,Standard (Human Good),White,Nxg5,0,gemini-3.5-flash-lite,Nxg5,True,Nxg5,317,331.0,0.0,False
+64,iQ2DtSjQ,Beginner (<1200),Middlegame,Standard (Human Good),Black,axb6,14,gemini-3.5-flash-lite,Rd8,True,axb6,-543,-400.0,143.0,False
+65,w4ftOzhm,Beginner (<1200),Endgame,Standard (Human Good),Black,Rb1+,0,gemini-3.5-flash-lite,Ne4,True,Rb1+,-9996,-9995.0,0.0,False
+66,2KYhyVU2,Beginner (<1200),Opening,Standard (Human Good),Black,Qc8,0,gemini-3.5-flash-lite,Qf6,True,Qc8,-361,-123.0,238.0,True
+67,UqOUY0Lk,Beginner (<1200),Middlegame,Standard (Human Good),Black,Be7,0,gemini-3.5-flash-lite,Kd8,True,Kf7,-1021,-1043.0,0.0,False
+68,pSTcQylK,Beginner (<1200),Opening,Standard (Human Good),White,Nxc7,16,gemini-3.5-flash-lite,Nxf6+,True,Nxc7,362,-401.0,763.0,True
+69,CVr86rcF,Beginner (<1200),Opening,Standard (Human Good),Black,exf5,4,gemini-3.5-flash-lite,exf5,True,exf5,-412,-432.0,0.0,False
+70,cVwfpRxv,Beginner (<1200),Endgame,Standard (Human Good),Black,f6,1,gemini-3.5-flash-lite,Kf6,True,Nd3,-484,-502.0,0.0,False
+71,lwB2Zz8G,Beginner (<1200),Endgame,Standard (Human Good),White,Qg4+,0,gemini-3.5-flash-lite,Qd7+,True,b7,9995,9987.0,0.0,False
+72,sPUQFnD6,Beginner (<1200),Opening,Standard (Human Good),White,hxg5,0,gemini-3.5-flash-lite,Bxf7+,True,hxg5,112,-366.0,478.0,True
+73,FwmaIssf,Beginner (<1200),Middlegame,Standard (Human Good),White,Qxf7,0,gemini-3.5-flash-lite,Qa8+,True,Qxf7,961,706.0,255.0,True
+74,HRvUNrrZ,Beginner (<1200),Endgame,Standard (Human Good),White,Ke2,0,gemini-3.5-flash-lite,Kd1,False,Kf2,-9995,,,True
+75,jSPhQxfR,Beginner (<1200),Opening,Standard (Human Good),White,Qe4,0,gemini-3.5-flash-lite,Qg3,True,Qe4,46,-87.0,133.0,False
+76,I1vHY2bP,Beginner (<1200),Middlegame,Standard (Human Good),White,Bxb7,0,gemini-3.5-flash-lite,Bxb7,True,Bxb7,469,481.0,0.0,False
+77,kfK4Xw6e,Beginner (<1200),Middlegame,Standard (Human Good),Black,Kg6,9,gemini-3.5-flash-lite,Kg6,True,Kg6,-453,-463.0,0.0,False
+78,fxauukE2,Beginner (<1200),Middlegame,Standard (Human Good),White,Ne4,0,gemini-3.5-flash-lite,Ne4,True,Ne4,93,86.0,7.0,False
+79,cPcpcP5N,Beginner (<1200),Middlegame,Standard (Human Good),White,Nxe4,12,gemini-3.5-flash-lite,Nxe4,True,Nxe4,720,711.0,9.0,False
+80,e4pkGk3l,Beginner (<1200),Endgame,Standard (Human Good),Black,e4,0,gemini-3.5-flash-lite,Qb7+,True,e4,-3622,551.0,1551.0,True
+81,YtJWcBQ8,Beginner (<1200),Middlegame,Standard (Human Good),White,Bxh6,0,gemini-3.5-flash-lite,Qxg6+,True,Rxg6+,1061,897.0,103.0,False
+82,jrYMr8I8,Beginner (<1200),Endgame,Standard (Human Good),Black,Ke8,0,gemini-3.5-flash-lite,Rxh8,False,Ke8,701,,,True
+83,cspX6RLI,Beginner (<1200),Endgame,Standard (Human Good),White,Rg2,2,gemini-3.5-flash-lite,Rg8,True,Rd7,4,-3.0,7.0,False
+84,f15dRrVn,Beginner (<1200),Opening,Standard (Human Good),White,O-O,2,gemini-3.5-flash-lite,Be2,True,a4,-58,-74.0,16.0,False
+85,g7WltQTN,Beginner (<1200),Middlegame,Standard (Human Good),White,Ba6,0,gemini-3.5-flash-lite,Qxe7,True,Qxe7,9998,9999.0,0.0,False
+86,7VreR1CC,Beginner (<1200),Middlegame,Standard (Human Good),Black,Qxb2+,0,gemini-3.5-flash-lite,Rd7,True,Qxb2+,-9987,9999.0,2000.0,True
+87,JNChGd63,Beginner (<1200),Middlegame,Standard (Human Good),Black,Rxf1,0,gemini-3.5-flash-lite,Rg5+,True,c3,-857,-839.0,18.0,False
+88,8IrCyvz8,Beginner (<1200),Middlegame,Standard (Human Good),White,b4,0,gemini-3.5-flash-lite,b4,True,Ra1,-557,-578.0,21.0,False
+89,pgLIJR8z,Beginner (<1200),Opening,Standard (Human Good),Black,Kxg7,7,gemini-3.5-flash-lite,Kxg7,True,Kxg7,157,163.0,6.0,False
+90,vdAYeErP,Beginner (<1200),Endgame,Standard (Human Good),Black,Kf3,0,gemini-3.5-flash-lite,Ra4+,False,f1=Q,-9996,,,True
+91,eoley1PP,Beginner (<1200),Middlegame,Standard (Human Good),Black,Nc3,0,gemini-3.5-flash-lite,Kf8,True,R2d7,-532,-508.0,24.0,False
+92,3cUjlsBI,Beginner (<1200),Endgame,Standard (Human Good),White,Rg3,11,gemini-3.5-flash-lite,Rxh7+,True,Rg3,584,265.0,319.0,True
+93,TijAG3fr,Beginner (<1200),Middlegame,Standard (Human Good),White,Nf3,0,gemini-3.5-flash-lite,Bxd4,True,Nf3,78,25.0,53.0,False
+94,p9TqQ1XH,Beginner (<1200),Middlegame,Standard (Human Good),White,Be3,1,gemini-3.5-flash-lite,O-O,True,Be3,-89,-270.0,181.0,False
+95,7m4QGbNW,Beginner (<1200),Opening,Standard (Human Good),Black,c6,8,gemini-3.5-flash-lite,c6,True,c6,-404,-478.0,0.0,False
+96,4z5a3Gjk,Beginner (<1200),Middlegame,Standard (Human Good),Black,Be6,1,gemini-3.5-flash-lite,Kf8,True,Be6,535,554.0,19.0,False
+97,QrQuErAu,Beginner (<1200),Middlegame,Standard (Human Good),White,Nd8,20,gemini-3.5-flash-lite,Ke4,True,Ke4,655,671.0,0.0,False
+98,FXpijm6j,Beginner (<1200),Opening,Standard (Human Good),White,Ba2,14,gemini-3.5-flash-lite,Bf7,True,Ba2,408,-116.0,524.0,True
+99,7gA1hfjS,Beginner (<1200),Middlegame,Standard (Human Good),Black,Bc5,12,gemini-3.5-flash-lite,Rd8,True,Bd6,-752,-710.0,42.0,False
+100,EpRDwkh0,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Nf3,555,gemini-3.5-flash-lite,f6,True,Nc4+,31,57.0,26.0,False
+101,8Xo5COHb,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Bxh3,600,gemini-3.5-flash-lite,Rxf3,True,Rxf3,-64,-53.0,11.0,False
+102,dFs8NOxn,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,a1=Q,2000,gemini-3.5-flash-lite,Nxg6,True,Nxg6,-692,-736.0,0.0,False
+103,YPeoxqvc,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Re7,700,gemini-3.5-flash-lite,Re7,True,Kf8,-153,601.0,754.0,True
+104,c32SgKAp,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Ng6,703,gemini-3.5-flash-lite,Kh8,True,Qxd4,-38,258.0,296.0,True
+105,HwdJ2WIA,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,a6,300,gemini-3.5-flash-lite,d5,True,d5,44,48.0,4.0,False
+106,6ykI4laa,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,f6,429,gemini-3.5-flash-lite,Bh6,True,Bg7,-105,51.0,156.0,False
+107,hXNK2Ljo,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Kc5,525,gemini-3.5-flash-lite,Ra6+,True,Ra6+,-48,-22.0,0.0,False
+108,IrU9DOxE,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Kh3,1000,gemini-3.5-flash-lite,Kxh2,True,Kxh2,-2,-63.0,61.0,False
+109,YgNuIPca,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kc7,869,gemini-3.5-flash-lite,Ke7,True,Be6,-282,9995.0,1282.0,True
+110,2e3teCNC,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rb1,414,gemini-3.5-flash-lite,Rh2+,True,Rh2+,19,16.0,0.0,False
+111,1EDoOfsl,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Bxa4,1008,gemini-3.5-flash-lite,Rg4,True,Rg4,-7,-1.0,6.0,False
+112,o0Wt9fv0,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kg8,499,gemini-3.5-flash-lite,Ng7,True,Ng7,-144,-122.0,22.0,False
+113,ZKndtGE6,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Nxc6,562,gemini-3.5-flash-lite,Nb3,True,Qd2,3,-204.0,207.0,True
+114,JPyMZPSM,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Kf5,1221,gemini-3.5-flash-lite,Kd5,True,Kd6,-460,-482.0,0.0,False
+115,MYRSMkOt,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Ne6,602,gemini-3.5-flash-lite,Ra2,True,N8d7,7,21.0,14.0,False
+116,LdBZuNXT,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nf3,565,gemini-3.5-flash-lite,Nf3,True,dxe5,-68,-404.0,336.0,True
+117,dPzdqoKo,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qxc7,598,gemini-3.5-flash-lite,Qxe7+,True,Qxg7,78,8.0,70.0,False
+118,HfIXXMrW,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kh7,1000,gemini-3.5-flash-lite,Kxf8,True,Kxf8,0,0.0,0.0,False
+119,rM25uFV9,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Nb6,260,gemini-3.5-flash-lite,Nc6,True,b6,54,49.0,0.0,False
+120,by0P5n0p,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Qxe6+,252,gemini-3.5-flash-lite,Qxg7+,True,Nf3,-3,-685.0,682.0,True
+121,uLpoyUF3,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qe3,515,gemini-3.5-flash-lite,Qxe6+,True,d5,146,-485.0,631.0,True
+122,agxFxSO9,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,exf6,807,gemini-3.5-flash-lite,Rxf6,True,Rxf6,269,282.0,0.0,False
+123,GfWI7J19,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,cxd5,712,gemini-3.5-flash-lite,Qxc3+,True,Qxc3+,-242,-254.0,0.0,False
+124,Cr3zx5jk,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nd5,213,gemini-3.5-flash-lite,Na4,True,Na4,-49,-50.0,1.0,False
+125,0v6V9KOv,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Kxg4,704,gemini-3.5-flash-lite,Kxf2,False,Bxf2,0,,,True
+126,GdXawNer,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Rfe1,791,gemini-3.5-flash-lite,Nd5,True,Nd5,64,70.0,0.0,False
+127,1p0isFTX,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Nxh8+,987,gemini-3.5-flash-lite,Qxh7,True,Qh4,121,-610.0,731.0,True
+128,doPXwgdz,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rb2,517,gemini-3.5-flash-lite,Rg1e1,False,Kg8,3,,,True
+129,tV7EU1ke,Intermediate (1200-1599),Opening,Trap (Human Blunder),White,Qb3,274,gemini-3.5-flash-lite,Nf3,True,Nf3,12,15.0,0.0,False
+130,fy4JgHq1,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,g5,495,gemini-3.5-flash-lite,Bc5,True,c6,-43,181.0,224.0,True
+131,1U9IbRNm,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kd6,970,gemini-3.5-flash-lite,f5,True,f5,40,41.0,1.0,False
+132,L3tZsdmL,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,Bd6,676,gemini-3.5-flash-lite,Bxe2,True,Bxe2,20,32.0,12.0,False
+133,jViWrBjS,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Qg2,1887,gemini-3.5-flash-lite,Rh8+,False,Rg8+,9998,,,True
+134,rH9iv128,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Nxb2,1895,gemini-3.5-flash-lite,Re1#,True,Re1#,-9999,-10000.0,0.0,False
+135,7TQiYqiT,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rg5,499,gemini-3.5-flash-lite,Rg5,True,Rh6,-93,220.0,313.0,True
+136,3HYHJc0U,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Kh5,1066,gemini-3.5-flash-lite,Kh5,True,Kf7,-478,142.0,620.0,True
+137,51ZrQSZv,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Bxg5,507,gemini-3.5-flash-lite,Bg3,True,Bg3,74,81.0,0.0,False
+138,S5mlTYqC,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,dxc4,385,gemini-3.5-flash-lite,Bf6,True,Qe7,-30,28.0,58.0,False
+139,550Gyt5p,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Nbd2,385,gemini-3.5-flash-lite,Bxf7+,True,Bb3,-4,-396.0,392.0,True
+140,Zws5atcY,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rh6,627,gemini-3.5-flash-lite,Rh6,True,Be5,-63,568.0,631.0,True
+141,Iz6ENmEE,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),White,Be4,715,gemini-3.5-flash-lite,Qe2+,True,Nd4,-74,-143.0,69.0,False
+142,7rwIT2z2,Intermediate (1200-1599),Endgame,Trap (Human Blunder),White,Bxc6,1000,gemini-3.5-flash-lite,Bf3,True,g4,0,-557.0,557.0,True
+143,paJIBDBi,Intermediate (1200-1599),Opening,Trap (Human Blunder),Black,Ng4,699,gemini-3.5-flash-lite,Ne8,True,Nd5,2,96.0,94.0,False
+144,EfIVAFO3,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,a5,1692,gemini-3.5-flash-lite,Kd6,True,Kd6,-335,-363.0,0.0,False
+145,6jpTyzaH,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,e3,1048,gemini-3.5-flash-lite,Qg1+,True,Qh4+,-90,0.0,90.0,False
+146,fxoVPTGL,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Qc8,1331,gemini-3.5-flash-lite,Kd7,True,Kd7,-320,-313.0,7.0,False
+147,J7Rj8Gzk,Intermediate (1200-1599),Endgame,Trap (Human Blunder),Black,Rxb4,1078,gemini-3.5-flash-lite,Rd4,True,Kd6,-231,462.0,693.0,True
+148,gcSxaw1Q,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Rb8,811,gemini-3.5-flash-lite,Ne2,True,a5,-20,559.0,579.0,True
+149,omU2ffAi,Intermediate (1200-1599),Middlegame,Trap (Human Blunder),Black,Be5,291,gemini-3.5-flash-lite,Rxe3,True,Rxe3,25,10.0,0.0,False
+150,zOR6L7ga,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Kd5,0,gemini-3.5-flash-lite,Kc7,False,Ke7,-9997,,,True
+151,TOwrsEgN,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nxc6,18,gemini-3.5-flash-lite,Nxc6,True,Nxc6,-358,-355.0,0.0,False
+152,tJCefZZ4,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Rxd6,0,gemini-3.5-flash-lite,Re7+,True,Rxd6,8,-450.0,458.0,True
+153,3umt8B5e,Intermediate (1200-1599),Opening,Standard (Human Good),Black,c6,8,gemini-3.5-flash-lite,Nb6,True,c5,-3,15.0,18.0,False
+154,Ra6DjmvU,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Kf2,14,gemini-3.5-flash-lite,Ne4,True,Ne4,-534,-617.0,83.0,False
+155,SZYIevuM,Intermediate (1200-1599),Opening,Standard (Human Good),Black,a6,0,gemini-3.5-flash-lite,e6,True,a6,2,24.0,22.0,False
+156,lwx1S0SZ,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nb5,10,gemini-3.5-flash-lite,Nxd7,True,g4,44,-16.0,60.0,False
+157,ehIqoNwM,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rxf8,7,gemini-3.5-flash-lite,Rxf8,True,Rxf8,577,551.0,0.0,False
+158,hc8ih0ct,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qxd6,13,gemini-3.5-flash-lite,Qxf3,True,Qxd6,-479,267.0,746.0,True
+159,EJKry5mn,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Re1+,0,gemini-3.5-flash-lite,Re1+,True,Re1+,564,619.0,0.0,False
+160,JcrtLDDy,Intermediate (1200-1599),Opening,Standard (Human Good),White,Ng5,4,gemini-3.5-flash-lite,Ng5,True,Nh4,89,34.0,55.0,False
+161,8bWTLXSE,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxf1,0,gemini-3.5-flash-lite,Rxf1,True,Rxf1,-578,-588.0,10.0,False
+162,PDPxO5Aj,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qc5+,11,gemini-3.5-flash-lite,Rxb7,True,Rxb7,267,313.0,0.0,False
+163,CYaWsDoT,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Kh6,0,gemini-3.5-flash-lite,Kh6,True,Kh6,902,925.0,23.0,False
+164,2BaasYGv,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rxd1+,5,gemini-3.5-flash-lite,Rxd1+,True,Rxd1+,-338,-344.0,0.0,False
+165,fSAHo7fE,Intermediate (1200-1599),Endgame,Standard (Human Good),Black,Kb2,0,gemini-3.5-flash-lite,Kb2,True,Kb1,3987,3990.0,0.0,False
+166,opCOwKyR,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxd2,0,gemini-3.5-flash-lite,Qxd5,False,Rxd2,-266,,,True
+167,l2hu1l7M,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Kf8,0,gemini-3.5-flash-lite,Kf8,True,Kf8,538,547.0,9.0,False
+168,8tDVDhqd,Intermediate (1200-1599),Opening,Standard (Human Good),White,O-O,10,gemini-3.5-flash-lite,O-O,True,Qd3,194,218.0,0.0,False
+169,nohnkDke,Intermediate (1200-1599),Endgame,Standard (Human Good),Black,Kh6,9,gemini-3.5-flash-lite,Bc3,True,Kh6,38,37.0,0.0,False
+170,o3y6FBND,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,fxg3,0,gemini-3.5-flash-lite,fxg3,True,fxg3,-421,-442.0,21.0,False
+171,qfrxB9h0,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Kb3,0,gemini-3.5-flash-lite,Qe7+,False,Kc4,460,,,True
+172,0XcNNhFJ,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rg1,0,gemini-3.5-flash-lite,Rxd8+,True,Rxd8+,-821,-802.0,0.0,False
+173,2e8sbWAf,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rc5,14,gemini-3.5-flash-lite,Rc5,True,Rc5,212,210.0,2.0,False
+174,zD7TS4pZ,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,bxc6,9,gemini-3.5-flash-lite,bxc6,True,bxc6,217,209.0,0.0,False
+175,y7DdkW1A,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxe5,10,gemini-3.5-flash-lite,Rxe5,True,Qd3,476,485.0,0.0,False
+176,CwF3gkGc,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Bxd5,13,gemini-3.5-flash-lite,Bxd5,True,Bxd5,-234,-219.0,15.0,False
+177,g0kxRNSs,Intermediate (1200-1599),Opening,Standard (Human Good),White,Nc2,0,gemini-3.5-flash-lite,d4,True,h3,-3,-40.0,37.0,False
+178,bZuLCun9,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Nc6,0,gemini-3.5-flash-lite,Nc6,True,Nd7,966,971.0,5.0,False
+179,O1FUjyda,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,f6,3,gemini-3.5-flash-lite,f6,True,c3,-277,-287.0,10.0,False
+180,FY4NFG1l,Intermediate (1200-1599),Opening,Standard (Human Good),Black,Bc5,0,gemini-3.5-flash-lite,Qg5+,True,Bc5,-91,820.0,911.0,True
+181,fkSAvngj,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Rxd5,0,gemini-3.5-flash-lite,Rxd5,True,Rxd5,-483,-472.0,0.0,False
+182,odZCMDQp,Intermediate (1200-1599),Endgame,Standard (Human Good),White,d6,0,gemini-3.5-flash-lite,Qh1,True,d6,9986,813.0,187.0,False
+183,OCBwZFo5,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,c3,0,gemini-3.5-flash-lite,Ne3,False,c3,-839,,,True
+184,SPxzhiqc,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Ng2,0,gemini-3.5-flash-lite,Ne6,False,Ng2,-692,,,True
+185,D4t8iHT3,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rf5,3,gemini-3.5-flash-lite,Rf5,True,Re2,65,66.0,1.0,False
+186,921Du950,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qxc8,0,gemini-3.5-flash-lite,Qxc8,True,Qxc8,-546,-584.0,0.0,False
+187,AzqYzJBq,Intermediate (1200-1599),Opening,Standard (Human Good),White,Be3,5,gemini-3.5-flash-lite,Bxd7+,False,Be3,120,,,True
+188,yTgUtWlX,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Nf3,1,gemini-3.5-flash-lite,Nf3,True,Nf3,422,426.0,0.0,False
+189,ew9Skx7H,Intermediate (1200-1599),Endgame,Standard (Human Good),White,Rc8,0,gemini-3.5-flash-lite,Qb3+,True,Qe5,9998,9994.0,0.0,False
+190,D61MLHzq,Intermediate (1200-1599),Opening,Standard (Human Good),White,cxd5,17,gemini-3.5-flash-lite,Nc3,True,e3,27,35.0,0.0,False
+191,9PaT8tIG,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qe5,5,gemini-3.5-flash-lite,Nf7,True,Qe5,44,-637.0,681.0,True
+192,sU5Kcgzi,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Bxe6+,2,gemini-3.5-flash-lite,Bxe6+,True,exf5,596,540.0,56.0,False
+193,4Btn2ITG,Intermediate (1200-1599),Opening,Standard (Human Good),Black,Bg4,0,gemini-3.5-flash-lite,Bg4,True,Bc5,138,136.0,0.0,False
+194,1L6ivkeG,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Qc6+,17,gemini-3.5-flash-lite,Qe6,True,h5,0,0.0,0.0,False
+195,J0x2qPxy,Intermediate (1200-1599),Opening,Standard (Human Good),White,Bh4,0,gemini-3.5-flash-lite,Bxf6,True,Bh4,194,126.0,68.0,False
+196,mqc2UmWG,Intermediate (1200-1599),Opening,Standard (Human Good),White,O-O,0,gemini-3.5-flash-lite,Ng5,True,O-O,70,34.0,36.0,False
+197,VPx5nqOi,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,Qf3,14,gemini-3.5-flash-lite,Rxd3,False,Qxd3,-128,,,True
+198,4D5hJJG1,Intermediate (1200-1599),Middlegame,Standard (Human Good),White,fxe3,9,gemini-3.5-flash-lite,Nc3,True,fxe3,-53,-56.0,3.0,False
+199,nAJIAaad,Intermediate (1200-1599),Middlegame,Standard (Human Good),Black,Rdc8,16,gemini-3.5-flash-lite,Rac8,True,Rac8,-114,-109.0,5.0,False
+200,rY7BzPb7,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Kb6,401,gemini-3.5-flash-lite,Kd7,True,Kd7,4,0.0,0.0,False
+201,6DDmj0gN,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Ra8,503,gemini-3.5-flash-lite,g5+,True,g5+,-6,-3.0,0.0,False
+202,ad0i1S5W,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Ke3,521,gemini-3.5-flash-lite,Ke3,True,Kg3,0,-289.0,289.0,True
+203,GhuBMae6,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qh6,1483,gemini-3.5-flash-lite,Qh6,True,Qh7,-670,342.0,1012.0,True
+204,rfzkRYz1,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qb6,516,gemini-3.5-flash-lite,Qb8,True,Qd7,7,3.0,0.0,False
+205,hHa91urb,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Raf1,362,gemini-3.5-flash-lite,Rf4f2,False,Rd3,-15,,,True
+206,EexqkfV5,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rxe3,1018,gemini-3.5-flash-lite,Ng3,True,Nf4,-203,-75.0,128.0,False
+207,t0mWAGTF,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rb8,503,gemini-3.5-flash-lite,O-O-O,True,Bc8,-113,-52.0,61.0,False
+208,CVLXv3BO,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Re8,381,gemini-3.5-flash-lite,Bxc3,True,Bxc3,14,14.0,0.0,False
+209,XUt8msfY,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Kg6,626,gemini-3.5-flash-lite,Bf2,True,Be3,6,8.0,2.0,False
+210,PMXEjRuA,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qc7,547,gemini-3.5-flash-lite,Qc5,True,Bxa5,-2,-3.0,1.0,False
+211,BN76kjBl,Advanced (1600-1999),Opening,Trap (Human Blunder),White,Nxd5,371,gemini-3.5-flash-lite,e4,True,e3,48,-83.0,131.0,False
+212,IYxw3v8i,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Rc5,296,gemini-3.5-flash-lite,Rxc6,True,Rxc6,-4,-5.0,1.0,False
+213,M0Ogf33T,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rd8,221,gemini-3.5-flash-lite,Kf8,True,h5,50,158.0,108.0,False
+214,KZME2KRM,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Kg8,1068,gemini-3.5-flash-lite,Qe4,True,e2,-89,0.0,89.0,False
+215,wyuLZQk3,Advanced (1600-1999),Opening,Trap (Human Blunder),White,Nd2,518,gemini-3.5-flash-lite,Bxe4,True,Nf3,20,21.0,0.0,False
+216,QLKsNXau,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,b4,544,gemini-3.5-flash-lite,Qd6+,True,g4,32,-696.0,728.0,True
+217,vYSplnqV,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Nxe6,614,gemini-3.5-flash-lite,Qxg6,True,Qd1,44,-553.0,597.0,True
+218,w5rmoaHR,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Bxb4+,408,gemini-3.5-flash-lite,Bxb4+,True,fxg5,-41,292.0,333.0,True
+219,Sn4EMMM4,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,f4,223,gemini-3.5-flash-lite,fxe4,True,fxe4,69,91.0,22.0,False
+220,RJunUOUg,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bg5,631,gemini-3.5-flash-lite,Rxd8,True,Rxd8,317,334.0,0.0,False
+221,BesyvHOo,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ne7,682,gemini-3.5-flash-lite,Qh6,True,Qh6,0,0.0,0.0,False
+222,EGBbEenx,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ne5,529,gemini-3.5-flash-lite,Kg7,True,b5,0,252.0,252.0,True
+223,fNrLRkCE,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bxg5,832,gemini-3.5-flash-lite,Rh1,True,Rh1,332,317.0,15.0,False
+224,FLBjcZFY,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,b5,535,gemini-3.5-flash-lite,b5,True,Nf3,179,-127.0,306.0,True
+225,9GC6XYUD,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rf6,555,gemini-3.5-flash-lite,Rxf2,True,Rxf2,-20,-13.0,7.0,False
+226,v1KCrA2L,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,N2c3,257,gemini-3.5-flash-lite,N4c3,True,c5,-27,-93.0,66.0,False
+227,ou4GruMG,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Ka6,384,gemini-3.5-flash-lite,Qxe8+,False,Kb8,0,,,True
+228,ebSMyuMu,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qxf4,909,gemini-3.5-flash-lite,Qxf4,True,Kb1,129,-594.0,723.0,True
+229,sc8vztxr,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Kg3,750,gemini-3.5-flash-lite,Nf6+,True,Nxd6,64,-537.0,601.0,True
+230,0uLwqw6M,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Ra6,608,gemini-3.5-flash-lite,Bxe5,True,Ne7,-4,468.0,472.0,True
+231,TPw0H2fE,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qc5,612,gemini-3.5-flash-lite,Re1+,True,Kh7,-2,569.0,571.0,True
+232,p6i3Mz4P,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,exd4,582,gemini-3.5-flash-lite,Qxd7+,False,Ne4,105,,,True
+233,01eP39B6,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,h6,852,gemini-3.5-flash-lite,Qg6+,True,Qxg3,-7,488.0,495.0,True
+234,wdBxaiPz,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Nc7,637,gemini-3.5-flash-lite,Be7,True,b4,38,37.0,0.0,False
+235,rpxVZLI1,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Ka3,248,gemini-3.5-flash-lite,Rf6+,True,Rf6+,-21,-14.0,0.0,False
+236,JaP0Xi3f,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Bc5,537,gemini-3.5-flash-lite,Rh5,True,Rh4,-30,0.0,30.0,False
+237,QRULJd8j,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qb2,360,gemini-3.5-flash-lite,Rcd1,True,Qc2,7,-615.0,622.0,True
+238,hFhwODvV,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Re3,992,gemini-3.5-flash-lite,Re7,True,Rg2,18,878.0,860.0,True
+239,rwZjYPud,Advanced (1600-1999),Opening,Trap (Human Blunder),Black,d5,656,gemini-3.5-flash-lite,hxg4,True,hxg4,-86,-76.0,10.0,False
+240,ebI2G5WA,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Qxf5,1071,gemini-3.5-flash-lite,Rxe3+,True,Qg2,-548,142.0,690.0,True
+241,VT6za9zo,Advanced (1600-1999),Endgame,Trap (Human Blunder),White,Nb4,475,gemini-3.5-flash-lite,Kg2,True,Kg2,-18,-14.0,0.0,False
+242,o1mfpRuB,Advanced (1600-1999),Opening,Trap (Human Blunder),Black,h6,649,gemini-3.5-flash-lite,Bxe4,True,Nxc4,-206,132.0,338.0,True
+243,I5A1zs7T,Advanced (1600-1999),Opening,Trap (Human Blunder),White,h3,288,gemini-3.5-flash-lite,h3,True,Qh4,-17,-275.0,258.0,True
+244,9xox2mSO,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qxe2,583,gemini-3.5-flash-lite,Bxe2,True,Nxe2,40,16.0,24.0,False
+245,PGDJ8tcq,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bd6,439,gemini-3.5-flash-lite,g4,True,Ra1,-52,-241.0,189.0,False
+246,1eJ986nY,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Bxh6,1075,gemini-3.5-flash-lite,Rxc8+,False,Qe3,69,,,True
+247,0AOYqaQC,Advanced (1600-1999),Middlegame,Trap (Human Blunder),Black,Rg5,515,gemini-3.5-flash-lite,Re6,False,Qe6,-64,,,True
+248,E2fsIGSH,Advanced (1600-1999),Endgame,Trap (Human Blunder),Black,Ne6,617,gemini-3.5-flash-lite,Ne4+,True,Ne4+,10,8.0,0.0,False
+249,6acb8tDL,Advanced (1600-1999),Middlegame,Trap (Human Blunder),White,Qh4,542,gemini-3.5-flash-lite,Qh4,True,Nxe6,8,-321.0,329.0,True
+250,goSeKy0h,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Rfe8,0,gemini-3.5-flash-lite,Rfd8,True,Nc6,510,721.0,211.0,True
+251,MOHBxAGe,Advanced (1600-1999),Middlegame,Standard (Human Good),White,f4,6,gemini-3.5-flash-lite,Bxd7+,True,f4,101,-122.0,223.0,True
+252,4vnD14Mi,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,f4,19,gemini-3.5-flash-lite,f4,True,f4,-396,-408.0,0.0,False
+253,qkfGD5at,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Ne5,0,gemini-3.5-flash-lite,Ne5,True,Ne5,-46,-47.0,1.0,False
+254,L2q4s6d6,Advanced (1600-1999),Opening,Standard (Human Good),White,Be3,10,gemini-3.5-flash-lite,Be3,True,Be3,128,120.0,8.0,False
+255,mY81aUha,Advanced (1600-1999),Middlegame,Standard (Human Good),White,h3,12,gemini-3.5-flash-lite,Ne5,True,Ne5,5,1.0,4.0,False
+256,y6RihKEw,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Nf3,7,gemini-3.5-flash-lite,Bxf7,False,Nf3,36,,,True
+257,3rTNPhKx,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qh5+,1,gemini-3.5-flash-lite,Qh5+,True,Qh5+,483,416.0,67.0,False
+258,CyUulkMe,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qxd6,5,gemini-3.5-flash-lite,Qxd6,True,Qxd6,403,393.0,10.0,False
+259,Pu41tfRd,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kg8,0,gemini-3.5-flash-lite,g7h8Q,False,Kg8,-9996,,,True
+260,pVklBAeY,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Nf1,2,gemini-3.5-flash-lite,Nc4,True,Rac1,-5,-21.0,16.0,False
+261,RTEj952E,Advanced (1600-1999),Opening,Standard (Human Good),Black,Bxd2+,1,gemini-3.5-flash-lite,Bxd2+,True,Bxd2+,45,41.0,0.0,False
+262,ZLGDfAsW,Advanced (1600-1999),Endgame,Standard (Human Good),Black,b2,12,gemini-3.5-flash-lite,Rc3,True,b2,-607,-579.0,28.0,False
+263,a7l7S4UU,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kb1,0,gemini-3.5-flash-lite,Ka3a1,False,Ka1,-9998,,,True
+264,xR0LISs5,Advanced (1600-1999),Endgame,Standard (Human Good),Black,Ke7,0,gemini-3.5-flash-lite,Ke7,True,Ke7,-3,0.0,3.0,False
+265,NXo495sU,Advanced (1600-1999),Endgame,Standard (Human Good),Black,Re3+,0,gemini-3.5-flash-lite,Rd4+,True,Rf2,-9997,-1175.0,0.0,False
+266,nYaol98b,Advanced (1600-1999),Opening,Standard (Human Good),White,c3,0,gemini-3.5-flash-lite,d4,True,c3,48,47.0,1.0,False
+267,hyGnKLif,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Kh8,0,gemini-3.5-flash-lite,Qxc4,True,Kf8,-6,21.0,27.0,False
+268,BgN5cwi6,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qd6,2,gemini-3.5-flash-lite,Rxf3,True,e5,-65,171.0,236.0,True
+269,zUFt2sCU,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxh2+,8,gemini-3.5-flash-lite,Qf5,True,Bxh2+,26,110.0,84.0,False
+270,3HtgIFBD,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qf5,7,gemini-3.5-flash-lite,Qe7,True,Qf5,-603,-486.0,117.0,False
+271,nD72yEOj,Advanced (1600-1999),Endgame,Standard (Human Good),Black,g5,16,gemini-3.5-flash-lite,g5,True,Kc5,-269,-259.0,10.0,False
+272,1L86yiI2,Advanced (1600-1999),Opening,Standard (Human Good),White,Qc2,2,gemini-3.5-flash-lite,h3,True,a4,67,65.0,2.0,False
+273,VcyYSoBz,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Nb6,0,gemini-3.5-flash-lite,Rh6,True,Nb6,477,770.0,293.0,True
+274,80CoR97S,Advanced (1600-1999),Endgame,Standard (Human Good),Black,axb4,1,gemini-3.5-flash-lite,axb4,True,axb4,89,89.0,0.0,False
+275,3qneLqIg,Advanced (1600-1999),Opening,Standard (Human Good),White,Ba2,5,gemini-3.5-flash-lite,Bd5,True,Ba2,-47,-166.0,119.0,False
+276,ktIO18LT,Advanced (1600-1999),Opening,Standard (Human Good),Black,Be7,2,gemini-3.5-flash-lite,Nbd7,True,h5,29,52.0,23.0,False
+277,8nh3QDye,Advanced (1600-1999),Opening,Standard (Human Good),White,Rxb1,0,gemini-3.5-flash-lite,Rxb1,True,Rxb1,32,12.0,20.0,False
+278,DXkoH7mQ,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qh4+,0,gemini-3.5-flash-lite,Qh6+,True,Qh6+,457,468.0,0.0,False
+279,0AOYqaQC,Advanced (1600-1999),Opening,Standard (Human Good),Black,Bxf5,0,gemini-3.5-flash-lite,Bxf5,True,Bxf5,-21,-5.0,16.0,False
+280,XMEhZIse,Advanced (1600-1999),Middlegame,Standard (Human Good),White,hxg6+,0,gemini-3.5-flash-lite,Rf6,True,Be3,675,627.0,48.0,False
+281,BTcM0Bof,Advanced (1600-1999),Opening,Standard (Human Good),Black,Be6,6,gemini-3.5-flash-lite,Bd7,True,Be6,379,345.0,0.0,False
+282,GUp9aaNv,Advanced (1600-1999),Opening,Standard (Human Good),White,Nxd6+,0,gemini-3.5-flash-lite,Nxd6+,True,Be2,-116,-121.0,5.0,False
+283,ieEJCOrz,Advanced (1600-1999),Opening,Standard (Human Good),Black,bxc6,0,gemini-3.5-flash-lite,bxc6,True,bxc6,-30,-9.0,21.0,False
+284,IZ9FBJyL,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qb7,0,gemini-3.5-flash-lite,Nxd4,True,Qb7,244,570.0,326.0,True
+285,HCVbG7LO,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc3+,6,gemini-3.5-flash-lite,O-O,True,Rxb8,-247,337.0,584.0,True
+286,aCc6oN95,Advanced (1600-1999),Endgame,Standard (Human Good),White,Kh2,0,gemini-3.5-flash-lite,Kf3,True,Kf2,-608,-651.0,43.0,False
+287,jBkdNHEN,Advanced (1600-1999),Opening,Standard (Human Good),White,d5,11,gemini-3.5-flash-lite,Nc3,True,d5,-38,-383.0,345.0,True
+288,ZJHMvHw9,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc2,11,gemini-3.5-flash-lite,Nf3+,True,Bxc2,-653,-183.0,470.0,True
+289,TIno6B0P,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Bxc3,0,gemini-3.5-flash-lite,Nb6,True,Bxc3,-119,134.0,253.0,True
+290,VgoYOeSc,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Qe7,0,gemini-3.5-flash-lite,Rxf6,True,Ra7,689,9999.0,311.0,True
+291,VwXnuvVu,Advanced (1600-1999),Opening,Standard (Human Good),Black,gxh6,0,gemini-3.5-flash-lite,gxh6,True,gxh6,80,81.0,1.0,False
+292,7xx7xCg2,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Rh8,10,gemini-3.5-flash-lite,Rh8,True,Rh8,-428,-473.0,0.0,False
+293,x4qgtpc7,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,Nc8,18,gemini-3.5-flash-lite,Nc8,True,Nc8,-25,-52.0,0.0,False
+294,7lAxJKfY,Advanced (1600-1999),Endgame,Standard (Human Good),White,Ke4,1,gemini-3.5-flash-lite,gxf6+,True,gxf6+,-46,-38.0,0.0,False
+295,YzW9QvgC,Advanced (1600-1999),Middlegame,Standard (Human Good),Black,e6,0,gemini-3.5-flash-lite,Rc7,True,e6,348,383.0,35.0,False
+296,Sn4EMMM4,Advanced (1600-1999),Opening,Standard (Human Good),White,e3,8,gemini-3.5-flash-lite,Bd2,True,e3,86,92.0,0.0,False
+297,hoRYLk5S,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Be3,0,gemini-3.5-flash-lite,Be3,True,Be3,-164,-211.0,47.0,False
+298,BOMVJz34,Advanced (1600-1999),Opening,Standard (Human Good),Black,Nxe5,11,gemini-3.5-flash-lite,Nxe5,True,Nxe5,20,32.0,12.0,False
+299,JHAqM1GN,Advanced (1600-1999),Middlegame,Standard (Human Good),White,Qxe3,0,gemini-3.5-flash-lite,fxe3,True,Qxe3,-66,-197.0,131.0,False
+300,jhAwbdiN,Expert (2000+),Middlegame,Trap (Human Blunder),Black,a5,263,gemini-3.5-flash-lite,Bd6,True,Rd8,16,325.0,309.0,True
+301,ER8YaaGl,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rf8,1000,gemini-3.5-flash-lite,Rf8,True,Ra7,3,529.0,526.0,True
+302,oaXtkpYK,Expert (2000+),Middlegame,Trap (Human Blunder),White,e3,465,gemini-3.5-flash-lite,Rad1,True,Rfd1,-30,-34.0,4.0,False
+303,zFNLnpXY,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Rd5,348,gemini-3.5-flash-lite,Ra8,True,Bxg2,17,348.0,331.0,True
+304,cwkpdXuN,Expert (2000+),Middlegame,Trap (Human Blunder),White,Qe3,489,gemini-3.5-flash-lite,Qxc2,True,Qxc2,0,0.0,0.0,False
+305,8eakr1Pm,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Nxf5,704,gemini-3.5-flash-lite,exf4,False,exf5,-95,,,True
+306,ReILeKSu,Expert (2000+),Middlegame,Trap (Human Blunder),White,Nd2,258,gemini-3.5-flash-lite,Bxf7+,False,Qd2,-46,,,True
+307,EgzoDz6J,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rf8,366,gemini-3.5-flash-lite,Rd7,False,b4,37,,,True
+308,A7T7Yu2q,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bc1,220,gemini-3.5-flash-lite,Ne7+,True,Re5,-44,-102.0,58.0,False
+309,kgvQEDR4,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qd8,985,gemini-3.5-flash-lite,Rf7,True,c4,-173,706.0,879.0,True
+310,I6IYywUQ,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Rfc8,246,gemini-3.5-flash-lite,Rc7,True,Rc7,57,58.0,1.0,False
+311,oSyiyFKk,Expert (2000+),Endgame,Trap (Human Blunder),White,h4,349,gemini-3.5-flash-lite,Rh5+,True,Bf5,0,0.0,0.0,False
+312,Jn5MMjIz,Expert (2000+),Opening,Trap (Human Blunder),Black,c5,692,gemini-3.5-flash-lite,c5,True,Bxe2,-52,448.0,500.0,True
+313,mBTIzdbw,Expert (2000+),Middlegame,Trap (Human Blunder),White,Ng5,888,gemini-3.5-flash-lite,Bxf7+,True,Rb1,-257,-535.0,278.0,True
+314,sG6czlUr,Expert (2000+),Endgame,Trap (Human Blunder),Black,Rxc4,496,gemini-3.5-flash-lite,Rxc4,True,Rc1+,39,320.0,281.0,True
+315,temF2teJ,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bxh6,343,gemini-3.5-flash-lite,Bxh6,True,Be3,-37,-185.0,148.0,False
+316,YTJcf8sg,Expert (2000+),Middlegame,Trap (Human Blunder),White,gxf4,900,gemini-3.5-flash-lite,c5d6,False,Ne6,284,,,True
+317,NcFa7DxZ,Expert (2000+),Middlegame,Trap (Human Blunder),Black,hxg6,981,gemini-3.5-flash-lite,fxg6,True,fxg6,26,36.0,10.0,False
+318,euSROANl,Expert (2000+),Middlegame,Trap (Human Blunder),Black,d3,557,gemini-3.5-flash-lite,Bd3+,True,Kg8,45,82.0,37.0,False
+319,SKCjKKfb,Expert (2000+),Opening,Trap (Human Blunder),White,Bd3,288,gemini-3.5-flash-lite,e5,True,e5,44,41.0,3.0,False
+320,rHaXd8jr,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Nxe4,409,gemini-3.5-flash-lite,a6,True,h6,19,95.0,76.0,False
+321,amUz8W3y,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qxh4,511,gemini-3.5-flash-lite,e4,True,e4,-47,-47.0,0.0,False
+322,1MhsanRw,Expert (2000+),Middlegame,Trap (Human Blunder),White,Be5,630,gemini-3.5-flash-lite,Rxd4,True,Kh1,-29,-434.0,405.0,True
+323,TcEpwY1S,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rd1,904,gemini-3.5-flash-lite,f4,True,f3,-12,-34.0,22.0,False
+324,AXrGikZq,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rd4,551,gemini-3.5-flash-lite,Rd4,True,e7,93,-278.0,371.0,True
+325,bNayvKsg,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bc5,548,gemini-3.5-flash-lite,Ra1,True,Bf2,95,-611.0,706.0,True
+326,7njvY4oq,Expert (2000+),Endgame,Trap (Human Blunder),Black,Ke8,1000,gemini-3.5-flash-lite,Kf8,True,Kf8,3,1.0,0.0,False
+327,hfoazig0,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bg5,446,gemini-3.5-flash-lite,Qg5,False,Qg2,-9,,,True
+328,gNzBMKH5,Expert (2000+),Endgame,Trap (Human Blunder),White,Nc4,473,gemini-3.5-flash-lite,Ne4,True,Ne4,-92,-54.0,0.0,False
+329,YbhboQmN,Expert (2000+),Middlegame,Trap (Human Blunder),White,Nxe4,458,gemini-3.5-flash-lite,gxf4,True,Qxf4,-55,-139.0,84.0,False
+330,CC67yUqi,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Bh4+,630,gemini-3.5-flash-lite,Bh4+,True,f5,2,391.0,389.0,True
+331,T4FUKrBq,Expert (2000+),Middlegame,Trap (Human Blunder),White,Bh4,1486,gemini-3.5-flash-lite,Rf2,True,Bc1,484,483.0,1.0,False
+332,LkxSatFr,Expert (2000+),Middlegame,Trap (Human Blunder),White,g5,513,gemini-3.5-flash-lite,Qh5,True,Qxe7,-65,-250.0,185.0,False
+333,KhLD9krX,Expert (2000+),Middlegame,Trap (Human Blunder),White,Qc2,724,gemini-3.5-flash-lite,Nd7,True,Nxe4,71,-538.0,609.0,True
+334,209AN84D,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Ne4,510,gemini-3.5-flash-lite,Qc6+,True,g5,-54,385.0,439.0,True
+335,VmeDPEYP,Expert (2000+),Opening,Trap (Human Blunder),Black,Nxd4,439,gemini-3.5-flash-lite,Ng3,True,Ng3,-145,-148.0,0.0,False
+336,xt9ddME4,Expert (2000+),Middlegame,Trap (Human Blunder),Black,a6,285,gemini-3.5-flash-lite,a6,True,Rg4,32,204.0,172.0,False
+337,SNcFRlEn,Expert (2000+),Middlegame,Trap (Human Blunder),Black,g6,271,gemini-3.5-flash-lite,Nd3,True,Nxh5,-37,333.0,370.0,True
+338,7Y6T2WXf,Expert (2000+),Middlegame,Trap (Human Blunder),White,Rh8+,678,gemini-3.5-flash-lite,Rhh2,False,Qe2,123,,,True
+339,oaDE4msF,Expert (2000+),Opening,Trap (Human Blunder),White,f3,923,gemini-3.5-flash-lite,Nxe4,True,Qf3,15,-322.0,337.0,True
+340,3XpU1Gpo,Expert (2000+),Opening,Trap (Human Blunder),White,Nbd2,222,gemini-3.5-flash-lite,Ba3,True,Bb2,-64,-109.0,45.0,False
+341,hIXyrymy,Expert (2000+),Middlegame,Trap (Human Blunder),White,Ra4,367,gemini-3.5-flash-lite,Qxf7+,True,e6,-42,-607.0,565.0,True
+342,J6t9vvLj,Expert (2000+),Opening,Trap (Human Blunder),Black,Rc8,676,gemini-3.5-flash-lite,Nxc3,True,Nxc3,31,33.0,2.0,False
+343,iDJ8DV4r,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Kf8,762,gemini-3.5-flash-lite,Rxd5,False,Kh8,-216,,,True
+344,PM3v9Jd5,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Qe6,293,gemini-3.5-flash-lite,Bc2,True,Bh5,78,508.0,430.0,True
+345,nwXXb2fN,Expert (2000+),Middlegame,Trap (Human Blunder),Black,Bc5,500,gemini-3.5-flash-lite,Bc7,True,a5,46,282.0,236.0,True
+346,0XT0nGpt,Expert (2000+),Endgame,Trap (Human Blunder),White,h6,990,gemini-3.5-flash-lite,g7,True,Kf4,433,-427.0,860.0,True
+347,2egKQin3,Expert (2000+),Endgame,Trap (Human Blunder),White,Rg2,1000,gemini-3.5-flash-lite,Kf2,True,Rg1,0,0.0,0.0,False
+348,IwXP1odw,Expert (2000+),Endgame,Trap (Human Blunder),White,Kc3,524,gemini-3.5-flash-lite,Rh1+,True,Rh1+,0,-1.0,1.0,False
+349,5YYGjUUT,Expert (2000+),Endgame,Trap (Human Blunder),White,Nc3,371,gemini-3.5-flash-lite,Ne7,True,Ne3,-20,-342.0,322.0,True
+350,AOCuebGA,Expert (2000+),Middlegame,Standard (Human Good),White,Bxf6,15,gemini-3.5-flash-lite,Bxf6,True,Bxf6,145,166.0,0.0,False
+351,SsBk8Bei,Expert (2000+),Middlegame,Standard (Human Good),Black,Kxf8,0,gemini-3.5-flash-lite,Kxf8,True,Kxf8,4455,4455.0,0.0,False
+352,K8ZUgBQs,Expert (2000+),Endgame,Standard (Human Good),Black,Kf4,0,gemini-3.5-flash-lite,Kf6,True,Rd8,0,0.0,0.0,False
+353,lBahSzKW,Expert (2000+),Opening,Standard (Human Good),White,Bxc4,0,gemini-3.5-flash-lite,Bxc4,True,Bxc4,17,14.0,3.0,False
+354,JGlUR2OC,Expert (2000+),Endgame,Standard (Human Good),White,Rd8,0,gemini-3.5-flash-lite,Rd8,True,Rd8,566,571.0,0.0,False
+355,GQxl9Ctm,Expert (2000+),Opening,Standard (Human Good),White,O-O,0,gemini-3.5-flash-lite,O-O,True,d4,152,160.0,0.0,False
+356,VslwYCbt,Expert (2000+),Middlegame,Standard (Human Good),White,Rxd6,0,gemini-3.5-flash-lite,Rd1,True,Rxd6,657,601.0,56.0,False
+357,rvwOo19d,Expert (2000+),Middlegame,Standard (Human Good),White,b3,8,gemini-3.5-flash-lite,Qd8+,True,b3,-12,-622.0,610.0,True
+358,HXNkCeZ0,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxb5,0,gemini-3.5-flash-lite,Rxb5,True,Rxb5,122,110.0,0.0,False
+359,7TDNJaqY,Expert (2000+),Opening,Standard (Human Good),White,Bg3,2,gemini-3.5-flash-lite,e5,True,Bg3,-15,-133.0,118.0,False
+360,XMNW76qL,Expert (2000+),Middlegame,Standard (Human Good),White,Nd3,0,gemini-3.5-flash-lite,Bxd4,True,Nd3,7,10.0,0.0,False
+361,OLBGnsuo,Expert (2000+),Middlegame,Standard (Human Good),Black,e6,0,gemini-3.5-flash-lite,Nc4,True,e6,347,486.0,139.0,False
+362,1cfroFfR,Expert (2000+),Endgame,Standard (Human Good),White,Bg5,10,gemini-3.5-flash-lite,h7g8f7,False,Be3,0,,,True
+363,oIlG3k51,Expert (2000+),Middlegame,Standard (Human Good),Black,Raf6,0,gemini-3.5-flash-lite,Rh6,True,Raf6,-8,51.0,59.0,False
+364,XQsh1ksn,Expert (2000+),Middlegame,Standard (Human Good),White,Re8+,0,gemini-3.5-flash-lite,Rf8+,True,Re8+,683,-558.0,1241.0,True
+365,IwXP1odw,Expert (2000+),Middlegame,Standard (Human Good),White,Rxe3,0,gemini-3.5-flash-lite,Rg4+,True,Rxe3,-15,-586.0,571.0,True
+366,hHu1fBHY,Expert (2000+),Opening,Standard (Human Good),Black,a6,3,gemini-3.5-flash-lite,d4,True,Qd8,132,209.0,77.0,False
+367,ORU2dXjo,Expert (2000+),Middlegame,Standard (Human Good),White,Qe2,0,gemini-3.5-flash-lite,Re8+,True,Rxg6,512,9996.0,0.0,False
+368,ID3ioz6Y,Expert (2000+),Middlegame,Standard (Human Good),White,Rfc1,9,gemini-3.5-flash-lite,Qd4,False,Rxf7+,553,,,True
+369,OJZpSuk8,Expert (2000+),Opening,Standard (Human Good),Black,Qc7,0,gemini-3.5-flash-lite,Nf6,True,Qc7,64,105.0,41.0,False
+370,hC5sqmKs,Expert (2000+),Middlegame,Standard (Human Good),Black,Qxe8,5,gemini-3.5-flash-lite,Qxe8,True,Qxe8,-346,-361.0,0.0,False
+371,FQDNI3m6,Expert (2000+),Middlegame,Standard (Human Good),White,c4,3,gemini-3.5-flash-lite,f3,True,Rad1,0,0.0,0.0,False
+372,pCIyTXuZ,Expert (2000+),Endgame,Standard (Human Good),White,a5,0,gemini-3.5-flash-lite,Kh6,True,Kh4,-1,-3.0,2.0,False
+373,E8bA0FQJ,Expert (2000+),Endgame,Standard (Human Good),Black,Qh5+,0,gemini-3.5-flash-lite,Qg6,True,Ke3,-3490,-3443.0,0.0,False
+374,duQVfCju,Expert (2000+),Middlegame,Standard (Human Good),White,Qg5+,0,gemini-3.5-flash-lite,Qh7+,True,Qg5+,715,-662.0,1377.0,True
+375,LcBlOie9,Expert (2000+),Endgame,Standard (Human Good),Black,Rd2,0,gemini-3.5-flash-lite,Rd3,True,Kf7,-492,-317.0,175.0,False
+376,gAibPf00,Expert (2000+),Middlegame,Standard (Human Good),Black,Qxc3+,6,gemini-3.5-flash-lite,Qxc3+,True,Be6,-82,-73.0,9.0,False
+377,g07qVSAb,Expert (2000+),Middlegame,Standard (Human Good),White,Qh4,10,gemini-3.5-flash-lite,Bxg4,True,Qh4,273,160.0,113.0,False
+378,WOdVLtgW,Expert (2000+),Opening,Standard (Human Good),Black,Nc6,0,gemini-3.5-flash-lite,Nc6,True,Be6,56,38.0,0.0,False
+379,3tmGB4wE,Expert (2000+),Middlegame,Standard (Human Good),White,Nf7,0,gemini-3.5-flash-lite,Nf7,True,Nf7,267,267.0,0.0,False
+380,eVS49pgz,Expert (2000+),Middlegame,Standard (Human Good),White,Rh3+,0,gemini-3.5-flash-lite,Rh3+,True,Rh3+,629,605.0,24.0,False
+381,HKnbdVu7,Expert (2000+),Endgame,Standard (Human Good),Black,Ra3,11,gemini-3.5-flash-lite,Re1+,True,g5,501,531.0,30.0,False
+382,5pbvwAUo,Expert (2000+),Middlegame,Standard (Human Good),White,Bxf3,9,gemini-3.5-flash-lite,Bxf3,True,Bxf3,132,150.0,0.0,False
+383,N6er7pgs,Expert (2000+),Middlegame,Standard (Human Good),Black,Bc4,7,gemini-3.5-flash-lite,Bc4,True,Bc4,-57,-82.0,0.0,False
+384,RCQ1gE8K,Expert (2000+),Middlegame,Standard (Human Good),Black,fxe6,0,gemini-3.5-flash-lite,fxe6,True,fxe6,641,649.0,8.0,False
+385,qI3cuMdA,Expert (2000+),Middlegame,Standard (Human Good),White,Bxc7,3,gemini-3.5-flash-lite,Bxb5+,True,Bxc7,90,-215.0,305.0,True
+386,FI4p4xlx,Expert (2000+),Middlegame,Standard (Human Good),Black,O-O,7,gemini-3.5-flash-lite,O-O,True,O-O,16,14.0,0.0,False
+387,Qn8H3GzW,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxa1+,0,gemini-3.5-flash-lite,Rxa1+,True,Rxa1+,13,12.0,0.0,False
+388,8CQYiA9H,Expert (2000+),Opening,Standard (Human Good),White,b4,12,gemini-3.5-flash-lite,dxc5,True,Bd3,42,-25.0,67.0,False
+389,InszbBtJ,Expert (2000+),Opening,Standard (Human Good),White,O-O,10,gemini-3.5-flash-lite,O-O,True,O-O,12,11.0,1.0,False
+390,Hcv6sQvJ,Expert (2000+),Opening,Standard (Human Good),White,Be2,5,gemini-3.5-flash-lite,Qb3,True,Qb3,36,29.0,7.0,False
+391,g8UHghgl,Expert (2000+),Endgame,Standard (Human Good),White,Ne3,2,gemini-3.5-flash-lite,Ne3,True,Ne3,-28,-28.0,0.0,False
+392,Iqb7IEBm,Expert (2000+),Opening,Standard (Human Good),Black,Qxb3,8,gemini-3.5-flash-lite,Qxb3,True,Qxb3,24,26.0,2.0,False
+393,nhYtJk51,Expert (2000+),Endgame,Standard (Human Good),Black,Qf1+,0,gemini-3.5-flash-lite,Qxa4+,True,Qf1+,556,9997.0,444.0,True
+394,hH8jxXx7,Expert (2000+),Middlegame,Standard (Human Good),White,bxc3,6,gemini-3.5-flash-lite,Bh7+,True,bxc3,17,-526.0,543.0,True
+395,SOZXHMeH,Expert (2000+),Middlegame,Standard (Human Good),White,Bg5,0,gemini-3.5-flash-lite,Nc3,True,Nc3,-47,-55.0,8.0,False
+396,1iN6H0dH,Expert (2000+),Middlegame,Standard (Human Good),Black,Nxe5,10,gemini-3.5-flash-lite,Nxe5,True,Nxe5,43,41.0,0.0,False
+397,3SkT3MWE,Expert (2000+),Middlegame,Standard (Human Good),Black,Rxc5,19,gemini-3.5-flash-lite,Rfb8,True,Rxc5,331,505.0,174.0,False
+398,i5xvrrXB,Expert (2000+),Middlegame,Standard (Human Good),White,cxd5,6,gemini-3.5-flash-lite,Rad1,True,cxd5,142,108.0,34.0,False
+399,argmDoug,Expert (2000+),Endgame,Standard (Human Good),Black,b4,12,gemini-3.5-flash-lite,Bxh4,True,Kf5,0,41.0,41.0,False
+400,TlGhoRTz,Master,Middlegame,Trap (Human Blunder),White,Bxf6,333,gemini-3.5-flash-lite,Bxf7+,True,Nf3,56,-378.0,434.0,True
+401,pCn0PhKo,Master,Middlegame,Trap (Human Blunder),White,Qf1,573,gemini-3.5-flash-lite,Rxh5+,True,Rd5,-49,-578.0,529.0,True
+402,gC2h9emI,Master,Middlegame,Trap (Human Blunder),Black,Nd4,360,gemini-3.5-flash-lite,Nxe5,True,a6,-119,284.0,403.0,True
+403,LdWiG5v0,Master,Middlegame,Trap (Human Blunder),Black,Nc4,483,gemini-3.5-flash-lite,Bxg4,True,b4,45,256.0,211.0,True
+404,1eJWeYme,Master,Middlegame,Trap (Human Blunder),Black,Kc6,1000,gemini-3.5-flash-lite,Rh1#,False,Ke6,0,,,True
+405,VZY2iMBx,Master,Endgame,Trap (Human Blunder),White,Re1,733,gemini-3.5-flash-lite,Rxf7+,True,g4,396,0.0,396.0,True
+406,eHQSOmkt,Master,Middlegame,Trap (Human Blunder),White,a5,822,gemini-3.5-flash-lite,Qxf6,False,Qg2,589,,,True
+407,zTjPsxaz,Master,Middlegame,Trap (Human Blunder),Black,f4,233,gemini-3.5-flash-lite,Nf8,True,Qd8,38,736.0,698.0,True
+408,lm4P5Az3,Master,Endgame,Trap (Human Blunder),Black,Nxf5,478,gemini-3.5-flash-lite,Nxf5,True,Kxh5,8,353.0,345.0,True
+409,KyaaTD1d,Master,Middlegame,Trap (Human Blunder),White,Rd2,671,gemini-3.5-flash-lite,Rd2,True,Be5,125,-309.0,434.0,True
+410,BAzJYKjZ,Master,Endgame,Trap (Human Blunder),White,f7,998,gemini-3.5-flash-lite,Rxh7,True,Re4,-14,-399.0,385.0,True
+411,Q2kNYrRS,Master,Middlegame,Trap (Human Blunder),White,Bxc6+,254,gemini-3.5-flash-lite,Bxc6+,True,Bd3,-60,-164.0,104.0,False
+412,R3LYTbiX,Master,Middlegame,Trap (Human Blunder),Black,N7g6,274,gemini-3.5-flash-lite,N7g6,True,b6,-196,283.0,479.0,True
+413,OElev3Sw,Master,Middlegame,Trap (Human Blunder),Black,O-O,216,gemini-3.5-flash-lite,Bxf3,True,Nxc4,45,309.0,264.0,True
+414,p7hJrfrn,Master,Middlegame,Trap (Human Blunder),Black,Bf4,293,gemini-3.5-flash-lite,Bxh2+,True,f5,2,487.0,485.0,True
+415,aN4Q7OWe,Master,Middlegame,Trap (Human Blunder),White,Rd3,714,gemini-3.5-flash-lite,f3Q,False,Qe4,221,,,True
+416,PRN10jZH,Master,Middlegame,Trap (Human Blunder),Black,Bxf1,994,gemini-3.5-flash-lite,Qxg3+,True,Qxg3+,5,7.0,2.0,False
+417,8T3s3JLR,Master,Middlegame,Trap (Human Blunder),Black,Rb8,269,gemini-3.5-flash-lite,Be4,True,Bc2,50,51.0,1.0,False
+418,8T3s3JLR,Master,Middlegame,Trap (Human Blunder),Black,f6,537,gemini-3.5-flash-lite,Rd6,False,Bd6,30,,,True
+419,j4pgp7ti,Master,Middlegame,Trap (Human Blunder),White,f5,248,gemini-3.5-flash-lite,fxe5,True,Nf5,-38,-84.0,46.0,False
+420,iuMa6x9a,Master,Middlegame,Trap (Human Blunder),White,axb4+,1000,gemini-3.5-flash-lite,Qc7,True,Qc7,0,0.0,0.0,False
+421,1eJWeYme,Master,Middlegame,Trap (Human Blunder),Black,Ne5,596,gemini-3.5-flash-lite,Ne7,True,Ne7,-138,-154.0,0.0,False
+422,2egKQin3,Master,Endgame,Trap (Human Blunder),Black,Ne3,467,gemini-3.5-flash-lite,Nf4,True,Nf4,0,0.0,0.0,False
+423,jYcrRDph,Master,Middlegame,Trap (Human Blunder),Black,Bf8,251,gemini-3.5-flash-lite,Be5,True,Be5,28,4.0,0.0,False
+424,zka4GpcU,Master,Middlegame,Trap (Human Blunder),Black,Ra5,481,gemini-3.5-flash-lite,Ne4,True,f6,0,41.0,41.0,False
+425,8yevxV3g,Master,Middlegame,Trap (Human Blunder),White,Rd4,570,gemini-3.5-flash-lite,Re8+,False,f7,4,,,True
+426,LdWiG5v0,Master,Middlegame,Trap (Human Blunder),Black,f6,494,gemini-3.5-flash-lite,Kf8,True,b4,143,226.0,83.0,False
+427,iTc78dBO,Master,Middlegame,Trap (Human Blunder),Black,Qxe4,371,gemini-3.5-flash-lite,Bxe2,True,Bh5,-118,0.0,118.0,False
+428,jYcrRDph,Master,Middlegame,Trap (Human Blunder),Black,Ne2+,640,gemini-3.5-flash-lite,Be5,True,Rd1+,68,94.0,26.0,False
+429,POWzuiby,Master,Opening,Trap (Human Blunder),White,b4,400,gemini-3.5-flash-lite,O-O,True,c4,-27,-172.0,145.0,False
+430,ZF1cGy6M,Master,Endgame,Trap (Human Blunder),Black,Ke3,401,gemini-3.5-flash-lite,Rg7,True,Ke5,0,1.0,1.0,False
+431,KbNM4NqY,Master,Middlegame,Trap (Human Blunder),Black,Nd4,470,gemini-3.5-flash-lite,Ng3+,True,Ne7,-55,408.0,463.0,True
+432,VINix0sY,Master,Middlegame,Trap (Human Blunder),Black,Nxe4,541,gemini-3.5-flash-lite,Bxb3,True,Re8,15,64.0,49.0,False
+433,8yevxV3g,Master,Middlegame,Trap (Human Blunder),White,Ng5,870,gemini-3.5-flash-lite,Re2,True,f7+,0,-911.0,911.0,True
+434,VokuhANy,Master,Endgame,Trap (Human Blunder),White,Kg4,518,gemini-3.5-flash-lite,Kh2,True,Kh2,0,0.0,0.0,False
+435,p7hJrfrn,Master,Middlegame,Trap (Human Blunder),Black,Kf8,273,gemini-3.5-flash-lite,Bg2,True,h5,-5,444.0,449.0,True
+436,6uJfxxMz,Master,Middlegame,Trap (Human Blunder),White,Qb3+,381,gemini-3.5-flash-lite,Nxe4,True,Nxe4,-50,-29.0,0.0,False
+437,sUSOdYNL,Master,Opening,Trap (Human Blunder),Black,c5,522,gemini-3.5-flash-lite,Qa4,True,Nc6,-151,-42.0,109.0,False
+438,2egKQin3,Master,Middlegame,Trap (Human Blunder),Black,Nd7,584,gemini-3.5-flash-lite,Rb8,True,Rb4,-83,-27.0,56.0,False
+439,PRN10jZH,Master,Middlegame,Trap (Human Blunder),Black,h5,446,gemini-3.5-flash-lite,Re1,True,Re1,0,29.0,29.0,False
+440,ZEl1H0t2,Master,Middlegame,Trap (Human Blunder),Black,Bxf2,962,gemini-3.5-flash-lite,,False,h4,-346,,,True
+441,2egKQin3,Master,Middlegame,Trap (Human Blunder),Black,h6,476,gemini-3.5-flash-lite,,False,d5,41,,,True
+442,4CN7WyVY,Master,Middlegame,Trap (Human Blunder),White,f4,996,gemini-3.5-flash-lite,,False,Ra5,-2,,,True
+443,VZY2iMBx,Master,Endgame,Trap (Human Blunder),White,Ra2,788,gemini-3.5-flash-lite,Rxb4,True,Rd2,57,-24.0,81.0,False
+444,VokuhANy,Master,Middlegame,Trap (Human Blunder),White,Qh4,628,gemini-3.5-flash-lite,Qxg8+,True,Qf3,-16,-487.0,471.0,True
+445,aN4Q7OWe,Master,Middlegame,Trap (Human Blunder),White,Re2,792,gemini-3.5-flash-lite,,False,Bd2,134,,,True
+446,MwJmYfMD,Master,Middlegame,Trap (Human Blunder),Black,Nf4,501,gemini-3.5-flash-lite,,False,Re2,-43,,,True
+447,z30p2rr9,Master,Middlegame,Trap (Human Blunder),White,gxf6,525,gemini-3.5-flash-lite,,False,Bc4+,160,,,True
+448,KkCHxQcX,Master,Endgame,Trap (Human Blunder),White,Bg3,501,gemini-3.5-flash-lite,Bxf4,False,Bf2,-49,,,True
+449,pCn0PhKo,Master,Middlegame,Trap (Human Blunder),White,Qxd5,249,gemini-3.5-flash-lite,,False,c3,-24,,,True
+450,iuMa6x9a,Master,Opening,Standard (Human Good),White,Nf3,0,gemini-3.5-flash-lite,,False,Nf3,82,,,True
+451,W5EU7lWE,Master,Endgame,Standard (Human Good),White,Kxe6,16,gemini-3.5-flash-lite,Nc1+,True,Kxe6,486,432.0,54.0,False
+452,o5owWY28,Master,Middlegame,Standard (Human Good),White,Kh1,14,gemini-3.5-flash-lite,,False,Be3,56,,,True
+453,7O2d7zQV,Master,Middlegame,Standard (Human Good),White,Rb8+,0,gemini-3.5-flash-lite,,False,Rh1,232,,,True
+454,RwnA4sW6,Master,Middlegame,Standard (Human Good),White,Rbc1,2,gemini-3.5-flash-lite,Rbc1,True,Rbc1,-56,-59.0,3.0,False
+455,tqgYHvbQ,Master,Middlegame,Standard (Human Good),White,Qa6+,7,gemini-3.5-flash-lite,,False,Qa6+,-450,,,True
+456,hDu5gwJ4,Master,Middlegame,Standard (Human Good),Black,Qc6,8,gemini-3.5-flash-lite,,False,Bxa2,-21,,,True
+457,bBj2cdg8,Master,Middlegame,Standard (Human Good),White,Ng4,12,gemini-3.5-flash-lite,Nf7,True,Ng6,720,550.0,170.0,False
+458,jm8F7BnW,Master,Opening,Standard (Human Good),White,c3,0,gemini-3.5-flash-lite,Nbc3,True,c3,82,28.0,54.0,False
+459,yeeXr1Y3,Master,Endgame,Standard (Human Good),White,Be6+,0,gemini-3.5-flash-lite,,False,Ke2,403,,,True
+460,lm4P5Az3,Master,Middlegame,Standard (Human Good),Black,Ne7,9,gemini-3.5-flash-lite,,False,Ne7,-42,,,True
+461,7O2d7zQV,Master,Middlegame,Standard (Human Good),White,Ne2,11,gemini-3.5-flash-lite,,False,Ne2,74,,,True
+462,pCn0PhKo,Master,Middlegame,Standard (Human Good),White,Qxe4,0,gemini-3.5-flash-lite,,False,Qxe4,0,,,True
+463,4ozTGtvS,Master,Middlegame,Standard (Human Good),White,bxc3,0,gemini-3.5-flash-lite,,False,bxc3,-5,,,True
+464,hdaXsMJ0,Master,Middlegame,Standard (Human Good),White,gxf6,15,gemini-3.5-flash-lite,,False,gxf6,378,,,True
+465,5U1VRw7x,Master,Middlegame,Standard (Human Good),White,Bxd7+,0,gemini-3.5-flash-lite,,False,Bxd7+,9998,,,True
+466,Taw2edDG,Master,Middlegame,Standard (Human Good),Black,Rg8,14,gemini-3.5-flash-lite,Re7,True,Red8,12,63.0,51.0,False
+467,Q2kNYrRS,Master,Opening,Standard (Human Good),White,Bxd2,3,gemini-3.5-flash-lite,,False,Bxd2,57,,,True
+468,9ptWPkNs,Master,Endgame,Standard (Human Good),Black,Kd5,0,gemini-3.5-flash-lite,,False,Rh4,-148,,,True
+469,vWO5IlHb,Master,Opening,Standard (Human Good),White,h5,0,gemini-3.5-flash-lite,,False,h5,32,,,True
+470,7YfnWslL,Master,Middlegame,Standard (Human Good),White,Ke2,0,gemini-3.5-flash-lite,Rc8+,False,Ke2,-681,,,True
+471,9ptWPkNs,Master,Endgame,Standard (Human Good),Black,Bb1+,0,gemini-3.5-flash-lite,,False,Bd3+,-9994,,,True
+472,uliGGtbS,Master,Endgame,Standard (Human Good),Black,Ra5,0,gemini-3.5-flash-lite,,False,h5,512,,,True
+473,Va5dl4zH,Master,Middlegame,Standard (Human Good),Black,Rhc8,0,gemini-3.5-flash-lite,,False,Rhc8,-12,,,True
+474,4UY6jcdm,Master,Opening,Standard (Human Good),White,Nf3,0,gemini-3.5-flash-lite,,False,f5,176,,,True
+475,4WOQW2Ts,Master,Endgame,Standard (Human Good),White,Nc3,0,gemini-3.5-flash-lite,,False,Bc1+,3403,,,True
+476,sOHRNlLW,Master,Middlegame,Standard (Human Good),Black,Qc2,0,gemini-3.5-flash-lite,,False,Rxf1+,-660,,,True
+477,RwnA4sW6,Master,Middlegame,Standard (Human Good),White,N1c3,0,gemini-3.5-flash-lite,,False,N1c3,60,,,True
+478,4GMAfDEQ,Master,Middlegame,Standard (Human Good),Black,bxc3,5,gemini-3.5-flash-lite,,False,bxc3,-345,,,True
+479,Yv99fwPV,Master,Endgame,Standard (Human Good),Black,Kxd8,1,gemini-3.5-flash-lite,,False,Kxd8,-565,,,True
+480,pCn0PhKo,Master,Middlegame,Standard (Human Good),White,hxg6+,8,gemini-3.5-flash-lite,,False,hxg6+,-10,,,True
+481,CESXHPa0,Master,Middlegame,Standard (Human Good),Black,Rhg8,0,gemini-3.5-flash-lite,,False,Rdg8,254,,,True
+482,QlA2hjvJ,Master,Middlegame,Standard (Human Good),White,Ne5,4,gemini-3.5-flash-lite,,False,Ne5,119,,,True
+483,zTjPsxaz,Master,Middlegame,Standard (Human Good),Black,Qd5,0,gemini-3.5-flash-lite,,False,Qd5,27,,,True
+484,upJNeRPT,Master,Endgame,Standard (Human Good),Black,Re2,0,gemini-3.5-flash-lite,,False,Re2,-162,,,True
+485,lm4P5Az3,Master,Middlegame,Standard (Human Good),Black,g6,0,gemini-3.5-flash-lite,,False,Qf7,0,,,True
+486,Pi6GtYPi,Master,Opening,Standard (Human Good),Black,g5,4,gemini-3.5-flash-lite,,False,g5,-173,,,True
+487,jz1O86zn,Master,Opening,Standard (Human Good),White,Bg2,0,gemini-3.5-flash-lite,,False,Bg2,17,,,True
+488,VZY2iMBx,Master,Endgame,Standard (Human Good),White,Rb7,8,gemini-3.5-flash-lite,,False,Re2,316,,,True
+489,kXpJ83ew,Master,Middlegame,Standard (Human Good),Black,Kxh5,0,gemini-3.5-flash-lite,,False,Kxh5,-398,,,True
+490,o5owWY28,Master,Opening,Standard (Human Good),White,c3,0,gemini-3.5-flash-lite,,False,Nf3,21,,,True
+491,eHQSOmkt,Master,Middlegame,Standard (Human Good),White,Rc2,14,gemini-3.5-flash-lite,,False,Rg1,477,,,True
+492,HABzoqUC,Master,Middlegame,Standard (Human Good),Black,Bb4,0,gemini-3.5-flash-lite,,False,N8d7,-95,,,True
+493,j4pgp7ti,Master,Middlegame,Standard (Human Good),White,Bc1,19,gemini-3.5-flash-lite,,False,g5,96,,,True
+494,ZEl1H0t2,Master,Middlegame,Standard (Human Good),Black,Qd7,0,gemini-3.5-flash-lite,,False,Bd4,-264,,,True
+495,bZKi2gYi,Master,Opening,Standard (Human Good),White,axb5,4,gemini-3.5-flash-lite,,False,axb5,39,,,True
+496,D0PlQsVK,Master,Middlegame,Standard (Human Good),White,Be3,12,gemini-3.5-flash-lite,,False,Nc3,49,,,True
+497,Yv99fwPV,Master,Opening,Standard (Human Good),Black,Nxe5,0,gemini-3.5-flash-lite,,False,Nxe5,110,,,True
+498,1h5wmLz3,Master,Endgame,Standard (Human Good),Black,h1=Q,0,gemini-3.5-flash-lite,,False,h1=Q,-9996,,,True
+499,kOcw7jOw,Master,Middlegame,Standard (Human Good),White,Rxb7,4,gemini-3.5-flash-lite,,False,Rxb7,9,,,True

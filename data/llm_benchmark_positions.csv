@@ -1,0 +1,501 @@
+game_id,elo_bracket,player_elo,player_title,phase,fullmove_number,player_color,position_type,fen_before,move_san,eval_before_cp,eval_after_cp,cpl
+KovvD5EG,Beginner (<1200),1058,None,Middlegame,14,Black,Trap (Human Blunder),Bn1qk2r/4bp1p/p3b1p1/1pppQ3/5Bn1/2NP4/PPP2PPP/R4RK1 b k - 1 14,Bf6,-743,560,1303
+R7UOIVv4,Beginner (<1200),818,None,Endgame,41,Black,Trap (Human Blunder),8/3k4/NP6/4p2p/8/n2P4/P7/7K b - - 1 41,Kc8,27,557,530
+wSAVZSiq,Beginner (<1200),782,None,Middlegame,13,White,Trap (Human Blunder),rnb1qrk1/pppp2p1/3b4/7p/1P1P1p1P/2P2PnN/P2B1K1R/RN1Q1B2 w - - 0 13,Nxf4,131,-480,611
+BRFgbw8B,Beginner (<1200),956,None,Opening,11,Black,Trap (Human Blunder),2kr1b1r/ppp1q1pp/3pn2n/3Np3/4P3/7Q/PPPP1PPP/R1B2RK1 b - - 3 11,Qg5,-563,300,863
+2LxBeOSG,Beginner (<1200),886,None,Middlegame,20,Black,Trap (Human Blunder),3r1rk1/p4pbp/1p2pqp1/8/P1pP4/B3P3/2P2PPP/1R1Q1RK1 b - - 1 20,c3,29,376,347
+mSPe9BFU,Beginner (<1200),1088,None,Middlegame,19,Black,Trap (Human Blunder),1nb2rk1/1p3ppp/4p3/1p1pn3/3N1B2/2P2P2/r1N3PP/1q1QK2R b K - 1 19,Nc4,-777,274,1051
+YnPMirZ7,Beginner (<1200),919,None,Middlegame,39,White,Trap (Human Blunder),3Q4/6kp/4p1p1/p4p2/P7/4q2P/1r4P1/3R3K w - - 1 39,Qd4+,10000,-584,1584
+7DSMx6Qm,Beginner (<1200),969,None,Opening,8,Black,Trap (Human Blunder),rnb2rk1/pp1p1ppp/1qp2n2/4N3/3PP3/2NB3P/PPP2KP1/R1BQ3R b - - 2 8,d6,-26,484,510
+DI8dlX4n,Beginner (<1200),972,None,Opening,10,White,Trap (Human Blunder),r2qkbnr/1b2nppp/p3p3/2pP4/p1N5/5N2/PPPP1PPP/R1BQR1K1 w kq - 1 10,d6,88,-500,588
+gJ6mFhqa,Beginner (<1200),1103,None,Opening,10,White,Trap (Human Blunder),r1b1k1nr/pppp1ppp/8/6B1/1qBnP3/6P1/PP3P1P/RN1QK2R w KQkq - 1 10,Nc3,0,-538,538
+1JzzAwPp,Beginner (<1200),1015,None,Middlegame,14,Black,Trap (Human Blunder),Qn3rk1/p2q1pp1/7p/1Nb1p3/1P1p2n1/3P3N/P1PB1PPP/R4RK1 b - - 0 14,Qxb5,-192,770,962
+Uk3H0Ads,Beginner (<1200),1023,None,Endgame,33,White,Trap (Human Blunder),2N5/1pp2kp1/p6p/6p1/3K4/1PP3PP/P4nP1/8 w - - 5 33,Ke5,-30,-401,371
+6FASTQQU,Beginner (<1200),1145,None,Middlegame,19,White,Trap (Human Blunder),r4rk1/p3q1pp/1p1bP3/2pQ2P1/1n2R3/5N1P/PPP2P2/R1B3K1 w - - 1 19,Qc4,213,-334,547
+yv5rIjZz,Beginner (<1200),1009,None,Middlegame,13,White,Trap (Human Blunder),rn2k2r/ppp2ppp/4p3/4P1qb/2pP4/P1P1nPB1/4Q1PP/R3KBNR w KQkq - 5 13,f4,490,-610,1100
+OAVGLTMr,Beginner (<1200),1194,None,Middlegame,22,White,Trap (Human Blunder),r7/pp4k1/3R2p1/4p1Bp/3nP1bP/3P4/PPPK4/6R1 w - - 1 22,Rd7+,610,-542,1152
+nfDq2GUn,Beginner (<1200),770,None,Middlegame,42,Black,Trap (Human Blunder),R7/8/5Qp1/7p/2PpPp2/7k/5KR1/3q4 b - - 2 42,f3,-10000,10000,2000
+XovbLByi,Beginner (<1200),814,None,Middlegame,28,Black,Trap (Human Blunder),1k1r4/1p4pp/3r4/8/4Qp2/8/q5PK/1R6 b - - 1 28,f3,-10000,10000,2000
+bMAEnzTG,Beginner (<1200),1101,None,Opening,7,Black,Trap (Human Blunder),r1bqk2r/pppp1ppp/2n5/4p3/3Pn3/P3QN2/1PP2PPP/RN2KB1R b KQkq - 1 7,d6,-44,277,321
+eWaSocSH,Beginner (<1200),1086,None,Endgame,55,White,Trap (Human Blunder),8/8/8/5p2/4b3/2p1K1P1/2k5/Q2q4 w - - 4 55,Qxd1+,0,-852,852
+506P4SFz,Beginner (<1200),886,None,Opening,7,Black,Trap (Human Blunder),rn1qkb1r/ppp2ppp/4b3/1B1nN3/3Pp3/8/PPP2PPP/RNBQK2R b KQkq - 3 7,Bd7,-35,441,476
+O8tgDqy5,Beginner (<1200),594,None,Opening,8,White,Trap (Human Blunder),rnbqkbr1/1pppnp2/4p1pp/p5B1/3PP1P1/5Q1N/PPPK1P1P/RN3B1R w q - 0 8,Qf6,58,-473,531
+sWRLpErN,Beginner (<1200),1056,None,Opening,9,Black,Trap (Human Blunder),r3kb1r/ppp2ppp/5n2/n2qpQN1/8/8/PPPP1PPP/RNB1K2R b KQkq - 1 9,g6,-498,711,1209
+OwugFlWS,Beginner (<1200),843,None,Middlegame,23,White,Trap (Human Blunder),r2k1r2/pp1q3p/2pp2p1/4Rb2/8/1B3N2/PbPQ1PPP/3R2K1 w - - 0 23,Rde1,446,-707,1153
+oGAg9VEA,Beginner (<1200),1125,None,Middlegame,15,White,Trap (Human Blunder),2rqk2r/2pn1ppp/p3p1b1/1p4N1/3P4/B1P2Q2/P4PPP/R4RK1 w k - 6 15,Qc6,27,-425,452
+YYZW6Twd,Beginner (<1200),1121,None,Middlegame,14,Black,Trap (Human Blunder),1r2k1nr/1pp3pp/p1nq4/2Qp1p2/3Pp3/BP2P3/P1PN1PPP/R3K2R b KQk - 3 14,Nxd4,-39,626,665
+Pq8kWvlr,Beginner (<1200),935,None,Middlegame,23,White,Trap (Human Blunder),2r3k1/ppr3bp/2q3p1/3p1p2/1P6/P1B1P2P/3Q1PP1/2R2RK1 w - - 1 23,Qb2,193,-433,626
+uLTq4sQy,Beginner (<1200),1078,None,Middlegame,15,White,Trap (Human Blunder),r1b2rk1/pp3pb1/1qn1p2p/3pP3/2pP2B1/2P3P1/PPQN2PP/RN2K2R w KQ - 1 15,O-O,-24,-292,268
+ZRgNtjGK,Beginner (<1200),855,None,Middlegame,29,White,Trap (Human Blunder),r3k3/2p2b2/p5rQ/1p2n3/5q2/1B6/PPP3PP/R3K3 w q - 6 29,Bxf7+,644,-911,1555
+ZHV5hzPZ,Beginner (<1200),861,None,Middlegame,16,White,Trap (Human Blunder),r3kb1r/ppp5/3pq2p/4p1pn/3PP1b1/P3B3/1PPQBPPP/R4R1K w - - 1 16,Bxg4,79,-258,337
+aRob4EzG,Beginner (<1200),1017,None,Opening,7,Black,Trap (Human Blunder),r1bq1rk1/ppp2ppp/2np1n2/2bNp1N1/2B1P3/3P4/PPP2PPP/R1BQK2R b KQ - 1 7,Bg4,-78,315,393
+a7e2kCqR,Beginner (<1200),530,None,Opening,7,White,Trap (Human Blunder),rnbqkbnr/pp4pp/8/2p1p3/2P1P3/8/PP4PP/RNBQKBNR w KQkq - 0 7,b4,264,-401,665
+hrnUersG,Beginner (<1200),789,None,Opening,7,Black,Trap (Human Blunder),r1b1k1nr/ppppqppp/8/1BbNn3/3p4/5N2/PPP2PPP/R1BQK2R b KQkq - 1 7,Qe6,-370,911,1281
+Md9ojJXB,Beginner (<1200),844,None,Opening,12,Black,Trap (Human Blunder),r1bqk1nr/pp3p2/n1p1p1p1/3pP2p/1b1P4/2NB1P1N/PPPB2PP/R2QK2R b KQkq - 3 12,Bxc3,-41,265,306
+6T2KxmxY,Beginner (<1200),1120,None,Middlegame,19,Black,Trap (Human Blunder),r4rk1/pp1n2p1/2p4p/q2np2P/2P1N3/2N2PP1/PP6/R2QK2R b KQ - 2 19,Rf7,-354,560,914
+fVt2p96N,Beginner (<1200),975,None,Opening,12,Black,Trap (Human Blunder),r2qk2r/pppb2pp/1bn2n2/4pP2/BP1P2P1/P4N1P/3P1P2/RNBQK2R b KQkq - 2 12,Ne4,-122,406,528
+AQvjoakB,Beginner (<1200),1038,None,Opening,9,Black,Trap (Human Blunder),rn1qkb1r/pbp2pp1/1p2pn1p/2Pp4/3P1B2/3BPN2/PP1N1PPP/R2QK2R b KQkq - 0 9,Ne4,-49,251,300
+RJ7LhlsG,Beginner (<1200),999,None,Middlegame,15,Black,Trap (Human Blunder),r3r1k1/pppq1ppp/3p4/4n3/4QB2/8/PPP2PPP/R4RK1 b - - 2 15,Nc4,-304,576,880
+ubzg8gTi,Beginner (<1200),781,None,Middlegame,27,White,Trap (Human Blunder),r2qr3/p2n1pR1/1p5k/4P3/3P2Q1/2P4P/P3K3/RN6 w - - 0 27,Qf4+,867,-355,1222
+QoAU2zIY,Beginner (<1200),773,None,Opening,6,White,Trap (Human Blunder),rnbqkb1r/ppp4p/3p1np1/4pp2/3P4/2NQ2B1/PPP1PPPP/R3KBNR w KQkq - 2 6,Nf3,236,-252,488
+kqXdObIN,Beginner (<1200),911,None,Opening,7,White,Trap (Human Blunder),r1bqk1nr/ppp3pp/2n2p2/b2pp1B1/3PP3/P1N2N2/1PP2PPP/R2QKB1R w KQkq - 0 7,Bh4,-34,-479,445
+SDXZGfUJ,Beginner (<1200),1096,None,Middlegame,24,Black,Trap (Human Blunder),6k1/1p4pp/p3r3/3Q1p2/5Ppq/7P/P7/R1K3NR b - - 0 24,Kf7,0,756,756
+kWPgzKM4,Beginner (<1200),938,None,Opening,10,Black,Trap (Human Blunder),rnb1k1nr/pppp1p2/5q1p/6p1/3bP1N1/1P1P2B1/P1P1QPPP/RN2KB1R b KQkq - 2 10,Qg6,-205,262,467
+iQmzLmj8,Beginner (<1200),1140,None,Middlegame,29,White,Trap (Human Blunder),2r3k1/p3Qp1p/6p1/2pq4/6Pn/1P3P2/P6P/2R1R1K1 w - - 0 29,Qf6,757,-410,1167
+WzgD0dNK,Beginner (<1200),1034,None,Middlegame,27,White,Trap (Human Blunder),2r5/p4Q1p/3kpp2/1R6/6b1/3PR1P1/P4KPP/2r5 w - - 1 27,Qxa7,904,-10000,1904
+Wil20LEE,Beginner (<1200),865,None,Middlegame,22,Black,Trap (Human Blunder),5b2/p1ppNppp/kp1N4/8/3q4/P6P/1P2RPP1/R1B3K1 b - - 0 22,cxd6,-708,436,1144
+IbhY97TH,Beginner (<1200),961,None,Middlegame,26,White,Trap (Human Blunder),4r1k1/3N1ppp/p7/2pQ4/8/8/P1q1rPPP/1R3RK1 w - - 2 26,Nxc5,528,-633,1161
+0IlapNC0,Beginner (<1200),798,None,Middlegame,16,White,Trap (Human Blunder),r2q1r1k/ppp2p1n/2n3bQ/1N2p3/2BpP3/3P1N1P/PPP2P2/2KR3R w - - 1 16,Qxg6,562,-729,1291
+Q0LzaqLa,Beginner (<1200),866,None,Opening,8,Black,Trap (Human Blunder),r1bqkb1r/pppnpppp/8/4P3/8/5N2/PPP2PPP/RNBQ1RK1 b kq - 2 8,g6,41,273,232
+HWbmZiRf,Beginner (<1200),965,None,Opening,12,Black,Trap (Human Blunder),rn1qkb1r/pp3p1p/3p3n/1b4p1/1p2P3/3P1QPN/PBP5/RN2KB1R b KQkq - 3 12,Ng8,-88,589,677
+ySLypR8h,Beginner (<1200),655,None,Middlegame,20,White,Trap (Human Blunder),4kb1r/6pp/2p2n2/rq2P3/P3P3/5N1b/1P3P1P/1N1QKR2 w - - 3 20,Rh1,446,-895,1341
+da2f8AjF,Beginner (<1200),989,None,Middlegame,26,White,Standard (Human Good),1k1r3r/ppq4p/3p1Q1b/7p/8/2P4P/PP1n2RP/2KR4 w - - 0 26,Qxh6,-652,-643,0
+CQJknkTA,Beginner (<1200),768,None,Middlegame,23,White,Standard (Human Good),Bn3rk1/p4ppp/1p2p3/8/Q5nP/5b2/P4Pq1/R2R1K2 w - - 0 23,Ke1,-10000,-10000,0
+AIv3a60j,Beginner (<1200),1073,None,Opening,6,White,Standard (Human Good),r1bqk1nr/ppp2ppp/2n1p3/3pP3/1b1P3P/5N2/PPP2PP1/RNBQKB1R w KQkq - 1 6,c3,199,196,3
+AUH3ZJuV,Beginner (<1200),1185,None,Endgame,38,Black,Standard (Human Good),8/8/pp2k2p/2p3P1/P1P2pP1/1P3R2/1r3B2/6K1 b - - 0 38,hxg5,476,413,0
+XqdSszl7,Beginner (<1200),583,None,Middlegame,28,White,Standard (Human Good),3q1k1r/p1p4p/1r3p1n/8/5p2/b2p4/Pn3PPP/3b1RK1 w - - 0 28,Re1,-1351,-1330,0
+iQ2DtSjQ,Beginner (<1200),1127,None,Middlegame,29,Black,Standard (Human Good),2k1r3/pppb3p/8/2P1Bp1r/1P3P2/4K3/P7/R7 b - - 0 29,Rh3+,-703,-684,19
+qs7pbQPp,Beginner (<1200),1133,None,Middlegame,20,White,Standard (Human Good),3r1rk1/p4ppp/2p5/1pb1P3/8/2B5/P1PN1PPP/1R1K1R2 w - - 0 20,f3,575,567,8
+uIrcHBJ1,Beginner (<1200),900,None,Middlegame,32,Black,Standard (Human Good),4b2r/p4P1k/2Q5/2P3p1/2P1P1Pp/7P/P2N1R2/R5K1 b - - 0 32,Bxc6,10000,10000,0
+9BaLx94X,Beginner (<1200),781,None,Middlegame,20,White,Standard (Human Good),r1bq1rk1/4npb1/p2p2pp/6N1/4P3/5P2/PpP2P1P/1R3RK1 w - - 0 20,Rfd1,-1462,-1534,0
+HRvUNrrZ,Beginner (<1200),882,None,Middlegame,22,Black,Standard (Human Good),r3r1k1/pp3pb1/2n3p1/2P4p/3P2nP/PPP1B3/R4PP1/1N3RK1 b - - 4 22,Nxe3,-498,-497,1
+IE91baDo,Beginner (<1200),1109,None,Middlegame,23,Black,Standard (Human Good),7k/1bpR3B/p4r2/8/6n1/2B1P3/PPP2PPP/6K1 b - - 2 23,Bc8,1017,1651,0
+AcVyQ7yj,Beginner (<1200),1059,None,Endgame,54,Black,Standard (Human Good),8/8/3K4/P1Np3r/1B1P4/2P2k2/8/8 b - - 5 54,Kf4,855,869,14
+euK8ZdDd,Beginner (<1200),1184,None,Endgame,76,White,Standard (Human Good),8/8/8/8/8/8/3q4/4k2K w - - 28 76,Kg1,-10000,-10000,0
+bFHGrkAf,Beginner (<1200),1148,None,Middlegame,15,White,Standard (Human Good),r3k1nr/1pqn1bp1/2pbp3/p2p2pp/N2P3P/4PN1B/PPPBQP2/2K3RR w kq - 0 15,Nxg5,520,530,0
+iQ2DtSjQ,Beginner (<1200),1127,None,Middlegame,31,Black,Standard (Human Good),2k1r3/p1pb3p/1P6/4Bp2/1P1K1P2/7r/P7/R7 b - - 0 31,axb6,-583,-569,14
+w4ftOzhm,Beginner (<1200),1085,None,Endgame,44,Black,Standard (Human Good),1r6/8/5R2/p1n2p1P/5P2/3k2P1/P3p3/4K3 b - - 0 44,Rb1+,-10000,-10000,0
+2KYhyVU2,Beginner (<1200),963,None,Opening,10,Black,Standard (Human Good),r2qk1nr/1Npb1ppp/p1np4/8/2ppP3/2P2N2/PP3PPP/R1BQK2R b KQkq - 1 10,Qc8,-530,-564,0
+UqOUY0Lk,Beginner (<1200),826,None,Middlegame,22,Black,Standard (Human Good),r3k2r/pppq3p/3p4/6b1/8/7n/PPB2PP1/R3R2K b kq - 1 22,Be7,-1114,-1066,0
+pSTcQylK,Beginner (<1200),802,None,Opening,10,White,Standard (Human Good),rnb2rk1/ppq2ppp/3b1n2/2pN2N1/3PPp2/5P2/PPPQ2PP/R3KB1R w KQ - 0 10,Nxc7,606,590,16
+CVr86rcF,Beginner (<1200),1115,None,Opening,9,Black,Standard (Human Good),rn1q1rk1/pbpp1ppp/3bpn2/1B3N2/8/2NP4/PPP2PPP/R1BQR1K1 b - - 8 9,exf5,-676,-672,4
+cVwfpRxv,Beginner (<1200),888,None,Endgame,37,Black,Standard (Human Good),8/5p2/3r2k1/1R2np1p/4p2P/4P1P1/4K3/8 b - - 3 37,f6,-812,-811,1
+lwB2Zz8G,Beginner (<1200),852,None,Endgame,51,White,Standard (Human Good),8/7p/1P6/5kp1/3Q4/P6P/5PPK/8 w - - 0 51,Qg4+,10000,10000,0
+sPUQFnD6,Beginner (<1200),1044,None,Opening,8,White,Standard (Human Good),r1bq1rk1/pppp1pp1/2n2n2/2b1p1p1/2B1P2P/2NP4/PPP2PP1/R1BQK2R w KQ - 0 8,hxg5,132,188,0
+FwmaIssf,Beginner (<1200),860,None,Middlegame,22,White,Standard (Human Good),2k1r3/p1qn1r1p/1p1b2pB/2pQ4/4B3/2P2N1P/PP3PP1/R3R1K1 w - - 7 22,Qxf7,1159,1156,0
+HRvUNrrZ,Beginner (<1200),832,None,Endgame,59,White,Standard (Human Good),4n3/3q4/6k1/6p1/8/2p5/8/4K3 w - - 0 59,Ke2,-10000,-10000,0
+jSPhQxfR,Beginner (<1200),1155,None,Opening,6,White,Standard (Human Good),r1bqkb1r/pppp1ppp/2n5/3nP3/8/4Q3/PPP2PPP/RNB1KBNR w KQkq - 1 6,Qe4,34,37,0
+I1vHY2bP,Beginner (<1200),957,None,Middlegame,13,White,Standard (Human Good),rn2k1nr/ppp2ppp/8/6q1/8/4PB2/P1PB1P1P/R2QK2R w KQkq - 2 13,Bxb7,550,597,0
+kfK4Xw6e,Beginner (<1200),1052,None,Middlegame,33,Black,Standard (Human Good),8/2Q2kpp/1B2pp2/8/r4PqP/4P1P1/2P2K2/3r3R b - - 3 33,Kg6,-467,-458,9
+fxauukE2,Beginner (<1200),1111,None,Middlegame,13,White,Standard (Human Good),r2qk2r/1b2bppp/p1n2n2/1p6/3p1B2/2NB1N2/PPP1QPPP/R3R1K1 w kq - 0 13,Ne4,80,88,0
+cPcpcP5N,Beginner (<1200),1111,None,Middlegame,17,White,Standard (Human Good),1r2k2r/5ppp/2p1p3/2b5/P3n3/2N4N/2PP1PPP/R1B1K2R w KQk - 0 17,Nxe4,883,871,12
+e4pkGk3l,Beginner (<1200),1185,None,Endgame,52,Black,Standard (Human Good),8/3K4/1qP4p/4p2P/5k2/8/8/8 b - - 4 52,e4,-10000,-1428,0
+YtJWcBQ8,Beginner (<1200),887,None,Middlegame,17,White,Standard (Human Good),rnb1q1k1/p4r2/2p1p1np/2ppPp1Q/3P4/2P4N/P4P1P/R1B1KBR1 w Q - 4 17,Bxh6,10000,10000,0
+jrYMr8I8,Beginner (<1200),1148,None,Endgame,43,Black,Standard (Human Good),5k1r/5p1P/5K2/2p1P3/1pP2P2/1P6/8/7R b - - 2 43,Ke8,10000,2019,0
+cspX6RLI,Beginner (<1200),1002,None,Endgame,36,White,Standard (Human Good),8/2B3R1/p6k/1pbp4/8/1P1P3P/r7/5K2 w - - 0 36,Rg2,0,-2,2
+f15dRrVn,Beginner (<1200),1071,None,Opening,6,White,Standard (Human Good),r1bqkbnr/3p1ppp/p1n1p3/1pp5/4P3/2NB1N2/PPPP1PPP/R1BQK2R w KQkq - 2 6,O-O,-43,-45,2
+g7WltQTN,Beginner (<1200),1185,None,Middlegame,24,White,Standard (Human Good),2k5/pR2bpp1/2p4r/1B5b/8/3P1P2/P1P3PP/4Q2K w - - 2 24,Ba6,10000,10000,0
+7VreR1CC,Beginner (<1200),1070,None,Middlegame,28,Black,Standard (Human Good),3r3r/p1Q2ppp/1p2k3/3b4/1K6/2P3B1/PP1qN3/R7 b - - 0 28,Qxb2+,-10000,-10000,0
+JNChGd63,Beginner (<1200),893,None,Middlegame,29,Black,Standard (Human Good),r1b3k1/p7/Pp2p3/3pPr2/2pq4/R7/4B1K1/5Q2 b - - 1 29,Rxf1,-1276,-1166,0
+8IrCyvz8,Beginner (<1200),764,None,Middlegame,25,White,Standard (Human Good),7q/np4b1/2kp2p1/4p1p1/2P5/3P4/1P3PPP/5RK1 w - - 1 25,b4,-928,-911,0
+pgLIJR8z,Beginner (<1200),1109,None,Opening,8,Black,Standard (Human Good),r1bq1r1k/pppnppBp/3p1np1/8/3PP3/2N2N2/PPPQ1PPP/R3KB1R b KQ - 0 8,Kxg7,177,184,7
+vdAYeErP,Beginner (<1200),1018,None,Endgame,57,Black,Standard (Human Good),8/8/1pp5/r6p/pK3k1P/8/5p2/3n4 b - - 1 57,Kf3,-10000,-10000,0
+eoley1PP,Beginner (<1200),804,None,Middlegame,25,Black,Standard (Human Good),3r2k1/pp3ppp/2p5/4R3/nP2P3/P6P/3r1PP1/5RK1 b - - 0 25,Nc3,-583,-601,0
+3cUjlsBI,Beginner (<1200),1161,None,Endgame,36,White,Standard (Human Good),8/3R3p/6pk/p7/8/8/r1PP2RP/3K4 w - - 2 36,Rg3,620,609,11
+TijAG3fr,Beginner (<1200),992,None,Middlegame,13,White,Standard (Human Good),r2qk2r/ppp3p1/2n2n2/4p2b/2Bb3p/2NPB2P/PPP2PPQ/R3K1NR w KQkq - 2 13,Nf3,92,95,0
+p9TqQ1XH,Beginner (<1200),1074,None,Middlegame,17,White,Standard (Human Good),4k2r/q1p3pp/4p3/1p1p4/1P1P4/8/PP3PPP/R1B1K2R w KQk - 0 17,Be3,-50,-51,1
+7m4QGbNW,Beginner (<1200),799,None,Opening,9,Black,Standard (Human Good),r2qkb1r/ppp2ppp/4b3/1B1nQ3/8/5P2/PPPP1P1P/RNB2RK1 b kq - 2 9,c6,-673,-665,8
+4z5a3Gjk,Beginner (<1200),897,None,Middlegame,14,Black,Standard (Human Good),r1b1k1nr/p4p1p/p1p5/2Pp1p2/8/5N2/PP1N1qPP/R1QKR3 b kq - 3 14,Be6,465,466,1
+QrQuErAu,Beginner (<1200),1157,None,Middlegame,38,White,Standard (Human Good),5k2/6pr/2N2p2/1B1npP1p/P2p3P/3P1K2/1r1B2R1/6R1 w - - 2 38,Nd8,700,680,20
+FXpijm6j,Beginner (<1200),1152,None,Opening,8,White,Standard (Human Good),r1bq1b1r/ppppk1pp/5n2/n3p1N1/2B1P3/P7/1PPP1PPP/RNBQK2R w KQ - 3 8,Ba2,663,649,14
+7gA1hfjS,Beginner (<1200),871,None,Middlegame,19,Black,Standard (Human Good),1k3b1r/1p3ppp/1p3n2/4pb2/1q6/4P3/P2rBPPP/2R1QRK1 b - - 1 19,Bc5,-671,-659,12
+EpRDwkh0,Intermediate (1200-1599),1280,None,Middlegame,27,Black,Trap (Human Blunder),4r1k1/pp3ppp/6b1/4N3/1P3PP1/2N4P/PKPn4/4R3 b - - 0 27,Nf3,28,583,555
+8Xo5COHb,Intermediate (1200-1599),1456,None,Middlegame,35,Black,Trap (Human Blunder),5rk1/2b2rp1/1p1pb2p/p1p1p1q1/P1P1P2N/3Q1RBP/2P2PP1/3R2K1 b - - 0 35,Bxh3,-24,576,600
+dFs8NOxn,Intermediate (1200-1599),1459,None,Middlegame,41,Black,Trap (Human Blunder),5k1r/4n3/3p1pR1/2pPpP1B/2P4P/1qP2QK1/p7/8 b - - 1 41,a1=Q,-1265,10000,2000
+YPeoxqvc,Intermediate (1200-1599),1470,None,Middlegame,21,Black,Trap (Human Blunder),r3r3/p1Q2kpp/6n1/8/2b5/4qP2/PPP1R1PP/R4K2 b - - 0 21,Re7,-163,537,700
+c32SgKAp,Intermediate (1200-1599),1461,None,Middlegame,18,Black,Trap (Human Blunder),r2q1rk1/1b3pb1/2p1p2p/1p2P3/p2NNnQ1/P7/BPP2PPP/R4RK1 b - - 0 18,Ng6,-37,666,703
+HwdJ2WIA,Intermediate (1200-1599),1460,None,Opening,7,Black,Trap (Human Blunder),rnbq1rk1/ppppnpb1/4p1pp/4P3/2BPN3/5N2/PPP2PPP/R1BQK2R b KQ - 2 7,a6,16,316,300
+6ykI4laa,Intermediate (1200-1599),1592,None,Middlegame,18,Black,Trap (Human Blunder),1kr2b1r/1p2qp1p/pB1p4/P1pBn1p1/4Pp2/3P3P/1PP2QP1/R4RK1 b - - 0 18,f6,-117,312,429
+hXNK2Ljo,Intermediate (1200-1599),1249,None,Endgame,35,White,Trap (Human Blunder),8/1r3p2/4k1pp/Rp1p4/2pK2P1/5P1P/2P5/8 w - - 4 35,Kc5,-18,-543,525
+IrU9DOxE,Intermediate (1200-1599),1473,None,Endgame,46,White,Trap (Human Blunder),8/6k1/p7/2p5/P1P5/1P4K1/7p/8 w - - 0 46,Kh3,0,-10000,1000
+YgNuIPca,Intermediate (1200-1599),1391,None,Middlegame,30,Black,Trap (Human Blunder),r1b5/p6B/2pk1R1p/2npp3/2p5/Q1P3P1/PP2q1PP/6K1 b - - 3 30,Kc7,-489,380,869
+2e3teCNC,Intermediate (1200-1599),1264,None,Endgame,35,Black,Trap (Human Blunder),8/1p3k2/p4p2/5Pp1/8/P2R1P2/1PP1K3/7r b - - 3 35,Rb1,30,444,414
+1EDoOfsl,Intermediate (1200-1599),1372,None,Middlegame,21,Black,Trap (Human Blunder),r2q2k1/1ppb1pp1/p6p/3PB3/P3r3/2P3Q1/5PPP/3R1RK1 b - - 1 21,Bxa4,-8,10000,1008
+o0Wt9fv0,Intermediate (1200-1599),1539,None,Middlegame,25,Black,Trap (Human Blunder),r1b2r1k/pp5p/6p1/1P3n2/2P1BP2/P1Q3P1/6KP/8 b - - 0 25,Kg8,-145,354,499
+ZKndtGE6,Intermediate (1200-1599),1298,None,Middlegame,14,White,Trap (Human Blunder),r1b2rk1/p3nppp/2p1p3/3pP3/3N4/4B3/PqP2PPP/R2Q1RK1 w - - 0 14,Nxc6,8,-554,562
+JPyMZPSM,Intermediate (1200-1599),1335,BOT,Endgame,46,Black,Trap (Human Blunder),8/6pp/4k3/P3p3/1p1p4/3P4/1KP2P2/8 b - - 3 46,Kf5,-540,681,1221
+MYRSMkOt,Intermediate (1200-1599),1520,None,Middlegame,35,Black,Trap (Human Blunder),5nk1/5pp1/5n1p/p2p4/3P1B1P/r4P2/2B3P1/1R4K1 b - - 1 35,Ne6,7,609,602
+LdBZuNXT,Intermediate (1200-1599),1209,None,Opening,6,White,Trap (Human Blunder),r2qkbnr/1ppb1ppp/p1n5/3pp3/P2P4/3BP3/1PP2PPP/RNBQK1NR w KQkq - 0 6,Nf3,-46,-611,565
+dPzdqoKo,Intermediate (1200-1599),1284,None,Opening,11,White,Trap (Human Blunder),r1b1k2r/ppppqpp1/7p/n2PQ3/2B1n3/8/PP3PPP/RNB1K2R w KQkq - 1 11,Qxc7,96,-502,598
+HfIXXMrW,Intermediate (1200-1599),1360,None,Middlegame,44,Black,Trap (Human Blunder),5Qk1/2Q2p2/6pp/8/2p5/p1P5/1qBK4/8 b - - 0 44,Kh7,0,10000,1000
+rM25uFV9,Intermediate (1200-1599),1210,None,Middlegame,13,Black,Trap (Human Blunder),rnb2rk1/1p1n1ppp/p3p3/2p1P3/P1P2P2/8/1P4PP/RNBBK2R b KQ - 0 13,Nb6,45,305,260
+by0P5n0p,Intermediate (1200-1599),1381,None,Middlegame,14,White,Trap (Human Blunder),r3qrk1/ppp1b1pp/2n1p2B/3p3n/4P1Q1/2PP4/PP3PPP/RN2K1NR w KQ - 4 14,Qxe6+,-33,-285,252
+uLpoyUF3,Intermediate (1200-1599),1500,None,Opening,8,White,Trap (Human Blunder),rn1qk2r/ppp2ppp/3bbn2/8/2pP4/2N2N2/PP2QPPP/R1B1KB1R w KQkq - 0 8,Qe3,211,-304,515
+agxFxSO9,Intermediate (1200-1599),1429,None,Middlegame,22,White,Trap (Human Blunder),r4rk1/2q2pp1/p3pb1p/2ppP3/3P3P/2N3Q1/PP4P1/3R1RK1 w - - 0 22,exf6,275,-532,807
+GfWI7J19,Intermediate (1200-1599),1228,None,Middlegame,18,Black,Trap (Human Blunder),rnb4q/3k3p/2p4n/p2P2p1/6P1/b1P4P/P3PPB1/R2QK2R b KQ - 0 18,cxd5,-318,394,712
+Cr3zx5jk,Intermediate (1200-1599),1362,None,Opening,8,White,Trap (Human Blunder),r1bq1rk1/ppp2ppp/1bnp1n2/4p3/1PB1P3/P1N2P2/2PPN1PP/R1BQK2R w KQ - 1 8,Nd5,-49,-262,213
+0v6V9KOv,Intermediate (1200-1599),1448,None,Endgame,40,Black,Trap (Human Blunder),8/1pp3p1/4R3/6k1/3b2P1/8/5PPK/8 b - - 0 40,Kxg4,0,704,704
+GdXawNer,Intermediate (1200-1599),1463,None,Middlegame,23,White,Trap (Human Blunder),4r1k1/p1p2ppp/1q2rn2/8/1Pp2Q2/2N1P2P/P1P3P1/1R3RK1 w - - 0 23,Rfe1,61,-730,791
+1p0isFTX,Intermediate (1200-1599),1451,None,Opening,9,White,Trap (Human Blunder),r2qkb1r/pppb3p/2n1pnN1/1B1p3Q/3P4/8/PPP2PPP/RNB1K2R w KQkq - 1 9,Nxh8+,182,-805,987
+doPXwgdz,Intermediate (1200-1599),1429,None,Endgame,35,Black,Trap (Human Blunder),7k/1R5p/8/p3P3/1p6/3P3P/6r1/3K4 b - - 0 35,Rb2,44,561,517
+tV7EU1ke,Intermediate (1200-1599),1551,None,Opening,6,White,Trap (Human Blunder),r1bq1rk1/pppp1ppp/2n2n2/2b1p3/P1B1P3/2PP4/1P3PPP/RNBQK1NR w KQ - 1 6,Qb3,11,-263,274
+fy4JgHq1,Intermediate (1200-1599),1235,None,Opening,9,Black,Trap (Human Blunder),rnb1k2r/pppp2p1/3b1q1p/4p3/2P1P3/2NB1N2/PP3PPP/R2QK2R b KQkq - 1 9,g5,-46,449,495
+1U9IbRNm,Intermediate (1200-1599),1473,None,Middlegame,27,Black,Trap (Human Blunder),r2q4/pnp2p2/1p2k1p1/4p3/1P4BQ/6P1/P1P2P2/1K5R b - - 3 27,Kd6,30,10000,970
+L3tZsdmL,Intermediate (1200-1599),1587,None,Opening,9,Black,Trap (Human Blunder),rn1qkb1r/1p3pp1/p1p1pn1p/3pN2b/2PP4/2N1P2P/PP2BPP1/R1BQ1RK1 b kq - 2 9,Bd6,21,697,676
+jViWrBjS,Intermediate (1200-1599),1254,None,Middlegame,26,White,Trap (Human Blunder),r2n1k2/1pp3R1/3q1pQ1/p3p3/P3P3/1PKP1P2/2P5/7r w - - 1 26,Qg2,10000,-887,1887
+rH9iv128,Intermediate (1200-1599),1500,None,Endgame,38,Black,Trap (Human Blunder),3N1k2/1P4p1/7p/8/8/3nr3/PP4PP/5K2 b - - 0 38,Nxb2,-10000,895,1895
+7TQiYqiT,Intermediate (1200-1599),1304,None,Middlegame,23,Black,Trap (Human Blunder),r3q1k1/2p3pp/1pn2br1/p3p2P/P1N1R1P1/2PP4/1P2QP2/R5K1 b - - 0 23,Rg5,-68,431,499
+3HYHJc0U,Intermediate (1200-1599),1324,None,Middlegame,31,Black,Trap (Human Blunder),r7/p7/1p1Q2kp/6q1/4p3/7P/PPP3P1/5K2 b - - 0 31,Kh5,-816,250,1066
+51ZrQSZv,Intermediate (1200-1599),1323,None,Middlegame,19,White,Trap (Human Blunder),2r2rk1/pp6/1qb1p2p/3p2p1/3Pn2B/P4N2/1P3PPP/1QR2RK1 w - - 0 19,Bxg5,20,-487,507
+S5mlTYqC,Intermediate (1200-1599),1205,None,Middlegame,20,Black,Trap (Human Blunder),rn1qnr1k/p5p1/1pp1P1Pp/3p2b1/1PP5/P2BP3/1BQ2PP1/R3K2R b KQ - 0 20,dxc4,-32,353,385
+550Gyt5p,Intermediate (1200-1599),1224,None,Middlegame,13,White,Trap (Human Blunder),r2q1rk1/1bp2pp1/p1np3p/1p2p3/2BPP1n1/2PQ1N2/PP3PPP/RN3RK1 w - - 2 13,Nbd2,-16,-401,385
+Zws5atcY,Intermediate (1200-1599),1501,None,Middlegame,20,Black,Trap (Human Blunder),4r2k/pnqb2pp/2pb1r2/5p1Q/1PB1P3/P7/1BP2PPP/RN3RK1 b - - 4 20,Rh6,-45,582,627
+Iz6ENmEE,Intermediate (1200-1599),1287,None,Middlegame,18,White,Trap (Human Blunder),r3kb1r/5ppp/p1qp1n2/1p3N2/2p3P1/5P1P/PPB5/RNBQ1K1b w kq - 2 18,Be4,-34,-749,715
+7rwIT2z2,Intermediate (1200-1599),1443,None,Endgame,43,White,Trap (Human Blunder),8/R4pk1/P1p3p1/8/7K/6P1/5nB1/r7 w - - 6 43,Bxc6,0,-10000,1000
+paJIBDBi,Intermediate (1200-1599),1500,None,Opening,9,Black,Trap (Human Blunder),r1bq1rk1/p1pp1pp1/1pn1pn1p/4P3/2B2P2/P1BP4/1PP3PP/R2QK1NR b KQ - 0 9,Ng4,15,714,699
+EfIVAFO3,Intermediate (1200-1599),1246,None,Endgame,41,Black,Trap (Human Blunder),8/p7/7p/2k1p1pP/4K1P1/8/P7/8 b - - 1 41,a5,-888,804,1692
+6jpTyzaH,Intermediate (1200-1599),1436,None,Middlegame,34,Black,Trap (Human Blunder),6k1/p4rp1/2R2p1Q/3p1P1P/4p1R1/8/P5PK/1r2q3 b - - 10 34,e3,-48,10000,1048
+fxoVPTGL,Intermediate (1200-1599),1269,None,Middlegame,29,Black,Trap (Human Blunder),r3q1r1/2p1kp2/p3bR2/1p1pP3/3P2pQ/P7/1PP3PP/5RK1 b - - 10 29,Qc8,-331,10000,1331
+J7Rj8Gzk,Intermediate (1200-1599),1283,None,Endgame,45,Black,Trap (Human Blunder),8/p7/1p6/3Pk2p/1Pr2p1P/3R1K2/8/8 b - - 1 45,Rxb4,-357,721,1078
+gcSxaw1Q,Intermediate (1200-1599),1543,None,Middlegame,19,Black,Trap (Human Blunder),2r2rk1/pQ4pp/4pp2/3p4/3P1B2/q1n1P3/5PPP/2R2R1K b - - 1 19,Rb8,-20,791,811
+omU2ffAi,Intermediate (1200-1599),1323,None,Middlegame,20,Black,Trap (Human Blunder),4rnk1/5ppp/3b1p2/pp1P4/3N4/1Pq1B1P1/P4P1P/R2Q2K1 b - - 3 20,Be5,16,307,291
+zOR6L7ga,Intermediate (1200-1599),1499,None,Endgame,69,White,Standard (Human Good),8/8/3K4/1p6/k7/8/2q5/2q5 w - - 0 69,Kd5,-10000,-10000,0
+TOwrsEgN,Intermediate (1200-1599),1582,None,Opening,12,White,Standard (Human Good),r1b1kb1r/p4pp1/2n2n1p/4N3/3qp3/8/PPPP1PPP/RNBQK2R w KQkq - 0 12,Nxc6,-585,-603,18
+tJCefZZ4,Intermediate (1200-1599),1226,None,Endgame,33,White,Standard (Human Good),r7/p5k1/1ppnR3/3p4/3P2P1/5P2/P7/6K1 w - - 1 33,Rxd6,0,0,0
+3umt8B5e,Intermediate (1200-1599),1317,None,Opening,11,Black,Standard (Human Good),r1bq1rk1/pppnppbp/6p1/4P3/3P1B2/2N2N1P/PPP3P1/R2QKR2 b Q - 2 11,c6,9,17,8
+Ra6DjmvU,Intermediate (1200-1599),1223,None,Middlegame,27,White,Standard (Human Good),5rk1/6b1/1pQ3pp/p2pq3/8/2P2P2/PP1NK1n1/R1B5 w - - 2 27,Kf2,-535,-549,14
+SZYIevuM,Intermediate (1200-1599),1377,None,Opening,6,Black,Standard (Human Good),r2qkbnr/pp2pppp/2n5/1B1p1b2/3P4/2N2N2/PPP2PPP/R1BQK2R b KQkq - 5 6,a6,0,-7,0
+lwx1S0SZ,Intermediate (1200-1599),1483,None,Opening,10,White,Standard (Human Good),r1q1kb1r/pp1n1ppp/2p2n2/3pNb2/3P1B2/1QN5/PP2PPPP/2R1KB1R w Kkq - 0 10,Nb5,67,57,10
+ehIqoNwM,Intermediate (1200-1599),1588,None,Middlegame,24,Black,Standard (Human Good),r4N2/p7/2p3rp/nk6/8/7P/PPPP1PP1/R1B2RK1 b - - 0 24,Rxf8,506,513,7
+hc8ih0ct,Intermediate (1200-1599),1533,None,Middlegame,15,Black,Standard (Human Good),r3r1k1/pbpn1pbp/1p1P1qp1/3n2P1/8/2PBPN1P/PP1N1P2/2KR1Q1R b - - 0 15,Qxd6,-589,-576,13
+EJKry5mn,Intermediate (1200-1599),1201,None,Middlegame,14,White,Standard (Human Good),r1b1k2r/1p1p1ppp/p2q4/1BpN4/Q4P2/8/PPP3Pn/R1B2RK1 w kq - 2 14,Re1+,543,543,0
+JcrtLDDy,Intermediate (1200-1599),1570,None,Opening,6,White,Standard (Human Good),r1bqk2r/pppp1ppp/2n2n2/2b5/2P1p3/2N2NP1/PP1PPPBP/R1BQK2R w KQkq - 0 6,Ng5,56,52,4
+8bWTLXSE,Intermediate (1200-1599),1297,None,Middlegame,29,White,Standard (Human Good),1r4k1/p1q1nppp/4p3/2p3PP/3p1P2/P4R2/P6Q/5rK1 w - - 0 29,Rxf1,-965,-952,0
+PDPxO5Aj,Intermediate (1200-1599),1446,None,Middlegame,31,White,Standard (Human Good),1qkr2b1/1r6/6pp/Q2p1p2/2p5/2P2B1P/P4PP1/1R3RK1 w - - 0 31,Qc5+,439,428,11
+CYaWsDoT,Intermediate (1200-1599),1274,None,Middlegame,21,Black,Standard (Human Good),7r/1p5p/p1n2bp1/6k1/4N3/4P2B/PPP2PPP/R4RK1 b - - 0 21,Kh6,995,977,0
+2BaasYGv,Intermediate (1200-1599),1401,None,Middlegame,25,Black,Standard (Human Good),3r4/pp2k3/2p1Bpp1/7p/1P2b3/4N3/P1P3PP/2KR4 b - - 0 25,Rxd1+,-459,-454,5
+fSAHo7fE,Intermediate (1200-1599),1389,None,Endgame,51,Black,Standard (Human Good),8/6p1/8/1B5p/Q7/1P3P1P/k1P3P1/6K1 b - - 7 51,Kb2,10000,10000,0
+opCOwKyR,Intermediate (1200-1599),1297,None,Middlegame,20,White,Standard (Human Good),r4rk1/3n1p1p/4p1pP/p2p2q1/1p1P4/5QN1/PPPn1P2/1K1R1B1R w - - 2 20,Rxd2,-562,-540,0
+l2hu1l7M,Intermediate (1200-1599),1494,None,Middlegame,15,Black,Standard (Human Good),r2qr1k1/ppp1n1pQ/2n5/2bpP1N1/3p1P2/P7/1PP3PP/R1B1K2R b KQ - 4 15,Kf8,502,502,0
+8tDVDhqd,Intermediate (1200-1599),1533,None,Opening,8,White,Standard (Human Good),r3kbnr/ppp1qpp1/2np3p/8/2BPPBb1/2N2N2/PPP3PP/R2QK2R w KQkq - 1 8,O-O,316,306,10
+nohnkDke,Intermediate (1200-1599),1275,None,Endgame,57,Black,Standard (Human Good),8/6k1/6p1/1R6/4K1P1/8/8/b7 b - - 6 57,Kh6,3,12,9
+o3y6FBND,Intermediate (1200-1599),1448,None,Middlegame,27,White,Standard (Human Good),r6r/2pkn3/p2p1pn1/1b1Pp3/2N1P1p1/6p1/BPR2P1P/5RK1 w - - 0 27,fxg3,-613,-601,0
+qfrxB9h0,Intermediate (1200-1599),1490,None,Endgame,33,White,Standard (Human Good),3r4/Q7/4kp2/8/1P2n3/P1K4P/6P1/8 w - - 1 33,Kb3,569,571,0
+0XcNNhFJ,Intermediate (1200-1599),1210,None,Middlegame,22,White,Standard (Human Good),r1br2k1/p4ppp/1pn1p3/8/2P1qP2/6P1/P3N2P/3RKB1R w - - 1 22,Rg1,-1115,-1705,0
+2e8sbWAf,Intermediate (1200-1599),1587,None,Middlegame,26,White,Standard (Human Good),1r3rk1/pp4p1/4b2p/4qp1Q/8/1PR3P1/P3PPBP/2R3K1 w - - 1 26,Rc5,244,230,14
+zD7TS4pZ,Intermediate (1200-1599),1532,None,Middlegame,8,Black,Standard (Human Good),r1bk1b1r/1pp2ppp/p1B2n2/4p3/4P3/2P2N2/PP3PPP/RNB1K2R b KQ - 0 8,bxc6,207,216,9
+y7DdkW1A,Intermediate (1200-1599),1379,None,Middlegame,19,White,Standard (Human Good),r1b2rk1/5ppp/2p1q3/1p2p3/p2P4/8/PPB2PPP/1RBQR1K1 w - - 0 19,Rxe5,461,451,10
+CwF3gkGc,Intermediate (1200-1599),1388,None,Middlegame,10,Black,Standard (Human Good),rn3rk1/ppp1ppbp/4b1p1/3BN3/5P2/8/PPP3PP/RNB1K2R b KQ - 0 10,Bxd5,-307,-294,13
+g0kxRNSs,Intermediate (1200-1599),1233,None,Opening,10,White,Standard (Human Good),rnb2rk1/1pp1npp1/pb1p1q1p/4p3/2B1P3/N1PP1N2/PP3PPP/R1BQ1RK1 w - - 2 10,Nc2,-15,-14,0
+bZuLCun9,Intermediate (1200-1599),1541,None,Middlegame,23,Black,Standard (Human Good),1n2Qbk1/5p1p/p4qp1/2P5/1P1N2P1/4B3/P1PK1P1P/3R4 b - - 3 23,Nc6,1069,1131,0
+O1FUjyda,Intermediate (1200-1599),1574,None,Middlegame,32,White,Standard (Human Good),2r1r1k1/q4pbp/6p1/1p1NpP2/p2nQ1P1/1B5P/PPP5/3RR2K w - - 0 32,f6,-472,-475,3
+FY4NFG1l,Intermediate (1200-1599),1354,None,Opening,9,Black,Standard (Human Good),r1b1k1nr/ppp2ppp/2np1q2/4p3/1bB1P3/2PP1N2/PP1K2PP/RNBQ3R b kq - 0 9,Bc5,-97,-97,0
+fkSAvngj,Intermediate (1200-1599),1274,None,Middlegame,24,White,Standard (Human Good),5r2/ppp1rpk1/3p3p/3nb1p1/6B1/7P/P1P3P1/3R1RK1 w - - 8 24,Rxd5,-447,-435,0
+odZCMDQp,Intermediate (1200-1599),1347,None,Endgame,62,White,Standard (Human Good),8/8/8/3P4/5k2/6p1/1K4Qp/8 w - - 1 62,d6,10000,10000,0
+OCBwZFo5,Intermediate (1200-1599),1492,None,Middlegame,30,White,Standard (Human Good),2k4r/1b3p2/pp1pp3/2p5/P1BnP1q1/3P4/1PPQ4/R1KN3r w - - 12 30,c3,-1094,-1092,0
+SPxzhiqc,Intermediate (1200-1599),1258,None,Middlegame,27,White,Standard (Human Good),Bn3r1k/p7/b5p1/2p2nqp/5N2/8/PP3P1P/3R1RK1 w - - 1 27,Ng2,-1021,-1020,0
+D4t8iHT3,Intermediate (1200-1599),1353,None,Middlegame,32,Black,Standard (Human Good),7R/p1k5/4rr2/1p5p/2pP2p1/2P3P1/PP3P1P/5RK1 b - - 3 32,Rf5,63,66,3
+921Du950,Intermediate (1200-1599),1393,None,Middlegame,22,Black,Standard (Human Good),2Rq1rk1/pp2p2p/3pR1p1/3n1p2/3b4/1P5P/P2B1PP1/3Q2K1 b - - 0 22,Qxc8,-723,-724,0
+AzqYzJBq,Intermediate (1200-1599),1560,None,Opening,10,White,Standard (Human Good),rn1qk1nr/p4pbp/1pp1p1p1/4P3/3B4/2NP1B2/PPP2PPP/R2QK2R w KQkq - 0 10,Be3,152,147,5
+yTgUtWlX,Intermediate (1200-1599),1301,None,Middlegame,18,White,Standard (Human Good),4kr1r/bpp1n3/p1npb1p1/P3p2p/1P2P3/2PP4/2QN1PPP/R1B2RK1 w - - 0 18,Nf3,369,368,1
+ew9Skx7H,Intermediate (1200-1599),1344,None,Endgame,45,White,Standard (Human Good),1Q6/7p/8/7p/P7/3k3P/5PP1/2R3K1 w - - 1 45,Rc8,10000,10000,0
+D61MLHzq,Intermediate (1200-1599),1590,None,Opening,6,White,Standard (Human Good),rnb1kb1r/ppp2pp1/4pq1p/3p4/2PP4/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 6,cxd5,17,0,17
+9PaT8tIG,Intermediate (1200-1599),1218,None,Middlegame,14,White,Standard (Human Good),r1bqk2r/1pppn3/6p1/p2n1pN1/3P3p/8/PPP1QPPP/2KR1B1R w kq - 0 14,Qe5,145,140,5
+sU5Kcgzi,Intermediate (1200-1599),1222,None,Middlegame,19,White,Standard (Human Good),r1b3k1/pp1r2pp/4p1n1/1N3p2/1nBNP3/8/1PP2PPP/1K1R3R w - - 2 19,Bxe6+,739,737,2
+4Btn2ITG,Intermediate (1200-1599),1583,None,Opening,6,Black,Standard (Human Good),r1bqkbnr/ppp2ppp/2n5/4p3/2B5/2N2N2/PPPP1PPP/R1BQ1RK1 b kq - 1 6,Bg4,139,133,0
+1L6ivkeG,Intermediate (1200-1599),1465,None,Middlegame,30,Black,Standard (Human Good),4q3/5pkp/1p3pp1/2b5/6N1/1P1Q2P1/2P2PKP/8 b - - 9 30,Qc6+,0,17,17
+J0x2qPxy,Intermediate (1200-1599),1269,None,Opening,8,White,Standard (Human Good),rn1qkb1r/pbpp2p1/1p2pn1p/6B1/3PP3/2NB4/PPP3PP/R2QK1NR w KQkq - 0 8,Bh4,283,286,0
+mqc2UmWG,Intermediate (1200-1599),1500,None,Opening,8,White,Standard (Human Good),rnbqk2r/pp3ppp/2pb1n2/4p3/2B5/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 2 8,O-O,43,50,0
+VPx5nqOi,Intermediate (1200-1599),1212,None,Middlegame,21,White,Standard (Human Good),r2r2k1/ppp2pbp/4p1p1/8/8/2PqB3/PP2QPPP/R4RK1 w - - 9 21,Qf3,-152,-166,14
+4D5hJJG1,Intermediate (1200-1599),1561,None,Middlegame,9,White,Standard (Human Good),r1b1k1nr/ppp2ppp/8/4P3/1nP5/4pN2/PP3PPP/RN1K1B1R w kq - 0 9,fxe3,-37,-46,9
+nAJIAaad,Intermediate (1200-1599),1571,None,Middlegame,22,Black,Standard (Human Good),r2r2k1/p4pp1/1p1qp2p/1B1p4/3P2n1/4P1P1/P1Q2P1P/1R3RK1 b - - 0 22,Rdc8,-97,-81,16
+rY7BzPb7,Advanced (1600-1999),1746,None,Endgame,31,Black,Trap (Human Blunder),1n6/ppk3p1/4rp2/1N6/P1P2PP1/BP1K1P2/8/8 b - - 8 31,Kb6,14,415,401
+6DDmj0gN,Advanced (1600-1999),1775,None,Endgame,53,White,Trap (Human Blunder),8/R5p1/B4k1p/1p6/1P4PP/3n2K1/r7/8 w - - 3 53,Ra8,-7,-510,503
+ad0i1S5W,Advanced (1600-1999),1849,None,Middlegame,42,White,Trap (Human Blunder),R1n5/p3kp2/b1p1p1p1/P1NpB1P1/3P1P2/2p5/1r3K2/8 w - - 6 42,Ke3,0,-521,521
+GhuBMae6,Advanced (1600-1999),1985,None,Middlegame,45,Black,Trap (Human Blunder),8/8/2p3q1/Q2p1k2/P2P2p1/2P1Pp2/5K1P/8 b - - 0 45,Qh6,-1325,483,1483
+rfzkRYz1,Advanced (1600-1999),1715,None,Middlegame,29,Black,Trap (Human Blunder),2r3k1/2q2pp1/3b1n1p/8/2RPp3/1B5P/3BQPP1/7K b - - 0 29,Qb6,18,534,516
+hHa91urb,Advanced (1600-1999),1817,None,Middlegame,20,White,Trap (Human Blunder),3r1rk1/1pp2ppp/p1n4q/2P5/1P6/P4RP1/2Q1P1BP/R5K1 w - - 1 20,Raf1,-4,-366,362
+EexqkfV5,Advanced (1600-1999),1968,None,Middlegame,19,Black,Trap (Human Blunder),4r1k1/ppqn1ppp/2p1r1b1/3p1NPn/3P4/2PBP2P/PPQN4/1K2RR2 b - - 4 19,Rxe3,-309,709,1018
+t0mWAGTF,Advanced (1600-1999),1767,None,Middlegame,14,Black,Trap (Human Blunder),r3k2r/pb1p1p1p/2p2p2/4p3/2B1P3/5P2/P1P2P1P/1R3RK1 b kq - 1 14,Rb8,-112,391,503
+CVLXv3BO,Advanced (1600-1999),1668,None,Middlegame,24,Black,Trap (Human Blunder),3r4/1ppk1pb1/p2p3p/P2P1p2/1P3P2/2NK2P1/2P4P/4R3 b - - 0 24,Re8,0,381,381
+XUt8msfY,Advanced (1600-1999),1796,None,Endgame,57,Black,Trap (Human Blunder),8/8/8/2pK1k2/3b1P1R/8/8/8 b - - 2 57,Kg6,5,631,626
+PMXEjRuA,Advanced (1600-1999),1853,None,Middlegame,22,White,Trap (Human Blunder),4r1k1/1b3ppp/pB2p3/nq6/3PP3/5N1P/5PP1/2Q1R1K1 w - - 1 22,Qc7,0,-547,547
+BN76kjBl,Advanced (1600-1999),1814,None,Opening,6,White,Trap (Human Blunder),r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 0 6,Nxd5,25,-346,371
+IYxw3v8i,Advanced (1600-1999),1816,None,Middlegame,22,White,Trap (Human Blunder),r6k/pp2qr1p/2n2np1/4p3/3pP3/1Q1Pb1B1/PP1NB1PP/2RR3K w - - 14 22,Rc5,3,-293,296
+M0Ogf33T,Advanced (1600-1999),1617,None,Middlegame,26,Black,Trap (Human Blunder),r7/p1p3kp/3p1r2/2PRp1p1/4P3/5P1P/P5P1/2KR4 b - - 0 26,Rd8,32,253,221
+KZME2KRM,Advanced (1600-1999),1600,None,Middlegame,45,Black,Trap (Human Blunder),5r1k/p4p1n/2p2P2/2Pp3Q/3q2pP/4p3/6P1/2R2R1K b - - 5 45,Kg8,-114,954,1068
+wyuLZQk3,Advanced (1600-1999),1626,None,Opening,7,White,Trap (Human Blunder),r2qkb1r/pppbpppp/2n5/3p4/3PnB1N/3BP3/PPP2PPP/RN1QK2R w KQkq - 5 7,Nd2,23,-495,518
+QLKsNXau,Advanced (1600-1999),1644,None,Middlegame,20,White,Trap (Human Blunder),1rb5/p1Qpk3/1pn1pn1q/8/3P4/2NBP3/PPP1KPP1/R7 w - - 3 20,b4,0,-544,544
+vYSplnqV,Advanced (1600-1999),1621,None,Middlegame,21,White,Trap (Human Blunder),r4rk1/1bq2pb1/p3p1p1/1p2P2p/1P1NpPQ1/2P1B2R/P5PP/2R3K1 w - - 0 21,Nxe6,32,-582,614
+w5rmoaHR,Advanced (1600-1999),1791,None,Middlegame,16,Black,Trap (Human Blunder),4k2r/2q3pp/2Pbbp2/4p1Bn/1P6/6P1/4PPBP/QN2K2R b Kk - 0 16,Bxb4+,-109,299,408
+Sn4EMMM4,Advanced (1600-1999),1981,None,Middlegame,26,Black,Trap (Human Blunder),r1r3k1/2p3pp/4p3/p1Rn1p2/qp1PP3/3Q1PB1/1P4PP/2R3K1 b - - 0 26,f4,48,271,223
+RJunUOUg,Advanced (1600-1999),1624,None,Middlegame,19,White,Trap (Human Blunder),3r1rk1/1pN2bbp/pn2p1p1/2p1P3/2P2B2/1P6/P3B1PP/3R1RK1 w - - 0 19,Bg5,342,-289,631
+BesyvHOo,Advanced (1600-1999),1985,None,Middlegame,13,Black,Trap (Human Blunder),r1b1kb1r/2pp2p1/p1nq4/1p1Np1N1/4Ppp1/1B1P4/PPP2PP1/R1BQR1K1 b kq - 1 13,Ne7,0,682,682
+EGBbEenx,Advanced (1600-1999),1828,None,Middlegame,15,Black,Trap (Human Blunder),r1b2rk1/pp1n1p2/3Pp1p1/q1p3Np/2B1N2Q/3P4/P1P1KPPP/R7 b - - 0 15,Ne5,0,529,529
+fNrLRkCE,Advanced (1600-1999),1696,None,Middlegame,15,White,Trap (Human Blunder),r3k2r/pp1n1pp1/2pp2bp/4p1n1/2B1P2q/2NPB3/PPP1QP2/2KR2R1 w kq - 0 15,Bxg5,516,-316,832
+FLBjcZFY,Advanced (1600-1999),1729,None,Middlegame,23,White,Trap (Human Blunder),4n2r/1p2qkp1/p3p1pr/2Pp1p2/PP1N4/2P1P2P/3Q1PP1/R4RK1 w - - 0 23,b5,230,-305,535
+9GC6XYUD,Advanced (1600-1999),1697,None,Middlegame,16,Black,Trap (Human Blunder),r4rk1/ppq3pp/3pp3/2p1n1Q1/4P2P/2N3R1/PPP2PP1/2K4R b - - 3 16,Rf6,-15,540,555
+v1KCrA2L,Advanced (1600-1999),1976,None,Middlegame,15,White,Trap (Human Blunder),r3k2r/ppqbbpp1/2p3n1/4p2p/2P1N1nP/1P2P1P1/PB2NPB1/2RQ1RK1 w kq - 3 15,N2c3,-8,-265,257
+ou4GruMG,Advanced (1600-1999),1677,None,Middlegame,66,White,Trap (Human Blunder),5k2/1K1qb3/2p2pQP/2P5/P5P1/8/8/8 w - - 1 66,Ka6,0,-384,384
+ebSMyuMu,Advanced (1600-1999),1629,None,Middlegame,20,White,Trap (Human Blunder),r4r1k/p1p3pp/4q3/2BR1p2/2Q2b2/2P5/PP3P1P/2K4R w - - 0 20,Qxf4,125,-784,909
+sc8vztxr,Advanced (1600-1999),1679,None,Middlegame,35,White,Trap (Human Blunder),3r2k1/5p1p/1n1r2p1/2R5/p3N3/B6P/P4PPK/8 w - - 2 35,Kg3,74,-676,750
+0uLwqw6M,Advanced (1600-1999),1822,None,Middlegame,19,Black,Trap (Human Blunder),r2qk1nr/5nb1/2pp2p1/1p2P2p/3Q4/P1N1BB1P/1P4P1/R4RK1 b kq - 2 19,Ra6,4,612,608
+TPw0H2fE,Advanced (1600-1999),1814,None,Middlegame,35,Black,Trap (Human Blunder),4r1k1/P4pp1/3Q3p/8/2q5/1n6/5PPP/3R2K1 b - - 2 35,Qc5,-285,327,612
+p6i3Mz4P,Advanced (1600-1999),1724,None,Middlegame,21,White,Trap (Human Blunder),2kr2r1/Qpp5/3qpp1b/1P6/2Pn3N/P1N1P2p/6P1/R3R1K1 w - - 1 21,exd4,94,-488,582
+01eP39B6,Advanced (1600-1999),1787,None,Endgame,50,Black,Trap (Human Blunder),6k1/7p/4p3/2p3q1/2P1K3/1P4Q1/7P/8 b - - 1 50,h6,0,852,852
+wdBxaiPz,Advanced (1600-1999),1889,None,Middlegame,17,Black,Trap (Human Blunder),r1bq1rk1/5pp1/n1p1pb1p/1p6/p3N2P/P2P1NQ1/BPP2PP1/2KR3R b - - 0 17,Nc7,35,672,637
+rpxVZLI1,Advanced (1600-1999),1651,None,Endgame,49,White,Trap (Human Blunder),8/4rp2/p2k4/Pp3R2/2p5/2P5/1KP5/8 w - - 6 49,Ka3,-10,-258,248
+JaP0Xi3f,Advanced (1600-1999),1828,None,Middlegame,27,Black,Trap (Human Blunder),6k1/pb1p1p1p/3b2pr/3P2q1/Pp6/1B2NQP1/1P3P1P/4R1K1 b - - 6 27,Bc5,8,545,537
+QRULJd8j,Advanced (1600-1999),1823,None,Middlegame,29,White,Trap (Human Blunder),3rr1k1/q4pp1/2p2n1p/4p2b/p1NbP3/1PPB2BP/P3Q1P1/2R2R1K w - - 1 29,Qb2,9,-351,360
+hFhwODvV,Advanced (1600-1999),1805,None,Endgame,50,Black,Trap (Human Blunder),5K2/2R2p2/5kp1/7p/5P1P/6P1/4r3/8 b - - 4 50,Re3,8,1210,992
+rwZjYPud,Advanced (1600-1999),1775,None,Opening,10,Black,Trap (Human Blunder),rnbqk3/pppp3r/5p1b/7p/2BPP1NP/8/PPP3P1/RN1QK2R b KQq - 0 10,d5,-89,567,656
+ebI2G5WA,Advanced (1600-1999),1853,None,Middlegame,26,Black,Trap (Human Blunder),4r1k1/pp2rp1p/3p2p1/2pP1P2/2P5/1R2B2q/2Q2P1P/4K2R b - - 2 26,Qxf5,-611,460,1071
+VT6za9zo,Advanced (1600-1999),1883,None,Endgame,45,White,Trap (Human Blunder),8/5p2/2N2k1p/1p4p1/4P3/5nPP/5P2/7K w - - 1 45,Nb4,-21,-496,475
+o1mfpRuB,Advanced (1600-1999),1978,None,Opening,11,Black,Trap (Human Blunder),r2q1rk1/ppp1bppp/5n2/4nbN1/1PB1N3/P3P3/1BQP1PPP/R3K2R b KQ - 0 11,h6,-262,387,649
+I5A1zs7T,Advanced (1600-1999),1783,None,Opening,12,White,Trap (Human Blunder),rn2k2r/bp3pp1/p1ppbq2/4p2p/1PP1P1n1/2N2NQ1/P2PBPPP/R1B2RK1 w kq - 0 12,h3,-26,-314,288
+9xox2mSO,Advanced (1600-1999),1636,None,Middlegame,18,White,Trap (Human Blunder),r1b3k1/1pq2ppp/p4n2/3p4/5N2/P2B4/1PPQrPPP/1R4K1 w - - 0 18,Qxe2,31,-552,583
+PGDJ8tcq,Advanced (1600-1999),1622,None,Middlegame,17,White,Trap (Human Blunder),2r1r1k1/pp3p1p/q1n1p1p1/3pPb2/P2P1P2/B1P2N2/6PP/1R1Q1R1K w - - 5 17,Bd6,-36,-475,439
+1eJ986nY,Advanced (1600-1999),1692,None,Middlegame,29,White,Trap (Human Blunder),1k1r4/1p2b1B1/p2pB2p/6p1/qP2Pr2/P2P1n2/2R1Q3/2RK4 w - - 0 29,Bxh6,200,-875,1075
+0AOYqaQC,Advanced (1600-1999),1862,None,Middlegame,28,Black,Trap (Human Blunder),4r1k1/3q1p2/2p2bP1/p1p1r3/P1Pp2P1/BP1R1Q2/3R1PK1/8 b - - 0 28,Rg5,-61,454,515
+E2fsIGSH,Advanced (1600-1999),1600,None,Endgame,45,Black,Trap (Human Blunder),6k1/2R3p1/7p/2n5/r4PP1/6KP/8/5B2 b - - 6 45,Ne6,10,627,617
+6acb8tDL,Advanced (1600-1999),1673,None,Middlegame,13,White,Trap (Human Blunder),r2q1rk1/ppp1bppp/3pn3/6N1/4PBn1/2NP4/PPP2QPP/4RRK1 w - - 5 13,Qh4,6,-536,542
+goSeKy0h,Advanced (1600-1999),1645,None,Middlegame,20,Black,Standard (Human Good),r4rk1/3Rbp1p/p3p1p1/n1p1P3/1pP2B2/5N2/PP3PPP/4RBK1 b - - 0 20,Rfe8,487,486,0
+MOHBxAGe,Advanced (1600-1999),1646,None,Middlegame,14,White,Standard (Human Good),r2qk2r/pp1nbppp/3p4/1BpPn3/8/P1Q4P/1P3PP1/RNB2RK1 w kq - 4 14,f4,76,70,6
+4vnD14Mi,Advanced (1600-1999),1968,None,Middlegame,18,Black,Standard (Human Good),r3qr1k/pb1pn3/1p2p2p/3nPpp1/2BP4/P4NB1/P4PPP/2RQ1RK1 b - - 1 18,f4,-574,-555,19
+qkfGD5at,Advanced (1600-1999),1829,None,Middlegame,13,White,Standard (Human Good),r2qkb1r/pp3pp1/2n1p1p1/6P1/3Pp3/4BN1P/PPP2P2/R2QK2R w KQkq - 0 13,Ne5,-50,-43,0
+L2q4s6d6,Advanced (1600-1999),1608,None,Opening,7,White,Standard (Human Good),r2qkbnr/ppp2ppp/3pb3/8/3QP3/2N5/PPP2PPP/R1B1KB1R w KQkq - 2 7,Be3,128,118,10
+mY81aUha,Advanced (1600-1999),1803,None,Middlegame,13,White,Standard (Human Good),r2q1rk1/1p1b1pp1/p1n1pn1p/3p4/P2P4/2NBPN2/1P3PPP/R2QR1K1 w - - 0 13,h3,13,1,12
+y6RihKEw,Advanced (1600-1999),1622,None,Middlegame,23,White,Standard (Human Good),r3k3/1pbn2p1/2p1p3/p2nP1Br/P1NP3N/7P/1P5K/R4R2 w q - 2 23,Nf3,15,8,7
+3rTNPhKx,Advanced (1600-1999),1885,None,Middlegame,26,White,Standard (Human Good),r2q4/ppn2kp1/2p2p2/3p2p1/3P1NQ1/P5P1/1P3PP1/4R1K1 w - - 0 26,Qh5+,824,823,1
+CyUulkMe,Advanced (1600-1999),1752,None,Middlegame,23,White,Standard (Human Good),rn3r1k/pq4pp/3b4/1Pp2P2/8/P3B1P1/1P5P/R2Q1RK1 w - - 0 23,Qxd6,394,389,5
+Pu41tfRd,Advanced (1600-1999),1666,None,Endgame,52,White,Standard (Human Good),4k3/1pp1p1PK/p7/P1P4q/1P6/8/8/8 w - - 3 52,Kg8,-10000,-10000,0
+pVklBAeY,Advanced (1600-1999),1774,None,Middlegame,20,White,Standard (Human Good),1r3rk1/pp3ppp/8/3b4/8/1P6/P2N1PPP/R2R2K1 w - - 0 20,Nf1,1,-1,2
+RTEj952E,Advanced (1600-1999),1837,None,Opening,6,Black,Standard (Human Good),rnbqk2r/ppp2ppp/4pn2/8/1bBP4/4PN2/PP1B1PPP/RN1QK2R b KQkq - 3 6,Bxd2+,41,42,1
+ZLGDfAsW,Advanced (1600-1999),1680,None,Endgame,47,Black,Standard (Human Good),8/6pk/5p2/5P1p/4K3/1p6/2r5/1R6 b - - 3 47,b2,-667,-655,12
+a7l7S4UU,Advanced (1600-1999),1628,None,Endgame,44,White,Standard (Human Good),1r6/6k1/8/5pp1/2q1p3/3p4/KP3PP1/3R4 w - - 0 44,Kb1,-10000,-10000,0
+xR0LISs5,Advanced (1600-1999),1905,None,Endgame,34,Black,Standard (Human Good),5k2/pN4p1/4Ppbp/3r4/6P1/7P/P4PK1/4R3 b - - 2 34,Ke7,0,0,0
+NXo495sU,Advanced (1600-1999),1678,None,Endgame,35,Black,Standard (Human Good),4k3/ppp1r2p/6p1/2b5/P1P2r1P/3K4/8/1R6 b - - 4 35,Re3+,-10000,-1366,0
+nYaol98b,Advanced (1600-1999),1640,None,Opening,7,White,Standard (Human Good),rnbq1rk1/pp1pnpbp/4p1p1/2p5/4P3/5NP1/PPPP1PBP/RNBQR1K1 w - - 4 7,c3,43,46,0
+hyGnKLif,Advanced (1600-1999),1662,None,Middlegame,24,Black,Standard (Human Good),3rr1k1/ppp2p1p/5p2/2qp2n1/2P2B2/2P3QP/P5P1/R3R2K b - - 3 24,Kh8,0,0,0
+BgN5cwi6,Advanced (1600-1999),1846,None,Middlegame,24,Black,Standard (Human Good),5rk1/1pq1p1bp/2p3p1/3p3n/1P1P3P/2PBPN2/4KPR1/Q7 b - - 0 24,Qd6,-8,-6,2
+zUFt2sCU,Advanced (1600-1999),1947,None,Middlegame,15,Black,Standard (Human Good),rn3rk1/p1p3pp/1p1bpqp1/8/3PN3/PQ2P3/1P3PPP/R1BR2K1 b - - 1 15,Bxh2+,0,8,8
+3HtgIFBD,Advanced (1600-1999),1930,None,Middlegame,16,Black,Standard (Human Good),r1b4r/ppp2kp1/3b2np/4q3/5P2/8/PP4PP/R1BQ1R1K b - - 0 16,Qf5,-878,-871,7
+nD72yEOj,Advanced (1600-1999),1668,None,Endgame,30,Black,Standard (Human Good),8/2p3p1/3k3p/p3pp2/B1P5/4K1P1/7P/8 b - - 0 30,g5,-508,-492,16
+1L86yiI2,Advanced (1600-1999),1844,None,Opening,8,White,Standard (Human Good),r1bq1rk1/pppnp1bp/5np1/3p1p2/3P1B2/2PBPN2/PP1N1PPP/R2QK2R w KQ - 1 8,Qc2,64,62,2
+VcyYSoBz,Advanced (1600-1999),1650,None,Middlegame,22,Black,Standard (Human Good),r1bb1k2/2pn2pB/p4r2/1p1p4/1P1P4/1QP3B1/P2N4/2KR4 b - - 0 22,Nb6,464,457,0
+80CoR97S,Advanced (1600-1999),1621,None,Endgame,33,Black,Standard (Human Good),1r4k1/6p1/5p1p/p7/1P6/P1R1P3/6PP/5K2 b - - 0 33,axb4,101,102,1
+3qneLqIg,Advanced (1600-1999),1678,None,Opening,7,White,Standard (Human Good),r1b1kbnr/2qp1ppp/p1n1p3/1pp5/2B1P3/P1NP1N2/1PP2PPP/R1BQK2R w KQkq - 0 7,Ba2,-25,-30,5
+ktIO18LT,Advanced (1600-1999),1754,None,Opening,8,Black,Standard (Human Good),rn1qkb1r/1p3ppp/p2pbn2/4p3/4P3/1NN1BP2/PPP3PP/R2QKB1R b KQkq - 3 8,Be7,42,44,2
+8nh3QDye,Advanced (1600-1999),1711,None,Opening,11,White,Standard (Human Good),r3kb1r/p3nppp/1qp1p3/2ppP3/3P1P1N/2P5/PP4PP/RbBQ1RK1 w kq - 0 11,Rxb1,21,23,0
+DXkoH7mQ,Advanced (1600-1999),1635,None,Middlegame,14,White,Standard (Human Good),r1bq1r1k/ppp1bp2/4pn2/6Q1/1n1P4/2NB1N2/PPP3PP/R4RK1 w - - 3 14,Qh4+,558,558,0
+0AOYqaQC,Advanced (1600-1999),1862,None,Opening,10,Black,Standard (Human Good),r2qk2r/p1pbbppp/3p1n2/2p2N2/2P1P3/1P6/P2N1PPP/R1BQK2R b KQkq - 1 10,Bxf5,14,11,0
+XMEhZIse,Advanced (1600-1999),1856,None,Middlegame,27,White,Standard (Human Good),1r2q1r1/2p2p1k/p3p1pp/1pB1P1nP/7Q/P2B4/1PP3P1/3R1RK1 w - - 3 27,hxg6+,1088,1031,0
+BTcM0Bof,Advanced (1600-1999),1697,None,Opening,9,Black,Standard (Human Good),r1bqkb1r/p3npp1/1pn4p/1Bpp4/3P4/2P2N2/PP3PPP/RNBQR1K1 b kq - 1 9,Be6,348,354,6
+GUp9aaNv,Advanced (1600-1999),1634,None,Opening,9,White,Standard (Human Good),r2qk2r/pQpn1ppp/3bpn2/1N6/6b1/8/PPPP2PP/R1B1KBNR w KQkq - 2 9,Nxd6+,-101,-93,0
+ieEJCOrz,Advanced (1600-1999),1767,None,Opening,8,Black,Standard (Human Good),r1b1k1nr/pp3ppp/2B1p3/q2pP3/1b6/2N2N2/PPP2PPP/R1BQK2R b KQkq - 0 8,bxc6,2,-6,0
+IZ9FBJyL,Advanced (1600-1999),1726,None,Middlegame,30,Black,Standard (Human Good),4k2r/p3qpp1/2b1n2p/3pPB2/2pP4/2P5/RbNBQ1PP/7K b k - 7 30,Qb7,304,300,0
+HCVbG7LO,Advanced (1600-1999),1662,None,Middlegame,10,Black,Standard (Human Good),rB2k2r/p4ppp/2p1pn2/5b2/Bb2p3/2N5/PPP2PPP/3RK1NR b Kkq - 0 10,Bxc3+,-216,-210,6
+aCc6oN95,Advanced (1600-1999),1685,None,Endgame,63,White,Standard (Human Good),8/5kp1/8/8/r6p/6KP/6P1/8 w - - 0 63,Kh2,-1022,-10000,0
+jBkdNHEN,Advanced (1600-1999),1847,None,Opening,10,White,Standard (Human Good),rn1qkb1r/pp3pp1/5n1p/2p5/2PPp3/7P/PP3P1P/RNBQKB1R w KQkq - 0 10,d5,-25,-36,11
+ZJHMvHw9,Advanced (1600-1999),1862,None,Middlegame,23,Black,Standard (Human Good),r3r1k1/pp3p1p/2n2b2/5bp1/7n/1PP3R1/P1B1NP1B/1N2R1K1 b - - 5 23,Bxc2,-854,-843,11
+TIno6B0P,Advanced (1600-1999),1916,None,Middlegame,20,Black,Standard (Human Good),r4rk1/2qn1ppp/2p2n2/p3pP2/1bQ1P3/1BB2N1P/PP3P2/2KR3R b - - 4 20,Bxc3,-69,-75,0
+VgoYOeSc,Advanced (1600-1999),1796,None,Middlegame,22,Black,Standard (Human Good),r2q1r1k/7n/pppp1R1Q/7p/2PP3P/2NB1P2/PP6/2K4R b - - 0 22,Qe7,920,895,0
+VwXnuvVu,Advanced (1600-1999),1938,None,Opening,9,Black,Standard (Human Good),r1bqkb1r/1p1p1ppp/p1n1p2B/4P3/2Bp4/5N1P/PPP2PP1/RN1QR1K1 b kq - 0 9,gxh6,89,72,0
+7xx7xCg2,Advanced (1600-1999),1826,None,Middlegame,23,Black,Standard (Human Good),r4r2/2qn1pk1/p3p1p1/1p1pP3/5P2/P1P3PR/1PQ2KP1/4R3 b - - 3 23,Rh8,-648,-638,10
+x4qgtpc7,Advanced (1600-1999),1834,None,Middlegame,31,Black,Standard (Human Good),r4b2/B1pkn2p/Rp3rp1/1P1p4/3PpPP1/1P2P2P/6K1/1NR5 b - - 9 31,Nc8,-81,-63,18
+7lAxJKfY,Advanced (1600-1999),1898,None,Endgame,33,White,Standard (Human Good),8/p3k1p1/2p1npp1/6P1/1PB4P/P3K3/8/8 w - - 0 33,Ke4,-23,-24,1
+YzW9QvgC,Advanced (1600-1999),1770,None,Middlegame,21,Black,Standard (Human Good),2r2rk1/pp2pp1p/6p1/8/3PQP2/8/Pq2B1PP/R3R1K1 b - - 1 21,e6,523,522,0
+Sn4EMMM4,Advanced (1600-1999),1977,None,Opening,6,White,Standard (Human Good),r1b1k1nr/ppp2ppp/2n1p3/3q4/1b1P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 6,e3,83,75,8
+hoRYLk5S,Advanced (1600-1999),1605,None,Middlegame,25,White,Standard (Human Good),b3n1k1/p1p4p/4p3/2q3N1/8/6P1/P2B1K1P/3RR3 w - - 1 25,Be3,-356,-331,0
+BOMVJz34,Advanced (1600-1999),1703,None,Opening,8,Black,Standard (Human Good),r2qkb1r/1pp2ppp/p1n2n2/3pNb2/3P1B2/2N1P3/PP3PPP/R2QKB1R b KQkq - 2 8,Nxe5,2,13,11
+JHAqM1GN,Advanced (1600-1999),1726,None,Middlegame,13,White,Standard (Human Good),r1bqr1k1/1ppn1pbp/p2p2p1/8/2PNP3/2N1n1P1/PP2QPBP/R4RK1 w - - 0 13,Qxe3,-53,-50,0
+jhAwbdiN,Expert (2000+),2007,None,Middlegame,16,Black,Trap (Human Blunder),2k4r/ppp2ppp/6n1/8/8/bPK3B1/b1P2PPP/5BNR b - - 4 16,a5,5,268,263
+ER8YaaGl,Expert (2000+),2339,None,Endgame,60,Black,Trap (Human Blunder),8/5r2/5P1k/5KR1/8/8/8/8 b - - 2 60,Rf8,0,10000,1000
+oaXtkpYK,Expert (2000+),2085,None,Middlegame,15,White,Trap (Human Blunder),3rr1k1/pp3pp1/1bn2q1p/1Q3b2/8/1N3NP1/PP2PPBP/R4RK1 w - - 3 15,e3,-19,-484,465
+zFNLnpXY,Expert (2000+),2291,None,Middlegame,38,Black,Trap (Human Blunder),6k1/5p1p/r1p3p1/r4q2/2NPpP2/7b/P1R3P1/R3Q1K1 b - - 0 38,Rd5,10,358,348
+cwkpdXuN,Expert (2000+),2046,None,Middlegame,18,White,Trap (Human Blunder),rn3rk1/pp3ppp/6b1/6N1/2PP1B2/8/P1qQB1PP/5RK1 w - - 3 18,Qe3,0,-489,489
+8eakr1Pm,Expert (2000+),2133,None,Middlegame,13,Black,Trap (Human Blunder),r2q1rk1/1bpnn1b1/pp1pp1pp/5P2/2PPP3/P1N1B2P/1PQNBP2/R3K2R b KQ - 0 13,Nxf5,-177,527,704
+ReILeKSu,Expert (2000+),2301,None,Middlegame,15,White,Trap (Human Blunder),r1b1k2r/1p3p2/p1n1p2p/q2pP1p1/2pP2P1/P1P1PN2/P1B4P/R2Q1RK1 w kq - 1 15,Nd2,-44,-302,258
+EgzoDz6J,Expert (2000+),2089,None,Endgame,48,Black,Trap (Human Blunder),3r2k1/1R6/7P/1p1r1BK1/6P1/8/8/8 b - - 4 48,Rf8,49,415,366
+A7T7Yu2q,Expert (2000+),2179,None,Middlegame,31,White,Trap (Human Blunder),4r1k1/5ppp/p1N2n2/1pR3b1/4bq2/PP5P/1B3PB1/4Q1K1 w - - 3 31,Bc1,-35,-255,220
+kgvQEDR4,Expert (2000+),2092,None,Middlegame,35,Black,Trap (Human Blunder),1k2rr1n/pp4p1/4P1P1/q1pP1BQ1/8/7P/PP6/3R2K1 b - - 2 35,Qd8,-315,670,985
+I6IYywUQ,Expert (2000+),2161,None,Middlegame,21,Black,Trap (Human Blunder),5rk1/p3bppp/Ppr1p2q/2p5/3PQ3/2PB2P1/1P3P1P/R4RK1 b - - 1 21,Rfc8,44,290,246
+oSyiyFKk,Expert (2000+),2417,None,Endgame,30,White,Trap (Human Blunder),7k/5p2/4b3/p3P1R1/8/3BK3/6PP/r7 w - - 0 30,h4,-3,-352,349
+Jn5MMjIz,Expert (2000+),2194,None,Opening,12,Black,Trap (Human Blunder),r3kb1r/p1q2ppp/b1p1p3/3pPn2/3P4/2B5/PP2NPPP/RN1QR1K1 b kq - 6 12,c5,-34,658,692
+mBTIzdbw,Expert (2000+),2109,None,Middlegame,13,White,Trap (Human Blunder),r1b2rk1/pp1p1ppp/2nQ1B2/4p3/2B1P3/2N2NbP/PqP3P1/R2K3R w - - 0 13,Ng5,0,-888,888
+sG6czlUr,Expert (2000+),2245,None,Endgame,44,Black,Trap (Human Blunder),6k1/1R6/8/1PBPb3/2P5/4P1pP/2r5/6K1 b - - 0 44,Rxc4,0,496,496
+temF2teJ,Expert (2000+),2242,None,Middlegame,21,White,Trap (Human Blunder),4rrk1/1b4p1/p1n1pn1p/q1pp2B1/Pp1P4/2PB3Q/1P3PPP/RN3RK1 w - - 0 21,Bxh6,-21,-364,343
+YTJcf8sg,Expert (2000+),2106,None,Middlegame,27,White,Trap (Human Blunder),3q1rk1/p5bp/1ppr2p1/3n2N1/2P2p2/PB4PP/1P2QB2/4R1K1 w - - 0 27,gxf4,422,-478,900
+NcFa7DxZ,Expert (2000+),2032,None,Middlegame,16,Black,Trap (Human Blunder),r2q4/ppp2pkp/3p1nP1/8/4r3/8/PPPQNPP1/2KR3R b - - 0 16,hxg6,19,10000,981
+euSROANl,Expert (2000+),2140,None,Middlegame,30,Black,Trap (Human Blunder),2r1n2k/p1r3qp/bp4pR/3pNpB1/3p1P1Q/P3P2P/1P6/1K4R1 b - - 0 30,d3,0,557,557
+SKCjKKfb,Expert (2000+),2145,None,Opening,10,White,Trap (Human Blunder),rnbqr1k1/pp3pbp/3p1np1/2pP4/4PP2/2N2N2/PP2B1PP/R1BQK2R w KQ - 1 10,Bd3,20,-268,288
+rHaXd8jr,Expert (2000+),2180,None,Middlegame,14,Black,Trap (Human Blunder),r4rk1/pbq1bppp/2n1pn2/6B1/2BPP3/1N3N2/4QPPP/R4RK1 b - - 6 14,Nxe4,10,419,409
+amUz8W3y,Expert (2000+),2218,None,Middlegame,17,Black,Trap (Human Blunder),rbb2rk1/1p3p2/2n2p1p/p2pp1q1/3P3N/2P3PP/PPB2P1K/R2QRN2 b - - 1 17,Qxh4,-46,465,511
+1MhsanRw,Expert (2000+),2005,None,Middlegame,23,White,Trap (Human Blunder),r2r2k1/p4p1p/1p2p1p1/3q4/Q2n1B2/P7/1P3PPP/3RR1K1 w - - 0 23,Be5,-23,-653,630
+TcEpwY1S,Expert (2000+),2248,None,Middlegame,17,White,Trap (Human Blunder),2kr4/pbp2ppp/1p1rn3/4q3/2P5/P3P3/1PQ1BPPP/R1B2RK1 w - - 0 17,Rd1,-8,-912,904
+AXrGikZq,Expert (2000+),2102,None,Middlegame,30,White,Trap (Human Blunder),r3kb2/ppp5/4P1pp/2nP4/5p2/1P3P1b/PB2R2P/3R2K1 w - - 1 30,Rd4,121,-430,551
+bNayvKsg,Expert (2000+),2061,None,Middlegame,20,White,Trap (Human Blunder),5rk1/1p3ppp/4p3/1B1pPn2/3B1P2/1P5P/r2NK1P1/7R w - - 1 20,Bc5,89,-459,548
+7njvY4oq,Expert (2000+),2019,None,Endgame,49,Black,Trap (Human Blunder),8/p1p2kR1/1p3B2/2rPK3/8/8/P7/3b4 b - - 5 49,Ke8,0,10000,1000
+hfoazig0,Expert (2000+),2182,None,Middlegame,21,White,Trap (Human Blunder),r1r4k/2qnbppP/3p4/p2Pp2P/1p6/1N2BP2/PPPQ4/2K2RR1 w - - 1 21,Bg5,-8,-454,446
+gNzBMKH5,Expert (2000+),2162,None,Endgame,47,White,Trap (Human Blunder),8/8/3Nkpp1/1P2P2p/3P1p2/1r3P1P/6PK/8 w - - 0 47,Nc4,-8,-481,473
+YbhboQmN,Expert (2000+),2054,None,Middlegame,21,White,Trap (Human Blunder),4rrk1/pp3p1p/5n2/4q3/4pp2/2N2QP1/PP5P/4RR1K w - - 0 21,Nxe4,-45,-503,458
+CC67yUqi,Expert (2000+),2020,None,Middlegame,17,Black,Trap (Human Blunder),1r2k2r/p2bbpp1/2p5/n2q3p/1P2Np2/P1QP1P2/2P3PP/RN2KB1R b KQk - 0 17,Bh4+,-42,588,630
+T4FUKrBq,Expert (2000+),2009,None,Middlegame,27,White,Trap (Human Blunder),8/pp4p1/2p3kp/2Qnp1B1/8/3P2P1/PP2q2P/5RK1 w - - 2 27,Bh4,711,-775,1486
+LkxSatFr,Expert (2000+),2030,None,Middlegame,19,White,Trap (Human Blunder),r2r2k1/1p2qp1p/p2bp3/4n3/6PQ/8/PPP1BP2/RN3RK1 w - - 1 19,g5,-50,-563,513
+KhLD9krX,Expert (2000+),2129,None,Middlegame,26,White,Trap (Human Blunder),1r5k/1pb2rpp/p1p4q/2Np4/1P1PpP2/PQ2P2P/6P1/2R1R1K1 w - - 2 26,Qc2,87,-637,724
+209AN84D,Expert (2000+),2123,None,Middlegame,33,Black,Trap (Human Blunder),3r2k1/Q4pp1/1p3q1p/8/7N/3NP1PP/1P1nBPK1/8 b - - 2 33,Ne4,-70,440,510
+VmeDPEYP,Expert (2000+),2061,None,Opening,9,Black,Trap (Human Blunder),r2qkb1r/ppp2pp1/2np3p/3N3n/2BPPpbP/5N2/PPPB2P1/R2QK2R b KQkq - 4 9,Nxd4,-171,268,439
+xt9ddME4,Expert (2000+),2111,None,Middlegame,19,Black,Trap (Human Blunder),r5r1/pp1kbp2/3ppp2/1N5p/4P2P/3R2P1/PPP2P2/1K5R b - - 2 19,a6,30,315,285
+SNcFRlEn,Expert (2000+),2029,None,Middlegame,15,Black,Trap (Human Blunder),r2qk2r/1b2bpp1/p1n1p2p/1p1pP2B/P1pP1n2/1PP2Q2/2NN1PPP/R1B2RK1 b kq - 6 15,g6,-16,255,271
+7Y6T2WXf,Expert (2000+),2000,None,Middlegame,47,White,Trap (Human Blunder),6k1/p2r2q1/1pnr4/2p1pPp1/P4p2/1PPP1P1R/3Q1K2/2B4R w - - 2 47,Rh8+,157,-521,678
+oaDE4msF,Expert (2000+),2099,None,Opening,9,White,Trap (Human Blunder),rn1qk2r/1bp2ppp/p2bp3/1p1pN3/3PnBP1/2NBP3/PPP2P1P/R2QK2R w KQkq - 1 9,f3,37,-886,923
+3XpU1Gpo,Expert (2000+),2021,None,Opening,12,White,Trap (Human Blunder),r3k2r/3n1ppp/1qp1p3/p2p1b2/1b1Pn3/1P3NP1/P3PPBP/RNBQ1RK1 w kq - 3 12,Nbd2,-48,-270,222
+hIXyrymy,Expert (2000+),2020,None,Middlegame,30,White,Trap (Human Blunder),3r2k1/p1r1bp1p/q5p1/4P3/1R3Q2/2P2PP1/3B3P/5RK1 w - - 1 30,Ra4,-16,-383,367
+J6t9vvLj,Expert (2000+),2049,None,Opening,11,Black,Trap (Human Blunder),r2qk2r/pbp2pp1/1p2pn1p/3n4/1b1P4/2N2NP1/PPQBPPBP/R4RK1 b kq - 1 11,Rc8,25,701,676
+iDJ8DV4r,Expert (2000+),2112,None,Middlegame,30,Black,Trap (Human Blunder),1r1q2k1/2p3n1/pp4Qp/3BPrb1/1PP5/P2P3P/1B6/3R2K1 b - - 1 30,Kf8,-267,495,762
+PM3v9Jd5,Expert (2000+),2000,None,Middlegame,31,Black,Trap (Human Blunder),6k1/3q2pp/p2b4/1p1p1p2/3P1P2/2PQ2PP/PP1B2K1/3b1N2 b - - 2 31,Qe6,42,335,293
+nwXXb2fN,Expert (2000+),2015,None,Middlegame,37,Black,Trap (Human Blunder),2r3k1/5p1p/p2bp1p1/1p1n4/4B3/Pb3PP1/1P1R1BKP/4R3 b - - 4 37,Bc5,49,549,500
+0XT0nGpt,Expert (2000+),2114,None,Endgame,52,White,Trap (Human Blunder),1r6/8/6P1/7P/P2k4/6K1/8/8 w - - 0 52,h6,576,-414,990
+2egKQin3,Expert (2000+),2132,None,Endgame,71,White,Trap (Human Blunder),8/8/8/5kp1/5nRp/4KP2/8/8 w - - 4 71,Rg2,0,-1955,1000
+IwXP1odw,Expert (2000+),2105,None,Endgame,66,White,Trap (Human Blunder),8/8/8/r7/8/1K6/3p3R/3k4 w - - 2 66,Kc3,0,-524,524
+5YYGjUUT,Expert (2000+),2450,None,Endgame,52,White,Trap (Human Blunder),8/8/7p/2kN4/2pn3P/8/3K4/8 w - - 2 52,Nc3,-42,-413,371
+AOCuebGA,Expert (2000+),2115,None,Middlegame,14,White,Standard (Human Good),r4rk1/1p1qbpp1/p2p1n1p/2p1p1B1/2PnPP2/2NP3P/PP4PN/R2Q1RK1 w - - 0 14,Bxf6,206,191,15
+SsBk8Bei,Expert (2000+),2120,None,Middlegame,37,Black,Standard (Human Good),r3kR2/pp6/5P2/2p1r3/6Q1/P3P2P/8/6K1 b - - 0 37,Kxf8,10000,10000,0
+K8ZUgBQs,Expert (2000+),2123,None,Endgame,65,Black,Standard (Human Good),8/3r4/8/5k2/2K5/8/8/4R3 b - - 4 65,Kf4,0,0,0
+lBahSzKW,Expert (2000+),2135,None,Opening,12,White,Standard (Human Good),r2qkb1r/p4ppp/2p1pnb1/8/P1pBP3/2N2P2/1P4PP/R2QKB1R w KQkq - 0 12,Bxc4,28,29,0
+JGlUR2OC,Expert (2000+),2146,None,Endgame,41,White,Standard (Human Good),5r2/2P3p1/4b1pk/pp1R3p/4BP1P/6P1/P7/6K1 w - - 0 41,Rd8,10000,10000,0
+GQxl9Ctm,Expert (2000+),2110,None,Opening,6,White,Standard (Human Good),r2qkbnr/1p2pppp/p1n5/8/6b1/5N2/PPPPBPPP/RNBQK2R w KQkq - 2 6,O-O,194,194,0
+VslwYCbt,Expert (2000+),2099,None,Middlegame,25,White,Standard (Human Good),1r3rk1/3R2pp/3p1p2/2p5/4P1P1/1P2B2P/P1P2P2/5RK1 w - - 0 25,Rxd6,780,802,0
+rvwOo19d,Expert (2000+),2440,None,Middlegame,23,White,Standard (Human Good),6k1/ppq2pp1/7p/3Q4/8/6P1/PP2rPP1/R5K1 w - - 1 23,b3,0,-8,8
+HXNkCeZ0,Expert (2000+),2393,None,Middlegame,23,Black,Standard (Human Good),1r3r1k/p1q1b2p/6p1/1P2p3/2p1B3/6P1/1PQ1PP1P/R4RK1 b - - 0 23,Rxb5,130,130,0
+7TDNJaqY,Expert (2000+),2050,None,Opening,6,White,Standard (Human Good),rnbqkb1r/ppp2p2/4pn1p/3p2p1/3PP2B/2N5/PPP2PPP/R2QKBNR w KQkq - 0 6,Bg3,-20,-22,2
+XMNW76qL,Expert (2000+),2093,None,Middlegame,25,White,Standard (Human Good),4r1k1/p4ppp/1r2n3/2p5/2Rb4/1P3P2/P4BPP/4NRK1 w - - 5 25,Nd3,0,0,0
+OLBGnsuo,Expert (2000+),2423,None,Middlegame,16,Black,Standard (Human Good),2r2rk1/1pq1ppbp/3p2p1/p3n3/Pn1BP3/1NN5/1PPQB2P/1K1R3R b - - 8 16,e6,548,539,0
+1cfroFfR,Expert (2000+),2289,None,Endgame,65,White,Standard (Human Good),6k1/1p6/5P1P/p1P4K/2P2B2/8/8/6r1 w - - 0 65,Bg5,-6,-16,10
+oIlG3k51,Expert (2000+),2083,None,Middlegame,22,Black,Standard (Human Good),3q1rk1/1p2b1pp/r7/1Np5/Pp1p1P2/1P1Q3P/2P3P1/R4R1K b - - 1 22,Raf6,-11,-26,0
+XQsh1ksn,Expert (2000+),2214,None,Middlegame,28,White,Standard (Human Good),7k/pp2R2p/1np1B1pb/8/3rq3/1Q5P/PP4P1/5RK1 w - - 0 28,Re8+,2543,2619,0
+IwXP1odw,Expert (2000+),2105,None,Middlegame,33,White,Standard (Human Good),r3r3/7p/p3p1k1/1p1p4/5R2/2P1q3/PP5P/4R2K w - - 0 33,Rxe3,0,0,0
+hHu1fBHY,Expert (2000+),2065,None,Opening,11,Black,Standard (Human Good),r1b1kb1r/pp1nqpp1/5n1p/3pp3/PP6/2NP1NP1/4PPBP/1RBQ1RK1 b kq - 0 11,a6,165,168,3
+ORU2dXjo,Expert (2000+),2013,None,Middlegame,32,White,Standard (Human Good),2b2k2/pr4R1/q1p3p1/2p2pp1/2P2P2/r1BP4/2Q3P1/4R1K1 w - - 4 32,Qe2,10000,10000,0
+ID3ioz6Y,Expert (2000+),2056,None,Middlegame,25,White,Standard (Human Good),3Q4/ppR2pkp/1q2b1p1/3p4/1b6/3BP2P/PP3PP1/5RK1 w - - 1 25,Rfc1,559,550,9
+OJZpSuk8,Expert (2000+),2187,None,Opening,6,Black,Standard (Human Good),r1bqkbnr/1p1p1ppp/p1n1p3/8/2PNP3/2N5/PP3PPP/R1BQKB1R b KQkq - 0 6,Qc7,69,58,0
+hC5sqmKs,Expert (2000+),2010,None,Middlegame,15,Black,Standard (Human Good),r2qR1k1/1ppb2pp/3p1b2/p1nP1p2/2P5/1Pn2N2/P1BN1PPP/1RBQ2K1 b - - 0 15,Qxe8,-323,-318,5
+FQDNI3m6,Expert (2000+),2124,None,Middlegame,14,White,Standard (Human Good),r1b2rk1/pp3ppp/2p5/3p2q1/3Qn3/1B2P3/PPP1NPPP/R4RK1 w - - 5 14,c4,6,3,3
+pCIyTXuZ,Expert (2000+),2110,None,Endgame,52,White,Standard (Human Good),8/R2nk3/8/5P1K/P7/8/8/6r1 w - - 5 52,a5,0,0,0
+E8bA0FQJ,Expert (2000+),2227,None,Endgame,63,Black,Standard (Human Good),7K/5q2/8/8/7P/8/4k3/8 b - - 0 63,Qh5+,-10000,-10000,0
+duQVfCju,Expert (2000+),2001,None,Middlegame,25,White,Standard (Human Good),r4rk1/pb2qp2/1p2pn1Q/4N2p/2P3p1/3B2P1/P4PP1/2RR2K1 w - - 2 25,Qg5+,1082,1139,0
+LcBlOie9,Expert (2000+),2173,None,Endgame,34,Black,Standard (Human Good),6k1/6p1/2p4p/1p6/pPpr4/P1R5/6PP/6K1 b - - 1 34,Rd2,-635,-642,0
+gAibPf00,Expert (2000+),2210,None,Middlegame,14,Black,Standard (Human Good),rnb2k1r/pp2pp2/3p2p1/qB4Pp/4P3/2P4P/P1P2P1R/1RBQK3 b - - 2 14,Qxc3+,-55,-49,6
+g07qVSAb,Expert (2000+),2319,None,Middlegame,24,White,Standard (Human Good),r4rk1/1b3ppp/1P3n2/P2p4/2p1p1n1/2B1P2q/3NB1N1/R3QRK1 w - - 6 24,Qh4,440,430,10
+WOdVLtgW,Expert (2000+),2056,None,Opening,7,Black,Standard (Human Good),rnbqkb1r/pp2pppp/7n/2p1P3/3p1P2/5N1P/PPPPN1P1/R1BQKB1R b KQkq - 2 7,Nc6,38,31,0
+3tmGB4wE,Expert (2000+),2048,None,Middlegame,22,White,Standard (Human Good),r3k2r/1pq3p1/2pbppPp/p2nN2P/3P1P2/2PQ4/PP1B4/1K1R3R w kq - 0 22,Nf7,338,345,0
+eVS49pgz,Expert (2000+),2126,None,Middlegame,49,White,Standard (Human Good),8/1p3p2/5p1N/2p1q3/8/pP1r1k2/P7/1KQ4R w - - 2 49,Rh3+,1229,1173,0
+HKnbdVu7,Expert (2000+),2203,None,Endgame,37,Black,Standard (Human Good),1R6/PB3ppk/4p1p1/8/8/4r3/8/7K b - - 0 37,Ra3,601,612,11
+5pbvwAUo,Expert (2000+),2077,None,Middlegame,14,White,Standard (Human Good),r2qnrk1/pp2ppbp/1n1p2p1/2pP4/P1P1P3/2N1BbPP/1P2QPB1/R4RK1 w - - 0 14,Bxf3,146,137,9
+N6er7pgs,Expert (2000+),2166,None,Middlegame,26,Black,Standard (Human Good),1r3rk1/3npp1p/q2pb1p1/Pp6/1Q2P3/2R1BP2/4B1PP/5RK1 b - - 2 26,Bc4,-123,-116,7
+RCQ1gE8K,Expert (2000+),2012,None,Middlegame,14,Black,Standard (Human Good),rn3rk1/pp2bppp/1qp1P3/8/3P1B2/2Q2NP1/PPP4P/2KR1B1R b - - 0 14,fxe6,847,832,0
+qI3cuMdA,Expert (2000+),2010,None,Middlegame,9,White,Standard (Human Good),rn2kbnr/1bp2ppp/p3p3/1p6/4PB2/2N5/PPP2PPP/2KR1BNR w - - 2 9,Bxc7,131,128,3
+FI4p4xlx,Expert (2000+),2046,None,Middlegame,11,Black,Standard (Human Good),r3k2r/p1pqbppp/5n2/3p4/8/1P6/P1PN1PPP/R1BQ1RK1 b kq - 0 11,O-O,-4,3,7
+Qn8H3GzW,Expert (2000+),2110,None,Middlegame,32,Black,Standard (Human Good),r5k1/7p/6p1/3p1p2/2pRb3/2P1PPP1/4B1P1/R4K2 b - - 0 32,Rxa1+,0,0,0
+8CQYiA9H,Expert (2000+),2374,None,Opening,7,White,Standard (Human Good),r2qkb1r/pp1bnppp/2n1p3/2ppP3/3P4/P1P2N2/1P3PPP/RNBQKB1R w KQkq - 1 7,b4,12,0,12
+InszbBtJ,Expert (2000+),2097,None,Opening,7,White,Standard (Human Good),rnbq1rk1/p1p1bppp/1p2pn2/3p4/2PP4/2N1PN2/PP2BPPP/R1BQK2R w KQ - 0 7,O-O,10,0,10
+Hcv6sQvJ,Expert (2000+),2054,None,Opening,9,White,Standard (Human Good),r2qkb1r/pp3ppp/2n1pn2/3p3b/3P1B2/2P2N1P/PP1N1PP1/R2QKB1R w KQkq - 1 9,Be2,20,15,5
+g8UHghgl,Expert (2000+),2170,None,Endgame,36,White,Standard (Human Good),4b3/5p2/p4k2/1p1p2p1/2pP4/P1P3P1/6NP/6K1 w - - 0 36,Ne3,-27,-29,2
+Iqb7IEBm,Expert (2000+),2363,None,Opening,6,Black,Standard (Human Good),rn2kb1r/pp2pppp/1qp2n2/2Pp1b2/3P1B2/1Q2P3/PP3PPP/RN2KBNR b KQkq - 0 6,Qxb3,39,47,8
+nhYtJk51,Expert (2000+),2148,None,Endgame,46,Black,Standard (Human Good),8/p7/8/kPQ1P3/P1K5/1P6/8/q7 b - - 4 46,Qf1+,694,673,0
+hH8jxXx7,Expert (2000+),2040,None,Middlegame,15,White,Standard (Human Good),r1b1r1k1/pp2qpp1/2p2n1p/3pN3/3P4/2nBP2P/PPQ2PP1/R4RK1 w - - 0 15,bxc3,33,27,6
+SOZXHMeH,Expert (2000+),2151,None,Middlegame,9,White,Standard (Human Good),3rk2r/ppp2ppp/2n1bn2/2b1p3/4P3/5NP1/PPP2PBP/RNB2RK1 w k - 0 9,Bg5,-32,-32,0
+1iN6H0dH,Expert (2000+),2152,None,Middlegame,11,Black,Standard (Human Good),r1b1kb1r/pp1npppp/2p5/4N3/2BP1B2/8/PPP1KPPP/R6R b kq - 0 11,Nxe5,29,39,10
+3SkT3MWE,Expert (2000+),2024,None,Middlegame,23,Black,Standard (Human Good),5rk1/4q1pp/Q1p1pn2/1rNp1p2/3P4/1P2P1P1/P3bPBP/R3R1K1 b - - 2 23,Rxc5,510,529,19
+i5xvrrXB,Expert (2000+),2054,None,Middlegame,16,White,Standard (Human Good),1r3rk1/pb1n2pp/1ppq4/3p1p2/2PPn3/PQ1B1N1P/1P2NPP1/R3R1K1 w - - 3 16,cxd5,149,143,6
+argmDoug,Expert (2000+),2141,None,Endgame,34,Black,Standard (Human Good),8/8/5bk1/1pp4p/5p1P/2P5/1P3PP1/4N1K1 b - - 0 34,b4,0,12,12
+TlGhoRTz,Master,2078,WIM,Middlegame,24,White,Trap (Human Blunder),r4rk1/pp3n1p/1q3ppP/2bB4/5PbB/2Q5/PPP5/2KR2NR w - - 0 24,Bxf6,66,-267,333
+pCn0PhKo,Master,2355,CM,Middlegame,33,White,Trap (Human Blunder),8/p4rrk/3bq1p1/2p3Rp/8/4B3/PPP2PQ1/6RK w - - 4 33,Qf1,-36,-609,573
+gC2h9emI,Master,2311,CM,Middlegame,14,Black,Trap (Human Blunder),r4rk1/ppqbpp1p/2n3pb/2p1P2n/2B2P2/1P1P3P/PB4PN/RNQ2RK1 b - - 4 14,Nd4,-66,294,360
+LdWiG5v0,Master,2331,FM,Middlegame,19,Black,Trap (Human Blunder),r2q3r/p2bk3/3n1pp1/1ppP2b1/4P1Np/2N3P1/PPP1Q1BP/1K1R3R b - - 1 19,Nc4,47,530,483
+1eJWeYme,Master,2084,WIM,Middlegame,34,Black,Trap (Human Blunder),8/1Rpk3Q/3r4/3qnR2/8/2P3PP/5P1K/r7 b - - 0 34,Kc6,0,10000,1000
+VZY2iMBx,Master,1949,CM,Endgame,36,White,Trap (Human Blunder),8/2R2n1p/3p1kp1/p4p2/1b3P2/6PP/6K1/5R2 w - - 6 36,Re1,347,-386,733
+eHQSOmkt,Master,2346,LM,Middlegame,34,White,Trap (Human Blunder),8/p2k3r/1qpBpp2/4Pp2/P2P4/4PQ1P/7K/2R5 w - - 2 34,a5,566,-256,822
+zTjPsxaz,Master,2398,FM,Middlegame,32,Black,Trap (Human Blunder),r5k1/pp3rpn/2p1Q3/q4p1P/2PP4/8/PP6/KNR3R1 b - - 0 32,f4,48,281,233
+lm4P5Az3,Master,2026,CM,Endgame,31,Black,Trap (Human Blunder),8/1pp1n3/3p4/pP2pBkP/P2PP3/2P1P3/6K1/8 b - - 0 31,Nxf5,27,505,478
+KyaaTD1d,Master,2241,CM,Middlegame,36,White,Trap (Human Blunder),4r3/2p4p/1p4p1/p2P4/2PBpP2/b3K1Pk/P6P/3R4 w - - 2 36,Rd2,163,-508,671
+BAzJYKjZ,Master,2302,NM,Endgame,33,White,Trap (Human Blunder),8/4R2p/1p3P1B/p1p3Pk/3b1p1P/1P5K/P2r4/8 w - - 6 33,f7,-2,-10000,998
+Q2kNYrRS,Master,2159,NM,Middlegame,15,White,Trap (Human Blunder),r2qk2r/1p3p1p/1npb2p1/pB1p4/P2P4/1Q2PP2/1P1B1P1P/2R1K1R1 w kq - 0 15,Bxc6+,-38,-292,254
+R3LYTbiX,Master,2406,FM,Middlegame,19,Black,Trap (Human Blunder),1k1r1b1r/1pq1n1pp/p4p2/3Pn3/2Pp4/1Q3P1B/P2B1P1P/1R2R1K1 b - - 1 19,N7g6,0,274,274
+OElev3Sw,Master,2092,NM,Middlegame,13,Black,Trap (Human Blunder),r2qk2r/ppp2pp1/3b4/n2Pp2p/2B3b1/1P3N2/PBPPQP2/RN2K1R1 b Qkq - 3 13,O-O,43,259,216
+p7hJrfrn,Master,2039,NM,Middlegame,32,Black,Trap (Human Blunder),8/p1b2pk1/2p2p2/1p1n2p1/3PN1P1/P1P4b/1P1BB2P/6K1 b - - 2 32,Bf4,9,302,293
+aN4Q7OWe,Master,2235,NM,Middlegame,35,White,Trap (Human Blunder),4r1k1/5pp1/4p2p/p7/Pp1P2q1/2r1Q1Nn/5PKP/2BRR3 w - - 8 35,Rd3,375,-339,714
+PRN10jZH,Master,2552,IM,Middlegame,42,Black,Trap (Human Blunder),8/2R3pk/8/p2P1p1P/1p4q1/nP1B2Qb/P4P2/4rNK1 b - - 2 42,Bxf1,6,10000,994
+8T3s3JLR,Master,2324,FM,Middlegame,12,Black,Trap (Human Blunder),r3k2r/pp3ppp/4pn2/2b2b2/2N5/6P1/PP2PPBP/R1BR2K1 b kq - 0 12,Rb8,36,305,269
+8T3s3JLR,Master,2324,FM,Middlegame,22,Black,Trap (Human Blunder),8/p3kppp/B3p3/2bbN3/1r6/1P4P1/P3PP1P/3R1K2 b - - 2 22,f6,27,564,537
+j4pgp7ti,Master,1970,NM,Middlegame,20,White,Trap (Human Blunder),r3r1k1/3q1bpp/2pb1p2/p1ppp3/P4PPN/1P1PP2P/1BP2Q2/R4RK1 w - - 0 20,f5,-27,-275,248
+iuMa6x9a,Master,1949,CM,Middlegame,39,White,Trap (Human Blunder),2QR4/p6p/1p2p2p/k3Pq2/1pP5/P6P/K1b5/8 w - - 0 39,axb4+,0,-10000,1000
+1eJWeYme,Master,2084,WIM,Middlegame,31,Black,Trap (Human Blunder),8/1Rpk3p/2nrq3/5R2/r7/2P2QPP/5P2/6K1 b - - 0 31,Ne5,-113,483,596
+2egKQin3,Master,2244,NM,Endgame,62,Black,Trap (Human Blunder),8/8/8/3n1kp1/R6p/5P1P/7K/8 b - - 2 62,Ne3,15,482,467
+jYcrRDph,Master,2136,CM,Middlegame,26,Black,Trap (Human Blunder),3r2k1/Qpq2pb1/7p/1Bp3p1/8/2P2RPP/PP4PK/8 b - - 0 26,Bf8,0,251,251
+zka4GpcU,Master,2384,FM,Middlegame,37,Black,Trap (Human Blunder),6k1/p2R1p1p/1p1np1p1/4N3/7P/1P2P1P1/4P1K1/r7 b - - 9 37,Ra5,0,481,481
+8yevxV3g,Master,2151,FM,Middlegame,36,White,Trap (Human Blunder),2r4k/1p5p/4NPp1/8/p1P1R1PP/P2p4/1r6/5K2 w - - 0 36,Rd4,9,-561,570
+LdWiG5v0,Master,2331,FM,Middlegame,18,Black,Trap (Human Blunder),r2q3r/p2bkp2/3n2p1/1ppP2b1/4P2p/2N1N1P1/PPP1Q1BP/1K1R3R b - - 1 18,f6,45,539,494
+iTc78dBO,Master,2385,FM,Middlegame,19,Black,Trap (Human Blunder),r3r1k1/p3qp2/3p3p/n1pP2p1/2p1P1b1/P1P4P/4NBP1/R2Q1RK1 b - - 0 19,Qxe4,-102,269,371
+jYcrRDph,Master,2136,CM,Middlegame,24,Black,Trap (Human Blunder),3r2k1/Qpq2pb1/7p/1Bp3p1/5n2/2P2RBP/PP3PP1/6K1 b - - 0 24,Ne2+,37,677,640
+POWzuiby,Master,2038,WIM,Opening,9,White,Trap (Human Blunder),2rqk1nr/pp1n1ppp/4p3/2bpPb2/8/P4N2/1PPNBPPP/R1BQK2R w KQk - 0 9,b4,-4,-404,400
+ZF1cGy6M,Master,1514,WFM,Endgame,59,Black,Trap (Human Blunder),5R2/8/8/7p/4k1r1/7K/6P1/8 b - - 5 59,Ke3,0,401,401
+KbNM4NqY,Master,2244,NM,Middlegame,24,Black,Trap (Human Blunder),r5rk/pp3pqp/2pp4/4pn1R/2P5/3P3Q/PP4PP/4RB1K b - - 1 24,Nd4,-76,394,470
+VINix0sY,Master,2345,FM,Middlegame,13,Black,Trap (Human Blunder),r1q2rk1/1p1nbpp1/p2pbn1p/4p3/P3P2N/1BN4P/1PP1QPP1/R1B2RK1 b - - 8 13,Nxe4,-1,540,541
+8yevxV3g,Master,2151,FM,Middlegame,39,White,Trap (Human Blunder),4r1k1/1p5p/1r2NPp1/8/p1P1R1PP/P2p4/8/4K3 w - - 6 39,Ng5,0,-870,870
+VokuhANy,Master,1978,NM,Endgame,53,White,Trap (Human Blunder),8/8/8/4R1PP/8/1r5K/4pk2/8 w - - 1 53,Kg4,-4,-522,518
+p7hJrfrn,Master,2039,NM,Middlegame,23,Black,Trap (Human Blunder),r7/p1b2pkp/2pq1p2/1pNn2p1/3P4/P1PB1PPb/1P2Q2P/R1B3K1 b - - 0 23,Kf8,-23,250,273
+6uJfxxMz,Master,2327,FM,Middlegame,22,White,Trap (Human Blunder),r2qr1k1/p1n3pp/1p1P4/2p2p2/P3nP2/2N3P1/7P/R1BQK2R w KQ - 0 22,Qb3+,-27,-408,381
+sUSOdYNL,Master,2568,FM,Opening,8,Black,Trap (Human Blunder),rnb1kb1r/ppp1pppp/8/4P3/8/5N2/PPqPQ1PP/R1B1KB1R b KQkq - 1 8,c5,-158,364,522
+2egKQin3,Master,2244,NM,Middlegame,29,Black,Trap (Human Blunder),4r1k1/1qp3p1/3p1n1p/pr1P4/Q3P3/5N1P/RP4PK/4R3 b - - 3 29,Nd7,-85,499,584
+PRN10jZH,Master,2552,IM,Middlegame,32,Black,Trap (Human Blunder),Q7/2R2ppk/3p3p/p2Pr3/1p3qb1/nP4N1/P4PP1/5BK1 b - - 5 32,h5,18,464,446
+ZEl1H0t2,Master,2371,FM,Middlegame,36,Black,Trap (Human Blunder),3r1r2/6k1/1p6/p1b1Rqpp/1p6/1P1P2QP/2P1RPP1/7K b - - 0 36,Bxf2,-374,588,962
+2egKQin3,Master,2244,NM,Middlegame,25,Black,Trap (Human Blunder),4r1k1/1qp3pp/3p1nn1/pr6/3PP3/5N1P/RPQN2PK/4R3 b - - 4 25,h6,31,507,476
+4CN7WyVY,Master,2253,NM,Middlegame,34,White,Trap (Human Blunder),1rr4k/4q3/5b1P/3Rp3/p3P3/1Pp1BP2/P1Q5/1K4R1 w - - 1 34,f4,-4,-1196,996
+VZY2iMBx,Master,1949,CM,Endgame,47,White,Trap (Human Blunder),8/8/3p1kp1/2b2p1p/1n3P1P/p5P1/2R3K1/1R6 w - - 9 47,Ra2,107,-681,788
+VokuhANy,Master,1978,NM,Middlegame,26,White,Trap (Human Blunder),6rk/5p1p/4pp2/1p2qP2/4P1Q1/1P6/6PP/2R3K1 w - - 1 26,Qh4,-20,-648,628
+aN4Q7OWe,Master,2235,NM,Middlegame,36,White,Trap (Human Blunder),4r1k1/5pp1/4p2p/p7/Pp1P2q1/3RQ1Nn/2r2PKP/2B1R3 w - - 10 36,Re2,155,-637,792
+MwJmYfMD,Master,1952,CM,Middlegame,36,Black,Trap (Human Blunder),8/pp3R2/2kbn1R1/8/P2p4/1P1P4/2Pr4/6K1 b - - 3 36,Nf4,-43,458,501
+z30p2rr9,Master,2562,NM,Middlegame,15,White,Trap (Human Blunder),r2qnrk1/1b1n2bp/pp1p1pp1/2p3P1/4P3/3BBN1P/PPP1QP2/1NKR3R w - - 0 15,gxf6,155,-370,525
+KkCHxQcX,Master,1479,WFM,Endgame,34,White,Trap (Human Blunder),4k3/5p1p/3P2p1/8/3p1n2/1p3P1P/1P4P1/4BK2 w - - 2 34,Bg3,-49,-550,501
+pCn0PhKo,Master,2355,CM,Middlegame,16,White,Trap (Human Blunder),r4rk1/pbq2pp1/2nb3p/2pp4/7P/5NP1/PPP2PB1/R1BQR1K1 w - - 0 16,Qxd5,-17,-266,249
+iuMa6x9a,Master,1949,CM,Opening,7,White,Standard (Human Good),rn1qk2r/pbp2ppp/1p1ppn2/8/1b1PPP2/2NB4/PPP1Q1PP/R1B1K1NR w KQkq - 0 7,Nf3,78,92,0
+W5EU7lWE,Master,2388,FM,Endgame,49,White,Standard (Human Good),8/5Kp1/4p2p/4P3/5P2/3N2P1/k6n/8 w - - 0 49,Kxe6,508,492,16
+o5owWY28,Master,2096,NM,Middlegame,13,White,Standard (Human Good),r3kb1r/pp1n1p1p/1qn1p1p1/3pP3/3P1P2/3Q4/PPN1N1PP/R1B2RK1 w kq - 0 13,Kh1,58,44,14
+7O2d7zQV,Master,2401,FM,Middlegame,30,White,Standard (Human Good),6k1/4rpb1/p1pN1rq1/2Pp3p/P2PnBp1/4P1P1/2Q2PK1/1RR5 w - - 2 30,Rb8+,286,291,0
+RwnA4sW6,Master,2633,GM,Middlegame,25,White,Standard (Human Good),4k2r/1p3p2/p1r2p2/2b1p2p/4P1P1/1P3P1P/3BK3/1R5R w - - 3 25,Rbc1,-40,-42,2
+tqgYHvbQ,Master,1956,CM,Middlegame,25,White,Standard (Human Good),2kq4/p1p3pp/2n5/2P4b/1P6/5P2/P1Pr2PP/R4Q1K w - - 5 25,Qa6+,-648,-655,7
+hDu5gwJ4,Master,2067,FM,Middlegame,15,Black,Standard (Human Good),2r2rk1/1pq1bpp1/p2pbn1p/2n1p3/P3P3/2N1B3/BPPNQPPP/R4RK1 b - - 7 15,Qc6,-17,-9,8
+bBj2cdg8,Master,2366,NM,Middlegame,22,White,Standard (Human Good),r1b1r1k1/pp4pp/3q1p2/2ppNn1P/5B2/2PP2P1/PP3PB1/R2QR1K1 w - - 0 22,Ng4,799,787,12
+jm8F7BnW,Master,2091,NM,Opening,6,White,Standard (Human Good),r1bqk2r/ppp1bppp/2nppn2/8/3PP3/3B4/PPP1NPPP/RNBQ1RK1 w kq - 6 6,c3,93,95,0
+yeeXr1Y3,Master,2316,FM,Endgame,34,White,Standard (Human Good),6k1/p2BB1p1/7p/2N5/2Pp3P/rP4P1/5K2/7b w - - 1 34,Be6+,530,533,0
+lm4P5Az3,Master,2026,CM,Middlegame,13,Black,Standard (Human Good),r2q1r1k/1pp2pp1/1bnp3p/pP2p2n/P1B1P1b1/2PP1NN1/5PPP/R1BQ1RK1 b - - 0 13,Ne7,1,10,9
+7O2d7zQV,Master,2401,FM,Middlegame,13,White,Standard (Human Good),r2q1rk1/1p1nbp1p/p1p3p1/2Pp1p2/1P1PnB2/2N1PN1P/P4PP1/R2Q1RK1 w - - 1 13,Ne2,64,53,11
+pCn0PhKo,Master,2355,CM,Middlegame,36,White,Standard (Human Good),8/p5rk/6p1/2p3Rp/4qr2/8/PPP2PQ1/6RK w - - 0 36,Qxe4,0,0,0
+4ozTGtvS,Master,2346,LM,Middlegame,8,White,Standard (Human Good),rnbk1b1r/pp3ppp/4p3/2P5/8/2n2N2/PP2PPPP/R1B1KB1R w KQ - 0 8,bxc3,0,1,0
+hdaXsMJ0,Master,2080,WIM,Middlegame,23,White,Standard (Human Good),r4bk1/npp1q2p/3p1ppP/3P2P1/p2Q1P2/2B5/PPP5/2K3NR w - - 0 23,gxf6,796,781,15
+5U1VRw7x,Master,2066,WIM,Middlegame,17,White,Standard (Human Good),r1k2b1r/pppb2pp/8/1Bq3B1/3QR3/2N5/PPP3PP/R5K1 w - - 3 17,Bxd7+,10000,10000,0
+Taw2edDG,Master,2256,NM,Middlegame,32,Black,Standard (Human Good),r3r3/5p2/3p4/1BpPpkpp/5n2/pPP1R3/P4P1N/R6K b - - 0 32,Rg8,21,35,14
+Q2kNYrRS,Master,2159,NM,Opening,6,White,Standard (Human Good),rn1qkb1r/ppp1pppp/8/3p4/3P2b1/3BPN2/PPPn1PPP/R1BQK2R w KQkq - 0 6,Bxd2,48,45,3
+9ptWPkNs,Master,2477,CM,Endgame,61,Black,Standard (Human Good),8/8/4k3/8/8/1pK5/pBb4r/6R1 b - - 5 61,Kd5,-59,-68,0
+vWO5IlHb,Master,2485,CM,Opening,8,White,Standard (Human Good),rnbq1rk1/pp3pbp/3ppnp1/2pP4/2P1P2P/2N5/PP2BPP1/R1BQK1NR w KQ - 0 8,h5,24,38,0
+7YfnWslL,Master,2333,NM,Middlegame,19,White,Standard (Human Good),4kb1r/Np1n1ppp/4p3/q2p4/3P1B2/3QP3/Pr1n1PPP/2R2KNR w k - 4 19,Ke2,-877,-870,0
+9ptWPkNs,Master,2477,CM,Endgame,68,Black,Standard (Human Good),8/8/8/8/2k2B2/1p6/pKb1r3/R7 b - - 19 68,Bb1+,-10000,-10000,0
+uliGGtbS,Master,2160,NM,Endgame,38,Black,Standard (Human Good),8/p5pk/r6p/8/3R4/7P/6P1/3R2K1 b - - 0 38,Ra5,727,712,0
+Va5dl4zH,Master,2137,NM,Middlegame,16,Black,Standard (Human Good),1r5r/p2bkppp/1p2pn2/1B1p4/Pb1P4/1NN1PP2/1P1K2PP/R6R b - - 5 16,Rhc8,-6,-8,0
+4UY6jcdm,Master,2092,NM,Opening,10,White,Standard (Human Good),r2q1rk1/pbpnbppp/1p2p1n1/3pP3/3P1P2/2PB4/PP1NN1PP/R1BQ1RK1 w - - 1 10,Nf3,208,212,0
+4WOQW2Ts,Master,2277,CM,Endgame,56,White,Standard (Human Good),8/8/8/5p2/2PK4/k7/P2BN3/8 w - - 1 56,Nc3,10000,10000,0
+sOHRNlLW,Master,2567,FM,Middlegame,25,Black,Standard (Human Good),6k1/pp2pp1p/3p2p1/3Pb3/4N3/3Q3P/q4PP1/2r2R1K b - - 1 25,Qc2,-895,-918,0
+RwnA4sW6,Master,2633,GM,Middlegame,9,White,Standard (Human Good),r3kbnr/pp1b1ppp/n7/1N2p3/2B1P3/8/PP3PPP/RNB1K2R w KQkq - 1 9,N1c3,66,69,0
+4GMAfDEQ,Master,2287,CM,Middlegame,22,Black,Standard (Human Good),3r2k1/4qpp1/p1n2n1p/4pb2/1p5B/2P2P2/PP4PP/KN2QB1R b - - 1 22,bxc3,-571,-566,5
+Yv99fwPV,Master,2345,LM,Endgame,31,Black,Standard (Human Good),2kB4/1pp5/p1pbP3/8/6r1/1P1P3p/P7/4R2K b - - 0 31,Kxd8,-813,-812,1
+pCn0PhKo,Master,2355,CM,Middlegame,27,White,Standard (Human Good),2q1r3/pr3p1k/3b2pp/2p4P/8/5Q2/PPP2P2/R1B3RK w - - 1 27,hxg6+,-17,-25,8
+CESXHPa0,Master,2393,FM,Middlegame,18,Black,Standard (Human Good),2kr3r/1pq1nNQp/1bp3p1/p1npPp2/P2N4/8/1PP2PPP/R1B2RK1 b - - 5 18,Rhg8,400,394,0
+QlA2hjvJ,Master,2343,CM,Middlegame,16,White,Standard (Human Good),r4rk1/pb3ppp/1ppqpn2/8/2PP4/5NP1/PP2QPBP/R2R2K1 w - - 0 16,Ne5,148,144,4
+zTjPsxaz,Master,2398,FM,Middlegame,15,Black,Standard (Human Good),r2qk2r/pp2bpp1/2p1pn1p/7P/3P4/5N2/PPPBQPP1/2KR3R b kq - 2 15,Qd5,40,38,0
+upJNeRPT,Master,2130,NM,Endgame,32,Black,Standard (Human Good),8/1p2rpk1/p1p3pp/8/3P4/2PR3P/P4PPK/8 b - - 1 32,Re2,-154,-158,0
+lm4P5Az3,Master,2026,CM,Middlegame,23,Black,Standard (Human Good),5rnk/1pp3p1/3p1q1p/pP2pB1Q/P3P3/2PPP1P1/8/5RK1 b - - 3 23,g6,0,0,0
+Pi6GtYPi,Master,2349,FM,Opening,11,Black,Standard (Human Good),r1bq1rk1/pp3pp1/2n2n1p/2Pp4/7B/P1Q1P3/1P3PPP/R3KBNR b KQ - 0 11,g5,-187,-183,4
+jz1O86zn,Master,2366,NM,Opening,7,White,Standard (Human Good),rn2kb1r/pbpq1ppp/1p1ppn2/P7/8/3P1NP1/1PPNPP1P/R1BQKB1R w KQkq - 1 7,Bg2,9,15,0
+VZY2iMBx,Master,1949,CM,Endgame,39,White,Standard (Human Good),8/2R2n1p/3p1kp1/2b2p2/5P2/p5PP/R5K1/8 w - - 0 39,Rb7,293,285,8
+kXpJ83ew,Master,2320,NM,Middlegame,33,Black,Standard (Human Good),8/p3pp2/1p1p3k/2rP1PrR/2q5/1RP3P1/P2Q2K1/8 b - - 0 33,Kxh5,-583,-590,0
+o5owWY28,Master,2096,NM,Opening,6,White,Standard (Human Good),rn1qkbnr/pp3ppp/2p1p3/3pP3/3P4/3Q4/PPP2PPP/RNB1K1NR w KQkq - 0 6,c3,0,0,0
+eHQSOmkt,Master,2346,LM,Middlegame,35,White,Standard (Human Good),8/p2k3r/2pBpp2/Pq2Pp2/3P4/4PQ1P/7K/2R5 w - - 1 35,Rc2,533,519,14
+HABzoqUC,Master,2281,FM,Middlegame,24,Black,Standard (Human Good),4rnk1/1p2bpp1/2p1bnqp/p7/P3p3/1PN1B2P/2P1BQP1/3R1R1K b - - 5 24,Bb4,-78,-82,0
+j4pgp7ti,Master,1970,NM,Middlegame,23,White,Standard (Human Good),r3b1k1/2q1r1pp/2pb1p2/p1pppP2/P3P1P1/1P1P1N1P/1BP2Q2/R4RK1 w - - 3 23,Bc1,116,97,19
+ZEl1H0t2,Master,2371,FM,Middlegame,30,Black,Standard (Human Good),3r1r1k/7p/1p3pp1/pqb1p3/1pN1R2Q/1P1P3P/2P2PP1/R5K1 b - - 1 30,Qd7,-288,-289,0
+bZKi2gYi,Master,2301,NM,Opening,8,White,Standard (Human Good),1rbqk2r/2ppbppp/p1n2n2/1p2p3/P3P3/1B3N2/1PPPQPPP/RNB1K2R w KQk - 1 8,axb5,19,15,4
+D0PlQsVK,Master,2349,LM,Middlegame,6,White,Standard (Human Good),rnbk1bnr/ppp3pp/5p2/4p3/2B1P3/8/PPP2PPP/RNB1K1NR w KQ - 0 6,Be3,29,17,12
+Yv99fwPV,Master,2345,LM,Opening,11,Black,Standard (Human Good),r3kb1r/1pp1qpp1/p1p1b1np/4N3/4P3/1P1P3P/PBPN1PP1/R2Q1RK1 b kq - 0 11,Nxe5,91,89,0
+1h5wmLz3,Master,2285,CM,Endgame,58,Black,Standard (Human Good),8/5pk1/4p3/4n3/6r1/4K3/7p/8 b - - 1 58,h1=Q,-10000,-10000,0
+kOcw7jOw,Master,2303,NM,Middlegame,13,White,Standard (Human Good),r4rk1/pp1n1ppp/2p1pn2/4Nb2/3P1B2/P1q5/2P1BPPP/1R1Q1RK1 w - - 0 13,Rxb7,3,-1,4
