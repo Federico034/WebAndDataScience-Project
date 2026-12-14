@@ -1,0 +1,263 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{ tipa }
+\usepackage{hyperref}
+\usepackage{titling}
+\usepackage{blindtext}
+\usepackage{enumitem}
+\usepackage{eurosym}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{textcomp}
+\usepackage{listings}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\title{Human Chess Blunders Analysis\\and\\LLM Chess Reasoning Benchmark \\\vspace{1cm} TECHNICAL REPORT}
+\author{Federico Fasola}
+\date{\today}
+
+\begin{document}
+\begin{titlingpage} 
+\begin{center}
+\includegraphics[height=4.5cm]{logo/Logo_Politecnico_Milano.png}
+
+\vspace{4.2cm}
+\begin{huge} 
+    \textbf{\thetitle} 
+    
+\end{huge}
+\vspace{1cm}
+
+\begin{Large}
+    \textit{Web and Data Science Project\\A.Y. 2026/2027}
+\end{Large}
+
+\end{center}
+
+\vspace{4cm}
+\begin{large}
+\textbf{Author}
+\begin{itemize}
+    \item Federico Fasola , person code: 10841085
+\end{itemize}
+\end{large}
+\end{titlingpage}
+
+%table of contents
+\tableofcontents
+\newpage
+
+%abstract
+\begin{abstract}
+Chess provides a deterministic, formally verifiable domain for studying human cognitive fallibility and evaluating spatial and tactical reasoning in Large Language Models (LLMs). In this work, we construct a two-stage data engineering and evaluation pipeline built on rated games from the Lichess Open Database. First, we parse $25{,}000$ Stockfish-annotated games ($\approx 1{,}630{,}000$ individual plies) to quantify how human blunder rates ($\text{Centipawn Loss} > 200$) and the timing of the first critical mistake evolve across five skill brackets (\emph{Beginner} to \emph{Master}) and three game phases (\emph{Opening}, \emph{Middlegame}, \emph{Endgame}). Second, we extract a stratified $500$-position benchmark balancing critical ``Trap'' positions—where human players committed game-flipping blunders against ``Standard'' accurate positions, evaluating a frontier cloud model (\texttt{gemini-3.5-flash-lite}) and a local model (\texttt{Qwen/Qwen2.5-7B-Instruct} 4-bit quantized) under strict zero-shot Forsyth--Edwards Notation (FEN) prompting. Our findings reveal human error dynamics that are clearly dependent on the phase—peaking in the Middlegame across all skill tiers—and a striking architectural divide in LLMs: while \texttt{gemini-3.5-flash-lite} achieves $81.0\%$ move legality, $50.0\%$ trap avoidance, and an expected accuracy comparable to intermediate human players ($\approx 1300$--$1500$ Elo) on legal moves, \texttt{Qwen2.5-7B-Instruct} suffers from severe FEN spatial reconstruction failures ($86.6\%$ illegal moves).
+\end{abstract}
+
+%github repo
+\noindent\textbf{Code \& Reproducibility}: all data processing scripts, benchmark datasets, and evaluation notebooks are publicly available at: \url{https://github.com/Federico034/WebAndDataScience-Project}
+
+%section 1
+\section{Introduction and Research Questions}
+Modern chess engines such as Stockfish have long surpassed human grandmaster performance through deep alpha-beta tree search and neural network position evaluation (NNUE). On the other hand, general-purpose Large Language Models (LLMs) operate via token prediction without explicit search trees or built-in board state representations. Evaluating LLMs on chess positions represented purely in Forsyth--Edwards Notation (FEN) therefore serves as a rigorous diagnostic test of implicit spatial reasoning, rule adherence, and tactical skill.
+
+At the same time, large-scale online chess repositories offer an unprecedented empirical perspective on human decision-making. Rather than treating all chess errors equally, distinguishing between routine positional inaccuracies and catastrophic ``game-flipping'' blunders allows us to build targeted stress tests where human intuition breaks down.
+This study addresses three core research questions:
+\begin{enumerate}
+    \item \textbf{RQ1 (Human Blunder Dynamics Across Skill and Game Phase):} How does the frequency of huge human mistakes ($\text{Centipawn Loss} > 200$) vary across player rating tiers (\emph{Beginner} to \emph{Master}) and game phases (\emph{Opening}, \emph{Middlegame}, \emph{Endgame}), and how early in a game does the first critical blunder occur?
+    \item \textbf{RQ2 (Zero-Shot LLM Spatial \& Tactical Reasoning):} Can zero-shot LLMs parse raw FEN strings to generate syntactically and geometrically legal moves, match Stockfish's top choice, and avoid critical tactical traps without chain-of-thought scaffolding?
+    \item \textbf{RQ3 (Model Comparison \& Elo Calibration):} How does a frontier cloud model (\texttt{gemini-3.5-flash-lite}) compare against a local model (\texttt{Qwen/Qwen2.5-7B-Instruct}), and what effective human Elo bracket does each model approximate?
+\end{enumerate}
+
+
+%section 2
+\section{Data Sources and Engineering Pipeline}
+\subsection{Primary Data Source and Streaming Filtering}
+The raw dataset originates from the public Lichess Open Database, an archive of standard-rule rated games compressed with Zstandard.
+
+For our study, we selected the file \texttt{lichess\_db\_standard\_rated\_2026-10\_complete.pgn.zst}, the October 2026 archive. Then, we implemented a streaming ETL pipeline in Python using \texttt{zstandard} and \texttt{io.TextIOWrapper} to decompress games line by line. We retained only games that satisfied some strict quality criteria, including: games must be rated and with engine annotations, and the time control must be at least 5 minutes (to diminish time-scramble errors).
+
+From this filtered subset of $100{,}000$ validated PGN games, we parsed the first $25{,}000$ games move by move using \texttt{python-chess}, generating a columnar Parquet dataset containing approximately $1{,}630{,}000$ individual half-moves (plies).
+
+\subsection{Feature Engineering and Move Classification}
+For every ply in the filtered dataset, we recorded the exact board state \emph{prior} to move execution (\texttt{fen\_before}), the move in Standard Algebraic Notation (\texttt{move\_san}), and engineered the following domain features:
+
+\begin{enumerate}
+    \item \textbf{Player Skill Bracket:} players holding official FIDE or Lichess titles (e.g., GM, IM, FM, NM, CM, WGM, excluding \texttt{BOT} accounts) are assigned to the \texttt{Master} tier. Untitled players are partitioned into four Elo brackets: \texttt{Beginner (<1200)}, \texttt{Intermediate (1200-1599)}, \texttt{Advanced (1600-1999)}, and \texttt{Expert (2000+)}.
+    \item \textbf{Game Phase Classification:} using fullmove count $m$ and remaining non-king board material $M$, each position is classified into:
+    \begin{itemize}
+        \item \emph{Opening:} $m \le 12$ and $M > 62$ (minimal trades in early development).
+        \item \emph{Endgame:} $M \le 26$ (reduced material regardless of move count).
+        \item \emph{Middlegame:} all remaining positions.
+    \end{itemize}
+    \item \textbf{Centipawn Loss (CPL) and Move Quality:} Stockfish evaluations $E_{\text{before}}$ and $E_{\text{after}}$ (expressed in centipawns from White's perspective, with forced mates mapped to $\pm 10{,}000\,\text{cp}$) are clamped to $[-1000, +1000]\,\text{cp}$ to prevent extreme evaluation swings in already decided games from distorting averages. Let $\tilde{E} = \text{clip}(E, -1000, 1000)$, the Centipawn Loss incurred by the active player is defined as:
+    \begin{equation}
+        \text{CPL} = \begin{cases}
+            \max(0,\, \tilde{E}_{\text{before}} - \tilde{E}_{\text{after}}) & \text{if White to move,} \\[4pt]
+            \max(0,\, \tilde{E}_{\text{after}} - \tilde{E}_{\text{before}}) & \text{if Black to move.}
+        \end{cases}
+    \end{equation}
+    Following standard chess analytics conventions, moves are categorized into \emph{Best/Good} ($\text{CPL} \le 50$), \emph{Inaccuracy} ($50 < \text{CPL} \le 100$), \emph{Mistake} ($100 < \text{CPL} \le 200$), and \emph{Blunder} ($\text{CPL} > 200$).
+\end{enumerate}
+
+
+%section 3
+\section{Experimental Methodology and Benchmark Design}
+\subsection{Stratified Benchmark Construction}
+To test whether LLMs fall prey to the same tactical blind spots as humans, we defined a \textbf{Game-Flipping Blunder} (``Trap'' Position) as any move after fullmove $5$ ($m > 5$) where the active player held a non-losing position ($E_{\text{player, before}} \ge -50\,\text{cp}$) and collapsed into a decisively losing position ($E_{\text{player, after}} \le -250\,\text{cp}$) in a single ply. Conversely, \textbf{Standard Positions} were defined as non-opening positions ($m > 5$) where the human player executed an accurate move ($\text{CPL} \le 20$).
+
+Using fixed random seeding (\texttt{seed=42}), we sampled $50$ Trap positions and $50$ Standard positions from each of the five Elo brackets, obtaining a balanced benchmark of $N = 500$ positions ($250$ Traps and $250$ Standard positions).
+
+\subsection{Evaluated Models and Zero-Shot Prompting}
+We evaluated two LLM architectures under zero-shot conditions: a \textbf{Cloud Frontier Model} (\texttt{gemini-3.5-flash-lite}) and a \textbf{Local Open-Weights Model} (\texttt{Qwen/Qwen2.5-7B-Instruct}).
+
+Both models received an identical zero-shot prompt containing only the FEN string and side to move, instructing the model to act as a chess grandmaster and output \emph{exclusively} the single best legal move in SAN without commentary or move numbers.
+
+\subsection{Objective Oracle Evaluation and Debiasing}
+Each model's text output was sanitized and validated against the ground-truth board state via \texttt{board.parse\_san()}. Any move violating piece geometry, turn order, or king-safety rules was flagged as an \texttt{Illegal Move} ($\text{CPL} = \text{NaN}$, counted as a failure alongside blunders). For all legal moves, a local Stockfish engine at search depth $15$ evaluated the board before and after the LLM's move to compute $\text{CPL}_{\text{LLM}}$ and verify whether the chosen move matched Stockfish's principal variation top move (\texttt{Top-1 Exact Match}).
+
+Because the $500$-position benchmark intentionally oversamples Trap positions ($50\%$) relative to their natural occurrence in real games, raw benchmark averages exhibit sampling bias. To estimate how each model would perform in realistic play across skill tiers, we computed a \textbf{Population-Reweighted Expected CPL} for each Elo bracket $b$:
+\begin{equation}
+    \mathbb{E}[\text{CPL}_{\text{LLM}} \mid b] = P(\text{Trap} \mid b) \cdot \overline{\text{CPL}}_{\text{LLM}}(\text{Trap}, b) + \bigl(1 - P(\text{Trap} \mid b)\bigr) \cdot \overline{\text{CPL}}_{\text{LLM}}(\text{Standard}, b),
+\end{equation}
+where $P(\text{Trap} \mid b)$ is the empirical probability of a game-flipping blunder observed in the full $1{,}630{,}000$-move Parquet dataset for bracket $b$.
+
+
+%section 4
+\section{Empirical Results}
+\subsection{Human Blunder Patterns Across Elo Brackets and Game Phases}
+Analysis of the full Lichess Parquet dataset reveals strong structural regularities in human error behavior (Figures~\ref{fig:heatmap} and~\ref{fig:first_blunder}).
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.78\textwidth]{../figures/blunder_rate_heatmap.png}
+\caption{Human blunder rate segmented by player Elo bracket and game phase.}
+\label{fig:heatmap}
+\end{figure}
+
+As shown in Figure~\ref{fig:heatmap}, blunder rates decrease monotonically with rating across every game phase, yet exhibit a pronounced inverted-U trajectory across the timeline of a game:
+\begin{itemize}
+    \item \textbf{Opening:} opening blunder rates drop significantly from \texttt{Beginner} ($9.77\%$) to \texttt{Expert} ($1.53\%$) and \texttt{Master} ($1.60\%$), reflecting opening preparation and familiarity with standard development patterns.
+    \item \textbf{Middlegame:} across \emph{all} five skill tiers, the \texttt{Middlegame} is the most complex phase, peaking at $15.64\%$ for Beginners and remaining at $6.74\%$ even among Masters. High piece density and branching tactical trees overload human calculation.
+    \item \textbf{Endgame:} once material is traded down into the \texttt{Endgame}, blunder rates decline across all groups (from $7.40\%$ for Beginners down to $3.93\%$ for Masters).
+\end{itemize}
+    
+\begin{figure}[H]\centering
+\includegraphics[width=0.78\textwidth]{../figures/first_blunder_move_barchart.png}
+\caption{Average fullmove number at which the first blunder occurs across Elo brackets.}
+\label{fig:first_blunder}
+\end{figure}
+
+Figure~\ref{fig:first_blunder} further demonstrates that higher-rated players maintain error-free play for a substantially longer time: Beginners commit their first blunder on average at fullmove $9.8$ (still inside the Opening), whereas Intermediate ($12.6$), Advanced ($15.6$), Expert ($19.1$), and Master ($20.9$) players push their first major mistake progressively deeper into the Middlegame.
+
+\subsection{LLM Benchmark Performance: Legality, Accuracy, and Trap Avoidance}
+Table~\ref{tab:llm_summary} and Figures~\ref{fig:chart1}--\ref{fig:chart4} show the results for \texttt{gemini-3.5-flash-lite} and \texttt{Qwen2.5-7B-Instruct} in the $500$-position benchmark.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.8}
+\caption{Aggregate benchmark performance, Cloud vs.\ Local LLM.}
+\label{tab:llm_summary}
+\begin{tabular}{|p{8cm}|>{\centering\arraybackslash}p{3cm}|>{\centering\arraybackslash}p{3cm}|}
+\hline
+\textbf{Evaluation Metric ($N = 500$ Positions)} & \textbf{Cloud LLM} & \textbf{Local LLM} \\
+\hline
+Legal Move Rate (\%) & \textbf{81.0\%} ($405/500$) & 13.4\% ($67/500$) \\
+Stockfish Top-1 Exact Match Rate (\%) & \textbf{28.2\%} ($141/500$) & 0.6\% ($3/500$) \\
+Mean CPL on Legal Moves (cp, $\downarrow$) & \textbf{178.1} & 318.9 \\
+Overall Failure Rate: Blunder or Illegal (\%, $\downarrow$) & \textbf{43.4\%} & 93.4\% \\
+Trap Avoidance Rate on Human Blunder Set (\%) & \textbf{50.0\%} ($125/250$) & 4.0\% ($10/250$) \\
+Standard Position Accuracy Rate (\%) & \textbf{63.2\%} ($158/250$) & 9.2\% ($23/250$) \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.78\textwidth]{../figures/chart1_overall_rates.png}
+\caption{Comparison of Legal Move, Trap Avoidance, and Standard Accuracy Rates.}
+\label{fig:chart1}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.82\textwidth]{../figures/chart4_move_quality_distribution.png}
+\caption{100\% stacked distribution of move quality between Cloud and Local LLM.}
+\label{fig:chart4}
+\end{figure}
+
+The results highlight a huge capability gap driven by model scale and spatial representation capacity:
+\begin{itemize}
+    \item \textbf{Spatial Parsing Bottleneck:} \texttt{gemini-3.5-flash-lite} outputs valid, rule-compliant SAN moves in $81.0\%$ of positions, and $45.0\%$ of all its responses achieve \emph{Best/Good} quality ($\text{CPL} \le 50\,\text{cp}$). In contrast, \texttt{Qwen2.5-7B-Instruct} fails to reconstruct the $8 \times 8$ squares grid from compressed FEN strings, making illegal moves $86.6\%$ of the time.
+    \item \textbf{Failure Rate by Position Difficulty (Figure~\ref{fig:chart3}):} Cloud LLM's combined failure rate (illegal move or $\text{CPL} > 200$) rises from $36.8\%$ on Standard positions to $50.0\%$ on Trap positions, whereas Qwen exceeds $90\%$ failure in both categories ($90.8\%$ and $96.0\%$).
+\end{itemize}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.75\textwidth]{../figures/chart3_failure_rate_by_type.png}
+\caption{Combined failure rate across Standard and Trap subsets.}
+\label{fig:chart3}
+\end{figure}
+
+\subsection{Mean CPL analysis and Phase Sensitivity}
+Splitting Mean CPL across the five Elo brackets separately for Trap and Standard sets (Figures~\ref{fig:chart2a} and~\ref{fig:chart2b}) reveals one distinguished pattern: the Cloud LLM outperforms human blunders on Traps; human CPL ranges from $841$ cp (Beginners) to $544$ cp (Masters), while Gemini maintains a substantially lower mean CPL ($205$--$343$ cp) across every tier.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.82\textwidth]{../figures/chart2a_cpl_traps_by_elo.png}
+\caption{Mean CPL on Trap positions across Elo brackets (legal moves).}
+\label{fig:chart2a}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.82\textwidth]{../figures/chart2b_cpl_standard_by_elo.png}
+\caption{Mean CPL on Standard positions across Elo brackets (legal moves).}
+\label{fig:chart2b}
+\end{figure}
+
+Finally, Figure~\ref{fig:chart6} shows how Stockfish Top-1 Exact Match varies across game stages: the Cloud LLM peaks in the \texttt{Opening} ($32.0\%$), drops to $27.5\%$ in the \texttt{Middlegame}, and reaches $25.3\%$ in the \texttt{Endgame}—confirming that LLM performance relies heavily on pattern recall from opening theory rather than deep multi-ply endgame calculation. Note that in this subsection, the results for the local LLM are highly unreliable, since only legal moves are taken into account (Qwen's legal move rate $=13.4\%$).
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.78\textwidth]{../figures/chart6_performance_by_phase.png}
+\caption{Stockfish Top-1 Exact Match rate (\%).}
+\label{fig:chart6}
+\end{figure}
+
+
+%section 5
+\section{Evaluation, Elo Calibration, and Statistical Significance}
+\subsection{Bias-Free Expected CPL and Effective Elo Calibration}
+Figure~\ref{fig:chart5} compares the empirical human average CPL curve across the full Lichess population against the population-reweighted Expected CPL curves of both LLMs (Equation~2).
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.82\textwidth]{../figures/chart5_bias_free_elo_cpl.png}
+\caption{Population-reweighted Expected CPL vs.\ human mean CPL.}
+\label{fig:chart5}
+\end{figure}
+
+In the human population, mean CPL decreases linearly from $98.4\,\text{cp}$ (\texttt{Beginner}) to $43.2\,\text{cp}$ (\texttt{Master}). When reweighted by real-world trap frequencies, \texttt{gemini-3.5-flash-lite} closely tracks the \texttt{Intermediate} human level on structured positions ($85\,\text{cp}$ on Intermediate), while degrading on chaotic Beginner positions ($171\,\text{cp}$). On the other hand, because CPL is undefined (\texttt{NaN}) for illegal moves, \texttt{Qwen2.5-7B-Instruct}'s curve ($155$--$395\,\text{cp}$) reflects only the $13.4\%$ of positions where it produced a legal move, explaining its high variance across brackets.
+
+\subsection{Non-Parametric Hypothesis Testing}
+Because of the nature of the Centipawn Loss distributions, non-parametric tests were selected to evaluate statistical significance across the $500$-position benchmark:
+\begin{enumerate}
+    \item \textbf{Trap Avoidance Rate (Cloud vs.\ Local LLM — Fisher's Exact Test):} comparing binary trap-avoidance counts ($125/250$ vs.\ $10/250$) yields $p = 2.31 \times 10^{-34}$, confirming that Gemini's tactical superiority is overwhelmingly statistically significant.
+    \item \textbf{Legal-Move Precision (Cloud vs.\ Local LLM — Mann--Whitney U Test):} comparing independent CPL distributions restricted strictly to legal moves ($n_1 = 405$, $n_2 = 67$) yields $p = 3.04 \times 10^{-7}$, proving that even when Qwen outputs a legal move, its positional quality remains significantly inferior.
+    \item \textbf{Paired Performance on Master Traps (Cloud LLM vs.\ Masters — Wilcoxon Signed-Rank Test):} comparing paired CPL values on the exact same $50$ Master trap boards yields $p = 8.16 \times 10^{-6}$, confirming that Gemini's lower loss on human-blunder positions is systematic.
+\end{enumerate}
+
+
+%section 6
+\section{Limitations}
+Several methodological boundaries should be considered when interpreting these findings:
+\begin{itemize}
+    \item \textbf{CPL Evaluation:} evaluating CPL only on legal moves isolates move quality when rules are respected, but must be read with the Legal Move Rate to reflect true playing strength.
+    \item \textbf{FEN Representation Without Chain-of-Thought:} models were prompted with compressed FEN strings and restricted to $15$ output tokens without intermediate reasoning. Prior literature suggests that spatial board serialization and chain-of-thought substantially reduce illegal move rates in smaller models.
+\end{itemize}
+
+
+%list of figures and tables
+\newpage
+\listoffigures
+\listoftables
+\cleardoublepage
+    
+\end{document}

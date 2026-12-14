@@ -1,0 +1,74 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{ tipa }
+\usepackage{hyperref}
+\usepackage{titling}
+\usepackage{blindtext}
+\usepackage{enumitem}
+\usepackage{eurosym}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{textcomp}
+\usepackage{listings}
+\usepackage{amsmath}
+
+\title{Human Chess Blunders Analysis\\and\\LLM Chess Reasoning Benchmark\\\vspace{1cm} AI-USE AND ERROR \\ANALYSIS DOCUMENT}
+\author{Federico Fasola}
+\date{\today}
+
+\begin{document}
+\begin{titlingpage} 
+\begin{center}
+\includegraphics[height=4.5cm]{logo/Logo_Politecnico_Milano.png}
+
+\vspace{4.2cm}
+\begin{huge} 
+    \textbf{\thetitle} 
+    
+\end{huge}
+\vspace{1cm}
+
+\begin{Large}
+    \textit{Web and Data Science Project\\A.Y. 2026/2027}
+\end{Large}
+
+\end{center}
+
+\vspace{4cm}
+\begin{large}
+\textbf{Author}
+\begin{itemize}
+    \item Federico Fasola , person code: 10841085
+\end{itemize}
+\end{large}
+\end{titlingpage}
+
+%sections
+\section{Acknowledgment of AI Tools Used}
+Conversational Large Language Models (specifically Google Gemini) were utilized during the software engineering and statistical design phases of this project. AI assistance was strictly limited to technical implementation support rather than autonomous scientific decision-making:
+\begin{itemize}
+    \item \textbf{Code and Text Refactoring and Pipeline Modularization:} assisting in editing the language of the report, restructuring exploratory scripts into modular, self-contained functions to improve readability, as well as implementing incremental CSV checkpointing, API rate-limit pacing ($4.2\,\text{s}$ intervals), and other boilerplate code.
+    \item \textbf{Statistical Test Selection:} identifying appropriate non-parametric hypothesis tests (Fisher's exact test, Mann-Whitney U test, and Wilcoxon signed-rank test) for skewed Centipawn Loss (CPL) distributions.
+\end{itemize}
+All research questions, dataset filtering thresholds, prompt formulations, experimental executions, and analytical interpretations were conceived and validated independently by the author.
+
+
+\section{Verification and Quality Assurance Protocol}
+Every AI-assisted code block, statistical calculation, and model output was subjected to various verification stages before being included in the final pipeline:
+\begin{enumerate}
+    \item \textbf{End-to-End Runtime Execution:} all AI-generated snippets of code were executed incrementally in Google Colab on sample subsets prior to full-scale runs. Library calls were verified against official documentation.
+    \item \textbf{Deterministic Domain Oracle Validation (\texttt{python-chess} \& Stockfish):} LLM-predicted moves were parsed through a strict \texttt{python-chess} board validator (\texttt{board.parse\_san()}) to verify syntactic and geometric legality, and objectively evaluated using Stockfish at search depth $15$.
+    \item \textbf{Independent Review of Statistical Outputs:} all AI-recommended statistical tests and plotting scripts were manually inspected to verify that the underlying assumptions (such as handling of \texttt{NaN} values on illegal moves) matched the experimental design.
+\end{enumerate}
+
+\section{Errors and Limitations}
+%
+
+
+\cleardoublepage
+    
+\end{document}
