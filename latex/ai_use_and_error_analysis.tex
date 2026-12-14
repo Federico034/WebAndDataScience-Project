@@ -66,7 +66,16 @@ Every AI-assisted code block, statistical calculation, and model output was subj
 \end{enumerate}
 
 \section{Errors and Limitations}
-%
+During iterative development, AI-generated code and suggestions produced some concrete technical and analytical errors that required manual identification and correction:
+\begin{itemize}
+    \item \textbf{Deprecated Library API}: accessed \texttt{next\_node.comment} in \texttt{build\_moves\_dataset}, causing an \texttt{AttributeError} in modern \texttt{python-chess} library.
+    \item \textbf{Over-Engineered Prompting}: suggested a verbose prompt requesting multi-sentence explanations alongside the SAN move, inflating token usage and parsing noise.
+    \item \textbf{Aggregated Metric Ambiguity}: suggested to combine Trap and Standard positions benchmark results into a single Elo-bracket CPL chart, masking important and useful insights obtained from the separated charts.
+\end{itemize}
+
+Relying on conversational LLMs for methodological support entails specific limitations. AI suggestions, such as those regarding filtering rules to create a clean dataset and aggregated plots, were syntactically valid but suboptimal for the domain. Domain knowledge in chess and data engineering was essential to override and refine every AI suggestion.
+
+Moreover, during the benchmark evaluation, a major FEN spatial reconstruction bottleneck emerged, resulting in a high illegal move rate—particularly for the quantized local model ($86.6\%$ vs. $19.0\%$ for the cloud model). Manual inspection of these invalid outputs reveals three recurring failure patterns: attempting to move pieces from empty or opponent-occupied squares due to run-length miscounting, proposing pseudo-legal moves while ignoring checks on the king, and confusing the active side to move. Beyond syntactic legality, LLMs show fundamental reasoning limitations in chess: because they rely on next-token pattern recognition rather than explicit tree search, they lack deep multi-ply tactical calculation, causing their accuracy to degrade notably in complex endgames and anomalous board states.
 
 
 \cleardoublepage
